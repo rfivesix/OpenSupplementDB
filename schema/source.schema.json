@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source",
+  "type": "object", "additionalProperties": false,
+  "required": ["id", "type", "title", "authors", "year", "url", "publication_status"],
+  "properties": {
+    "id": {"$ref": "common.schema.json#/$defs/id"},
+    "type": {"enum": ["systematic_review", "meta_analysis", "randomized_trial", "observational_study", "clinical_trial_registry", "guideline", "regulation", "sport_rule", "commentary", "correction", "other"]},
+    "title": {"type": "string", "minLength": 1},
+    "authors": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "year": {"type": "integer", "minimum": 1800, "maximum": 2200},
+    "journal": {"type": ["string", "null"]},
+    "doi": {"type": ["string", "null"], "pattern": "^10\\.[0-9]{4,9}/\\S+$"},
+    "pmid": {"type": ["string", "null"], "pattern": "^[0-9]+$"},
+    "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "license": {"type": ["string", "null"]},
+    "access_status": {"enum": ["open", "restricted", "unknown"]},
+    "publication_status": {"enum": ["published", "preprint", "corrected", "retracted", "expression_of_concern", "unknown"]},
+    "last_checked": {"type": "string", "format": "date"},
+    "funding": {"type": ["string", "null"]},
+    "conflicts_of_interest": {"type": ["string", "null"]},
+    "related_source_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/id"}}
+  }
+}

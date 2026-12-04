@@ -1,0 +1,11 @@
+{
+  "substance_types": ["dietary_supplement", "nutrient", "amino_acid", "drug", "peptide", "hormone", "other"],
+  "classification_tags": ["performance_enhancing_drug", "anabolic_agent", "stimulant", "peptide", "prescription_drug", "investigational", "botanical", "vitamin", "mineral"],
+  "statuses": ["draft", "published", "retired"],
+  "translation_statuses": ["draft", "machine_translated", "human_reviewed", "outdated"],
+  "sections": ["overview", "mechanism", "effects", "evidence_summary", "studied_amounts", "medical_use", "risks", "interactions", "limitations", "regulatory_status"],
+  "evidence_certainty": ["high", "moderate", "low", "very_low", "not_assessed"],
+  "regulatory_statuses": ["prohibited", "permitted", "restricted", "conditional", "not_listed", "unknown"],
+  "regulatory_domains": ["sport", "law", "medical_approval"],
+  "units": ["mg", "g", "mcg", "iu", "ml", "unit"]
+}

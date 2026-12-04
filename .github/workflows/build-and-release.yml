@@ -1,0 +1,76 @@
+name: Validate, build and release catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python build/validate.py
+      - name: Build catalog
+        env:
+          REPOSITORY: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+        run: >-
+          python build/build_catalog.py
+          --version "$COMMIT_SHA"
+          --base-url "https://github.com/$REPOSITORY/releases/download/catalog-$COMMIT_SHA"
+          --output artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-${{ github.sha }}
+          path: artifacts/
+          if-no-files-found: error
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate-and-build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog-${{ github.sha }}
+          path: artifacts
+      - name: Publish commit-specific release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          tag="catalog-$COMMIT_SHA"
+          if gh release view "$tag" --json isDraft --jq '.isDraft' > release-state.txt 2>/dev/null; then
+            if [ "$(cat release-state.txt)" = "false" ]; then
+              echo "Release already published; preserving its immutable assets."
+              exit 0
+            fi
+          else
+            gh release create "$tag" --target "$COMMIT_SHA" --title "Catalog $COMMIT_SHA" --draft --notes-file artifacts/release-notes.md
+          fi
+          gh release upload "$tag" artifacts/opensupplementdb.sqlite artifacts/schema.json artifacts/manifest.json artifacts/checksums.sha256 artifacts/release-notes.md --clobber
+          current_head="$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq '.object.sha')"
+          if [ "$current_head" = "$COMMIT_SHA" ]; then
+            gh release edit "$tag" --draft=false --latest
+          else
+            gh release edit "$tag" --draft=false --latest=false
+          fi

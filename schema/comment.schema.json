@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Editorial comment", "type": "object", "additionalProperties": false,
+  "required": ["id", "substance_id", "kind", "text", "author", "created_at", "status", "source_ids"],
+  "properties": {
+    "id": {"$ref": "common.schema.json#/$defs/id"}, "substance_id": {"$ref": "common.schema.json#/$defs/id"},
+    "section_id": {"oneOf": [{"$ref": "common.schema.json#/$defs/id"}, {"type": "null"}]},
+    "kind": {"enum": ["research_note", "correction", "uncertainty", "other"]},
+    "text": {"type": "string", "minLength": 1}, "author": {"type": "string", "minLength": 1},
+    "created_at": {"$ref": "common.schema.json#/$defs/date"}, "status": {"enum": ["open", "resolved"]},
+    "source_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/id"}}
+  }
+}
