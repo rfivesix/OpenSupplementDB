@@ -1,0 +1,16 @@
+{
+  "id": "wada-2026-monitoring-program",
+  "type": "sport_rule",
+  "title": "The 2026 Monitoring Program",
+  "authors": [
+    "World Anti-Doping Agency"
+  ],
+  "year": 2025,
+  "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026_list_monitoring_program_en_final_clean_september_2025.pdf",
+  "access_status": "open",
+  "publication_status": "published",
+  "related_source_ids": [
+    "wada-2026-prohibited-list"
+  ],
+  "last_checked": "2026-12-05"
+}

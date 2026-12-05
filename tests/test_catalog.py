@@ -353,5 +353,101 @@ class CatalogTest(unittest.TestCase):
             load_catalog(self.root)
 
 
+class RepositoryCatalogTest(unittest.TestCase):
+    def test_live_catalog_caffeine_entry_and_train_libre_alignment(self):
+        catalog = load_catalog(ROOT)
+        substances = {item["id"]: item for item in catalog["substance"]}
+        self.assertIn("caffeine", substances)
+        caffeine = substances["caffeine"]
+        self.assertEqual(caffeine["status"], "published")
+        self.assertEqual(caffeine["types"], ["dietary_supplement", "drug"])
+        self.assertEqual(caffeine["classification_tags"], ["stimulant"])
+        self.assertEqual(
+            caffeine["external_ids"]["train_libre_supplement_code"], "caffeine"
+        )
+        self.assertEqual(caffeine["external_ids"]["pubchem_cid"], "2519")
+        self.assertEqual(caffeine["tracking"], {"enabled": True, "units": ["mg"]})
+        self.assertNotIn("nutrient_mappings", caffeine)
+
+        regulatory = {item["id"]: item for item in caffeine["regulatory"]}
+        self.assertIn("wada-2026", regulatory)
+        self.assertEqual(regulatory["wada-2026"]["status"], "not_listed")
+        self.assertEqual(
+            regulatory["wada-2026"]["source_ids"],
+            ["wada-2026-prohibited-list", "wada-2026-monitoring-program"],
+        )
+        self.assertIn("gnbf-2026", regulatory)
+        self.assertEqual(regulatory["gnbf-2026"]["status"], "not_listed")
+
+        output = self.temp_build_dir()
+        manifest = build_catalog(
+            ROOT, output, "test-live", "https://example.org/releases/test-live"
+        )
+        self.assertEqual(manifest["substance_count"], len(substances))
+        self.assertEqual(manifest["source_count"], len(catalog["source"]))
+
+        with sqlite3.connect(output / "opensupplementdb.sqlite") as db:
+            self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+
+            tr_row = db.execute(
+                "SELECT status, record_json FROM translations WHERE substance_id = ? AND language = ?",
+                ("caffeine", "en"),
+            ).fetchone()
+            self.assertIsNotNone(tr_row)
+            self.assertEqual(tr_row[0], "ai_generated_source")
+            tr_record = json.loads(tr_row[1])
+            self.assertIsNone(tr_record["reviewed_by"])
+            self.assertIsNone(tr_record["reviewed_at"])
+            self.assertEqual(len(tr_record["sections"]), 11)
+            for section in tr_record["sections"]:
+                self.assertIsNone(section["last_reviewed"])
+
+            sec_count = db.execute(
+                "SELECT COUNT(*) FROM sections WHERE substance_id = ? AND language = ?",
+                ("caffeine", "en"),
+            ).fetchone()[0]
+            self.assertEqual(sec_count, 11)
+
+            ref_rows = db.execute(
+                """
+                SELECT ss.section_id, ss.source_id, s.id
+                FROM section_sources ss
+                LEFT JOIN sources s ON s.id = ss.source_id
+                WHERE ss.substance_id = ? AND ss.language = ?
+                """,
+                ("caffeine", "en"),
+            ).fetchall()
+            self.assertGreaterEqual(len(ref_rows), 30)
+            for section_id, source_id, joined_id in ref_rows:
+                self.assertEqual(source_id, joined_id, f"Unresolved ref in {section_id}")
+
+            nm_count = db.execute(
+                "SELECT COUNT(*) FROM nutrient_mappings WHERE substance_id = ?",
+                ("caffeine",),
+            ).fetchone()[0]
+            self.assertEqual(nm_count, 0)
+
+            relations = set(
+                db.execute(
+                    "SELECT source_id, related_source_id FROM source_relations"
+                ).fetchall()
+            )
+            self.assertIn(("bilondi-2024-umbrella", "bilondi-2024-corrigendum"), relations)
+            self.assertIn(
+                ("stein-2019-crossfit-retracted", "stein-2020-crossfit-retraction"),
+                relations,
+            )
+            self.assertIn(
+                ("ghazaleh-2024-youth-anaerobic", "ghazaleh-2024-peer-review"),
+                relations,
+            )
+
+    def temp_build_dir(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        return Path(temp.name)
+
+
 if __name__ == "__main__":
     unittest.main()

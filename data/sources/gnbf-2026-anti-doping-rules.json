@@ -1,0 +1,16 @@
+{
+  "id": "gnbf-2026-anti-doping-rules",
+  "type": "sport_rule",
+  "title": "Anti-Doping-Regeln der GNBF e.V. (Stand: 18.07.2026)",
+  "authors": [
+    "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)"
+  ],
+  "year": 2026,
+  "url": "https://gnbf.net/wp-content/uploads/2026/08/Anti-Doping-Regeln-18.07.26.pdf",
+  "access_status": "open",
+  "publication_status": "published",
+  "related_source_ids": [
+    "wada-2026-prohibited-list"
+  ],
+  "last_checked": "2026-12-05"
+}

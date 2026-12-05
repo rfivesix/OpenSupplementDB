@@ -1,0 +1,22 @@
+{
+  "id": "wang-2022-running",
+  "type": "meta_analysis",
+  "title": "Effects of Caffeine Intake on Endurance Running Performance and Time to Exhaustion: A Systematic Review and Meta-Analysis",
+  "authors": [
+    "Ziyu Wang",
+    "Bopeng Qiu",
+    "Jie Gao",
+    "Juan Del Coso"
+  ],
+  "year": 2022,
+  "journal": "Nutrients",
+  "doi": "10.3390/nu15010148",
+  "pmid": "36615805",
+  "url": "https://doi.org/10.3390/nu15010148",
+  "license": "CC BY 4.0",
+  "access_status": "open",
+  "publication_status": "published",
+  "funding": "No external funding reported.",
+  "conflicts_of_interest": "None declared.",
+  "last_checked": "2026-12-05"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "stein-2020-crossfit-retraction",
+  "type": "correction",
+  "title": "Retraction: Stein, J.A. et al. The Effects of Acute Caffeine Supplementation on Performance in Trained CrossFit Athletes. Sports 2019, 7, 95",
+  "authors": [
+    "Jesse A. Stein",
+    "Melitza Ramirez",
+    "Katie M. Heinrich"
+  ],
+  "year": 2020,
+  "journal": "Sports",
+  "doi": "10.3390/sports8020024",
+  "pmid": "32085640",
+  "url": "https://doi.org/10.3390/sports8020024",
+  "access_status": "open",
+  "publication_status": "published",
+  "related_source_ids": [
+    "stein-2019-crossfit-retracted"
+  ],
+  "last_checked": "2026-12-05"
+}

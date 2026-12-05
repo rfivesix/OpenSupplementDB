@@ -1,0 +1,95 @@
+{
+  "id": "caffeine",
+  "status": "published",
+  "types": [
+    "dietary_supplement",
+    "drug"
+  ],
+  "classification_tags": [
+    "stimulant"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-05",
+  "updated_at": "2026-12-05",
+  "external_ids": {
+    "train_libre_supplement_code": "caffeine",
+    "pubchem_cid": "2519"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg"
+    ]
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Caffeine is not on the 2026 Prohibited List (effective 1 January 2026), so its presence alone is not an anti-doping rule violation. However, caffeine is included in the 2026 WADA Monitoring Program under Stimulants (In-Competition only) pursuant to World Anti-Doping Code Article 4.5 to detect potential patterns of misuse. Product contamination with prohibited stimulants and open-ended list classes remain relevant.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF members and GNBF-sanctioned competitions",
+      "status": "not_listed",
+      "conditions": "The GNBF Anti-Doping Rules (Stand: 18.07.2026) incorporate the current GNBF/WADA Prohibited List, which does not name caffeine. GNBF rules assign strict personal liability to athletes to ensure supplements are free of prohibited contaminants and require a 12-year doping-free declaration for competition entry. Other federation rules or future list updates can differ.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-1169-2011-labeling",
+      "domain": "law",
+      "authority": "European Parliament and Council of the European Union",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "Annex III Section 4 of Regulation (EU) No 1169/2011 requires mandatory warning wording ('High caffeine content. Not recommended for children or pregnant or breast-feeding women') and quantitative caffeine content (mg per 100 mL) in the same field of vision as the beverage name for drinks containing >150 mg/L caffeine (except coffee/tea beverages explicitly named as such), and specific consumer warnings and caffeine declaration for foods or food supplements with caffeine added for a physiological purpose.",
+      "effective_date": "2014-12-13",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "eu-1169-2011-caffeine-labeling"
+      ]
+    },
+    {
+      "id": "us-fda-food-supplement",
+      "domain": "law",
+      "authority": "U.S. Food and Drug Administration",
+      "jurisdiction": "United States",
+      "status": "conditional",
+      "conditions": "Under 21 CFR 182.1180, caffeine is Generally Recognized as Safe (GRAS) in cola-type beverages up to 0.02% (200 ppm); that listing does not confer automatic GRAS status on other foods or concentrated supplements. In April 2018 guidance, the FDA stated that dietary supplements consisting of or containing pure or highly concentrated caffeine sold in bulk directly to consumers are considered adulterated under the FD&C Act due to overdose risk.",
+      "effective_date": "2018-04-16",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "us-fda-21cfr182-1180",
+        "us-fda-2018-concentrated-caffeine"
+      ]
+    },
+    {
+      "id": "us-fda-otc-stimulant",
+      "domain": "medical_approval",
+      "authority": "U.S. Food and Drug Administration",
+      "jurisdiction": "United States",
+      "status": "conditional",
+      "conditions": "21 CFR Part 340 establishes the over-the-counter (OTC) drug monograph for oral stimulant / alertness-aid drug products containing caffeine, subject to monograph active-ingredient, labeling, and dosage-limit conditions. This OTC drug status is distinct from dietary supplements, conventional foods, and prescription neonatal caffeine citrate.",
+      "effective_date": "1989-02-28",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "us-fda-21cfr340-otc-stimulant"
+      ]
+    }
+  ]
+}

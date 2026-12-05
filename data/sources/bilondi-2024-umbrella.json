@@ -1,0 +1,25 @@
+{
+  "id": "bilondi-2024-umbrella",
+  "type": "meta_analysis",
+  "title": "The effect of caffeine supplementation on muscular strength and endurance: A meta-analysis of meta-analyses",
+  "authors": [
+    "Hossein Taghizadeh Bilondi",
+    "Hanieh Valipour",
+    "Sahar Khoshro",
+    "Parsa Jamilian",
+    "Alireza Ostadrahimi",
+    "Meysam Zarezadeh"
+  ],
+  "year": 2024,
+  "journal": "Heliyon",
+  "doi": "10.1016/j.heliyon.2024.e35025",
+  "pmid": "39170391",
+  "url": "https://doi.org/10.1016/j.heliyon.2024.e35025",
+  "access_status": "open",
+  "publication_status": "corrected",
+  "conflicts_of_interest": "None declared.",
+  "related_source_ids": [
+    "bilondi-2024-corrigendum"
+  ],
+  "last_checked": "2026-12-05"
+}

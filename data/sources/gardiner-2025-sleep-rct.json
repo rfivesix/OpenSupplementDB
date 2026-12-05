@@ -1,0 +1,27 @@
+{
+  "id": "gardiner-2025-sleep-rct",
+  "type": "randomized_trial",
+  "title": "Dose and timing effects of caffeine on subsequent sleep: a randomized clinical crossover trial",
+  "authors": [
+    "Carissa L. Gardiner",
+    "Jonathon Weakley",
+    "Louise M. Burke",
+    "Francesca Fernandez",
+    "Rich D. Johnston",
+    "Josh Leota",
+    "Suzanna Russell",
+    "Gabriella Munteanu",
+    "Andrew Townshend",
+    "Shona L. Halson"
+  ],
+  "year": 2025,
+  "journal": "SLEEP",
+  "doi": "10.1093/sleep/zsae230",
+  "pmid": "39377163",
+  "url": "https://doi.org/10.1093/sleep/zsae230",
+  "license": "CC BY 4.0",
+  "access_status": "open",
+  "publication_status": "published",
+  "conflicts_of_interest": "None declared (PMC disclosure statement).",
+  "last_checked": "2026-12-05"
+}

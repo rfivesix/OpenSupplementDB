@@ -1,0 +1,116 @@
+{
+  "substance_id": "caffeine",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Caffeine",
+  "short_description": "A methylxanthine stimulant found in coffee, tea, energy drinks, and supplements, studied for exercise performance, alertness, and sleep effects.",
+  "aliases": [
+    "Caffeine",
+    "1,3,7-Trimethylxanthine",
+    "Caffeine anhydrous"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is and common sources",
+      "text": "Caffeine (1,3,7-trimethylpurine-2,6-dione; molecular formula C8H10N4O2) is a naturally occurring methylxanthine alkaloid and central nervous system stimulant. {ref:pubchem-caffeine} Dietary exposure commonly comes from brewed coffee, tea, cola beverages, cocoa/chocolate products, and energy drinks, while supplemental and over-the-counter forms include capsules, tablets, pre-workout powders, liquid shots, chewing gums, and concentrated powders. {ref:efsa-2015-safety} {ref:guest-2021-issn-caffeine} {ref:cappelletti-2018-deaths} Caffeine content varies substantially by beverage preparation and serving size, and pure or highly concentrated caffeine powders and liquids carry a documented risk of dosing error and acute toxicity. {ref:efsa-2015-safety} {ref:cappelletti-2018-deaths}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "How it works and metabolism",
+      "text": "At typical dietary and supplemental concentrations, caffeine acts primarily as a non-selective antagonist of adenosine receptors (notably A1 and A2A receptors) in the central nervous system and peripheral tissues, counteracting adenosine-mediated drowsiness and modulating neurotransmitter release and perceived exertion. {ref:nehlig-2018-metabolism} {ref:mclellan-2016-cognition} Caffeine is rapidly absorbed after oral intake, though absorption kinetics depend on delivery form (for example, buccal absorption from chewing gum can elevate blood concentrations faster than swallowed capsules). {ref:miraftabi-2026-caffeine-gum} Roughly 95% of ingested caffeine is metabolized in the liver by cytochrome P450 1A2 (CYP1A2) via N-demethylation, predominantly to paraxanthine, with additional processing by N-acetyltransferase 2 (NAT2); clearance rates vary widely across individuals. {ref:nehlig-2018-metabolism}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "exercise-performance",
+      "kind": "effects",
+      "heading": "Strength, endurance and exercise performance",
+      "text": "An umbrella review of 21 meta-analyses rated as moderate-to-high methodological quality found ergogenic effects on average across aerobic endurance, muscular strength, muscular endurance, anaerobic power, jumping, and movement speed, generally with larger effects in aerobic than anaerobic tasks; however, 95% prediction intervals in some analyses included the null and most primary trials enrolled young men, so results cannot be assumed uniform across all tasks or populations. {ref:grgic-2020-umbrella} Meta-analyses of running (21 trials, n = 254, mostly men) and cycling (15 and 20 crossover studies) report faster time-trial completion, longer time to exhaustion, and higher mean power output on average, though conclusions on optimal lower vs moderate doses differ across reviews. {ref:wang-2022-running} {ref:chen-2024-cycling-tt} {ref:wu-2026-cycling} In female intermittent-sport athletes (6 meta-analyzed trials, n = 82), acute caffeine improved agility and vertical jump but not sprint performance, without detected differences across menstrual cycle phases. {ref:tan-2026-female-athletes} Caffeine chewing gum showed a trivial overall pooled effect (SMD = 0.195; low-certainty evidence), with clearer benefits in endurance/anaerobic tasks and trained users than in muscular strength or recreationally active cohorts. {ref:miraftabi-2026-caffeine-gum} For post-exercise recovery, a 2026 three-level meta-analysis (16 trials) found no clear benefit for perceptual or physiological recovery, a small fragile functional improvement, and impaired sleep recovery. {ref:zhang-2026-recovery}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "alertness-and-cognition",
+      "kind": "effects",
+      "heading": "Alertness, attention and withdrawal reversal",
+      "text": "A 2025 meta-analysis of 31 randomized, double-blind, placebo-controlled trials (1,455 rested healthy adults) found that pure caffeine acutely improved both reaction time (g = 0.28) and attention accuracy (g = 0.27); reaction time improved linearly with higher doses, whereas accuracy followed a quadratic curve that declined beyond an optimal dose. {ref:klove-2025-attention} Reviews of cognitive and occupational studies also report consistent improvements in alertness, vigilance, and reaction time during sleep restriction or sustained wakefulness, with less consistent effects on memory and complex executive decision-making. {ref:mclellan-2016-cognition} An ongoing scientific critique argues that apparent mood and cognitive benefits in habitual consumers after overnight abstinence largely reflect reversal of acute caffeine withdrawal rather than a net gain above a caffeine-naive baseline. {ref:james-2005-withdrawal-reversal} Because effects depend on baseline sleep, task complexity, and prior abstinence, cognitive findings in rested or sleep-deprived adults do not establish uniform benefits for higher-order judgment. {ref:mclellan-2016-cognition} {ref:klove-2025-attention}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "sleep",
+      "kind": "effects",
+      "heading": "Effects on sleep",
+      "text": "A 2023 meta-analysis of 24 studies reported that caffeine reduced subsequent total sleep time by an average of 45 minutes and sleep efficiency by 7%, lengthened sleep onset latency by 9 minutes and wake after sleep onset by 12 minutes, increased light sleep (N1), and reduced deep sleep (N3/N4). {ref:gardiner-2023-sleep} In a 2025 randomized crossover polysomnography trial of 23 young men, 100 mg consumed 12, 8, or 4 hours before bedtime produced no detected objective or subjective sleep disruption, whereas 400 mg impaired sleep initiation and architecture within 12 hours, increased fragmentation within 8 hours, and lowered perceived sleep quality by 34% when taken 4 hours before bed. {ref:gardiner-2025-sleep-rct} Among athletes taking 3–6 mg/kg before late afternoon or evening exercise (10 studies, n = 128), sleep efficiency fell slightly (-4.87%, sensitive to leave-one-out removal) while subjective sleep disruption was consistently pronounced, highlighting an objective-subjective disconnect. {ref:kocak-2025-evening-sleep} Similarly, the 14-day CRAVE randomized case-crossover trial (100 ambulatory adults) recorded 36 fewer minutes of nightly accelerometer sleep on caffeinated coffee days than on caffeine-avoidance days. {ref:marcus-2023-crave}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "tolerance-and-variability",
+      "kind": "evidence_summary",
+      "heading": "Habitual use, tolerance, withdrawal and individual variability",
+      "text": "In a 2022 meta-analysis of 60 exercise studies reporting habitual intake, acute caffeine remained ergogenic on average (SMD = 0.25) regardless of relative habitual consumption, pre-trial withdrawal duration, or whether the acute dose exceeded daily intake, though a 2026 meta-analysis of caffeine gum found non-significant effects in high habitual consumers. {ref:carvalho-2022-habitual} {ref:miraftabi-2026-caffeine-gum} Conversely, regular intake produces physiological dependence and a well-characterized withdrawal syndrome upon cessation: across 57 experimental and 9 survey studies, headache (50% incidence), fatigue, drowsiness, irritability, depressed mood, and difficulty concentrating typically began 12–24 hours after abstinence, peaked at 20–51 hours, lasted 2–9 days, and occurred even after stopping 100 mg/day. {ref:juliano-2004-withdrawal} Individual responses also vary with smoking, liver disease, hormonal status, and genetic variants in CYP1A2 and ADORA2A. {ref:nehlig-2018-metabolism} Although a 2024 meta-analysis (13 studies, n = 440) reported performance benefits in CYP1A2 AA and AC genotypes and impairment in CC genotypes (n = 34), excluding studies with reported conflicts of interest eliminated the genotype difference, leaving CYP1A2-guided personalization uncertain. {ref:barreto-2024-cyp1a2}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "amounts-and-timing",
+      "kind": "studied_amounts",
+      "heading": "Amounts and timing studied",
+      "text": "Exercise trials most commonly examine acute intakes of 3–6 mg/kg body mass consumed roughly 60 minutes before exercise, though benefits have also been observed below 3 mg/kg (e.g., around 2 mg/kg) in some protocols, whereas doses around 9 mg/kg increase adverse effects without consistent extra benefit. {ref:guest-2021-issn-caffeine} {ref:carvalho-2022-habitual} Meta-analyses disagree on whether <=3 mg/kg matches 4–6 mg/kg for cycling time trials, and chewing gum protocols typically deliver caffeine closer to exercise over 5–10 minutes of chewing. {ref:chen-2024-cycling-tt} {ref:wu-2026-cycling} {ref:miraftabi-2026-caffeine-gum} Cognitive attention trials frequently study absolute doses from ~40 mg up to >=200 mg, with accuracy declining at higher doses. {ref:klove-2025-attention} To protect sleep, meta-analytic modeling estimated cutoff windows of at least 8.8 hours before bedtime for a cup of coffee (107 mg) and 13.2 hours for a pre-workout serving (217.5 mg), while a controlled trial found 100 mg up to 4 hours before bed did not measurably disrupt sleep in moderate male consumers. {ref:gardiner-2023-sleep} {ref:gardiner-2025-sleep-rct} These studied ranges and EFSA's general safety thresholds (up to 200 mg single dose and 400 mg/day in healthy non-pregnant adults; 200 mg/day in pregnancy) are population-level context, not personalized dosing advice. {ref:efsa-2015-safety}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks-and-cardiovascular",
+      "kind": "risks",
+      "heading": "Side effects, cardiovascular outcomes and pregnancy",
+      "text": "Common acute side effects include jitteriness, anxiety, gastrointestinal discomfort, tachycardia, palpitations, and insomnia, particularly at higher doses or late in the day. {ref:guest-2021-issn-caffeine} {ref:gardiner-2025-sleep-rct} A dose-response meta-analysis of 8 randomized trials found that caffeine supplementation increased systolic blood pressure by 1.94 mmHg and diastolic blood pressure by 1.66 mmHg on average, with diastolic increases prominent above 400 mg/day and in trials exceeding 9 weeks. {ref:abbas-hashemi-2023-bp} In the 14-day CRAVE randomized trial (100 healthy adults), caffeinated coffee did not significantly increase daily premature atrial contractions (58 vs 53; p = 0.10) but was associated with more premature ventricular contractions (154 vs 102; rate ratio 1.51) alongside higher step counts. {ref:marcus-2023-crave} Regarding pregnancy, EFSA concluded that habitual intake up to 200 mg/day raises no safety concern for the fetus, whereas a 2021 narrative review of observational studies argued that dose-response associations with miscarriage, stillbirth, and low birth weight show no safe threshold; causation remains debated because observational data are vulnerable to confounding and recall bias. {ref:efsa-2015-safety} {ref:james-2021-pregnancy} Severe intoxications (seizures, arrhythmias) occur at plasma levels >=15 mg/L, and a systematic review documented 92 fatal caffeine-only poisonings, underscoring risks from concentrated powders and tablets. {ref:cappelletti-2018-deaths} {ref:us-fda-2018-concentrated-caffeine}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Drug interactions and product quality",
+      "text": "Because caffeine clearance depends heavily on hepatic CYP1A2, strong CYP1A2 inhibitors can cause marked caffeine accumulation and intoxication symptoms. In a randomized crossover pharmacokinetic study of 8 healthy volunteers, fluvoxamine reduced median total caffeine clearance from 107 to 21 mL/min and prolonged elimination half-life from 5 to 31 hours. {ref:jeppesen-1996-fluvoxamine} Other CYP1A2 inhibitors (such as ciprofloxacin), combined oral contraceptives, late pregnancy, and liver impairment also substantially slow caffeine elimination, whereas smoking induces CYP1A2 and accelerates clearance. {ref:nehlig-2018-metabolism} People taking interacting medications, with cardiovascular or psychiatric conditions, or who are pregnant should seek individualized clinical advice. For competitive athletes, commercial pre-workout and multi-ingredient caffeine supplements carry contamination risks with prohibited stimulants or prohormones; under anti-doping rules such as those of WADA and GNBF, athletes bear strict personal responsibility for prohibited substances detected in their samples regardless of product labeling. {ref:gnbf-2026-anti-doping-rules}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations-and-critique",
+      "kind": "limitations",
+      "heading": "Study quality, bias, corrections and retractions",
+      "text": "Caffeine research has important methodological limits: primary trials often enroll small samples of young men, leaving women, older adults, and adolescent athletes underrepresented, and overlapping trials are repeatedly pooled across meta-analyses. {ref:grgic-2020-umbrella} {ref:tan-2026-female-athletes} Blinding is frequently imperfect because stimulants produce recognizable physiological cues; a 2026 meta-analysis of 17 deceptive placebo-caffeine studies found a pooled performance effect of d = 0.49, but rated all trials at unclear or high risk of bias and overall evidence quality as low. {ref:hurst-2026-placebo} Commercial and advisory ties are common in sports nutrition: for instance, several authors of the ISSN position stand disclosed supplement-industry funding or advisory roles, and in Barreto et al. (2024), excluding studies with reported conflicts of interest abolished the apparent CYP1A2 CC-genotype disadvantage. {ref:guest-2021-issn-caffeine} {ref:barreto-2024-cyp1a2} Corrections and retractions also affect this literature: a 2024 umbrella meta-analysis on muscular strength and endurance required a formal corrigendum for citation, table, and reference-list errors, and a 2019 CrossFit crossover trial was retracted after a data-entry inversion across six subjects shifted the apparent caffeine benefit to a learning effect. {ref:bilondi-2024-umbrella} {ref:bilondi-2024-corrigendum} {ref:stein-2019-crossfit-retracted} {ref:stein-2020-crossfit-retraction} Open peer-review reports on a 2024 youth-athlete trial likewise highlighted gaps in sample-size justification, habitual-intake assessment, and placebo reporting. {ref:ghazaleh-2024-youth-anaerobic} {ref:ghazaleh-2024-peer-review}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and legal context",
+      "text": "As checked on 5 December 2026, caffeine is not listed on WADA's 2026 Prohibited List (effective 1 January 2026), meaning its detection alone is not an anti-doping rule violation. {ref:wada-2026-prohibited-list} However, WADA includes caffeine in its 2026 Monitoring Program under Stimulants (In-Competition only) pursuant to World Anti-Doping Code Article 4.5 to track patterns of misuse; monitoring is distinct from prohibition. {ref:wada-2026-monitoring-program} GNBF's Anti-Doping Rules (Stand 18.07.2026) follow the GNBF/WADA Prohibited List and enforce strict liability for prohibited contaminants in supplements. {ref:gnbf-2026-anti-doping-rules} In the European Union, Regulation (EU) No 1169/2011 (Annex III Section 4) mandates high-caffeine warnings and mg/100 mL declarations on beverages exceeding 150 mg/L (other than coffee/tea named as such) and specific warnings on foods or supplements with added caffeine. {ref:eu-1169-2011-caffeine-labeling} In the United States, 21 CFR 182.1180 lists caffeine as GRAS in cola-type beverages up to 0.02%, 2018 FDA guidance classifies bulk pure or highly concentrated consumer caffeine supplements as adulterated, and 21 CFR Part 340 governs OTC stimulant drug products; statuses vary by product category, jurisdiction, and date. {ref:us-fda-21cfr182-1180} {ref:us-fda-2018-concentrated-caffeine} {ref:us-fda-21cfr340-otc-stimulant}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}
