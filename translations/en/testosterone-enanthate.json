@@ -1,0 +1,62 @@
+{
+  "substance_id": "testosterone-enanthate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Testosterone Enanthate",
+  "short_description": "An esterified prodrug of testosterone (72.0% free testosterone by mass) administered intramuscularly or via weekly subcutaneous auto-injector for male hypogonadism.",
+  "aliases": [
+    "Testosterone enanthate",
+    "Testosterone heptanoate",
+    "Xyosted"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is",
+      "text": "Testosterone enanthate (molecular formula C26H40O3; molecular weight 400.6) is the heptanoic (enanthate) ester prodrug of testosterone, containing approximately 72.0% unesterified testosterone by molecular weight. {ref:pubchem-testosterone-enanthate} {ref:pubchem-testosterone} Milligram amounts of testosterone enanthate are therefore not equivalent milligram-for-milligram to free testosterone. See the parent Testosterone entry for the full cross-formulation evidence synthesis. {ref:pubchem-testosterone-enanthate} {ref:shoskes-2016-trt-pharmacology}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Pharmacokinetics and routes of administration",
+      "text": "Esterification slows oil-depot absorption after parenteral injection, after which serum esterases cleave the enanthate ester to release active testosterone. {ref:shoskes-2016-trt-pharmacology} Historically administered intramuscularly every 1 to 4 weeks (often producing post-injection peaks and pre-dose troughs), testosterone enanthate is also formulated in a weekly subcutaneous auto-injector; in a 52-week single-arm dose-adjusted trial (n = 150 hypogonadal men), weekly 50–100 mg subcutaneous dosing achieved mean trough levels of 487.2 ng/dL with attenuated peak-to-trough fluctuations and >95% reporting no injection-related pain. {ref:shoskes-2016-trt-pharmacology} {ref:kaminetsky-2019-sc-enanthate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "medical-use-and-evidence",
+      "kind": "effects",
+      "heading": "Medical use and studied populations",
+      "text": "Approved prescription indications cover adult male hypogonadism due to confirmed primary or hypogonadotropic deficiency, with dosing titrated to physiologic serum testosterone rather than athletic enhancement. {ref:bhasin-2018-endocrine-guideline} {ref:dailymed-xyosted-2026} In experimental trials of healthy young eugonadal men, 10–20 weeks of intramuscular testosterone enanthate (125 to 600 mg/week) produced dose-dependent increases in fat-free mass, muscle cross-sectional area, and strength (enhanced further by resistance training), while suppressing endogenous gonadotropins; those short-term research models do not establish long-term safety for non-medical enhancement. {ref:bhasin-1996-supraphysiologic} {ref:bhasin-2001-dose-response}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks-and-interactions",
+      "kind": "risks",
+      "heading": "Risks, monitoring and interactions",
+      "text": "In the 52-week subcutaneous enanthate trial, the most frequent treatment-emergent adverse events leading to discontinuation were increased hematocrit, hypertension, and elevated PSA. {ref:kaminetsky-2019-sc-enanthate} FDA prescribing information includes warnings regarding blood pressure increases, polycythemia, venous thromboembolism, spermatogenic suppression, hepatic/edema risks, and interactions with oral anticoagulants, insulin/hypoglycemics, and corticosteroids; non-medical supraphysiologic use is associated with severe cardiovascular and mortality risks in observational AAS cohorts. {ref:dailymed-xyosted-2026} {ref:windfeld-mathiasen-2024-aas-mortality} {ref:windfeld-mathiasen-2025-aas-cv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and legal context",
+      "text": "As an ester of testosterone, testosterone enanthate is prohibited at all times under WADA S1.1 (subject to applicable TUE criteria) and prohibited without medical exception under GNBF rules. {ref:wada-2026-prohibited-list} {ref:wada-2023-tue-male-hypogonadism} {ref:gnbf-2026-anti-doping-rules} It is a Schedule III controlled substance in the United States, a prescription medicine in Germany/EU, and subject to Germany's 632 mg free-testosterone 'not-insignificant quantity' threshold under the DmMV (~878 mg as the enanthate ester). {ref:us-dea-21cfr1308-13-schedule3} {ref:de-antidopg-dmmv-testosterone} {ref:pubchem-testosterone-enanthate} The WADA 2027 list also prohibits exogenously administered testosterone and its esters at all times from 1 January 2027. {ref:wada-2027-prohibited-list}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

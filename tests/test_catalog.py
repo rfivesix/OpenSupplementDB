@@ -443,6 +443,118 @@ class RepositoryCatalogTest(unittest.TestCase):
                 relations,
             )
 
+    def test_live_catalog_testosterone_and_ester_entries(self):
+        esters = [
+            "testosterone-enanthate",
+            "testosterone-cypionate",
+            "testosterone-propionate",
+            "testosterone-undecanoate",
+        ]
+        all_ids = ["testosterone", *esters]
+        catalog = load_catalog(ROOT)
+        substances = {item["id"]: item for item in catalog["substance"]}
+        for sid in all_ids:
+            self.assertIn(sid, substances)
+            record = substances[sid]
+            self.assertEqual(record["status"], "published")
+            self.assertEqual(record["types"], ["hormone", "drug"])
+            self.assertEqual(
+                record["classification_tags"],
+                ["anabolic_agent", "performance_enhancing_drug", "prescription_drug"],
+            )
+            self.assertEqual(record["tracking"], {"enabled": True, "units": ["mg"]})
+            self.assertNotIn("nutrient_mappings", record)
+
+        self.assertEqual(substances["testosterone"]["related_ids"], esters)
+        for ester in esters:
+            self.assertEqual(substances[ester]["parent_id"], "testosterone")
+
+        output = self.temp_build_dir()
+        manifest = build_catalog(
+            ROOT, output, "test-live", "https://example.org/releases/test-live"
+        )
+        self.assertEqual(manifest["substance_count"], len(substances))
+        self.assertEqual(manifest["source_count"], len(catalog["source"]))
+
+        with sqlite3.connect(output / "opensupplementdb.sqlite") as db:
+            self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+
+            sub_rels = set(
+                db.execute(
+                    "SELECT substance_id, related_id, relation FROM substance_relations WHERE substance_id IN ({}) OR related_id = 'testosterone'".format(
+                        ",".join("?" for _ in all_ids)
+                    ),
+                    all_ids,
+                ).fetchall()
+            )
+            for ester in esters:
+                self.assertIn((ester, "testosterone", "parent"), sub_rels)
+                self.assertIn(("testosterone", ester, "related"), sub_rels)
+
+            for sid in all_ids:
+                tr_row = db.execute(
+                    "SELECT status, record_json FROM translations WHERE substance_id = ? AND language = ?",
+                    (sid, "en"),
+                ).fetchone()
+                self.assertIsNotNone(tr_row, sid)
+                self.assertEqual(tr_row[0], "ai_generated_source")
+                tr_record = json.loads(tr_row[1])
+                self.assertIsNone(tr_record["reviewed_by"])
+                self.assertIsNone(tr_record["reviewed_at"])
+                expected_sections = 12 if sid == "testosterone" else 5
+                self.assertEqual(len(tr_record["sections"]), expected_sections)
+                for sec in tr_record["sections"]:
+                    self.assertIsNone(sec["last_reviewed"])
+
+                ref_rows = db.execute(
+                    """
+                    SELECT ss.section_id, ss.source_id, s.id
+                    FROM section_sources ss
+                    LEFT JOIN sources s ON s.id = ss.source_id
+                    WHERE ss.substance_id = ? AND ss.language = ?
+                    """,
+                    (sid, "en"),
+                ).fetchall()
+                self.assertGreaterEqual(len(ref_rows), expected_sections)
+                for section_id, source_id, joined_id in ref_rows:
+                    self.assertEqual(source_id, joined_id, f"Unresolved ref in {sid}/{section_id}")
+
+                nm_count = db.execute(
+                    "SELECT COUNT(*) FROM nutrient_mappings WHERE substance_id = ?",
+                    (sid,),
+                ).fetchone()[0]
+                self.assertEqual(nm_count, 0)
+
+            reg_rows = {
+                row[0]: (row[1], row[2])
+                for row in db.execute(
+                    "SELECT id, domain, status FROM regulatory_statuses WHERE substance_id = 'testosterone'"
+                ).fetchall()
+            }
+            self.assertEqual(
+                reg_rows,
+                {
+                    "wada-2026": ("sport", "prohibited"),
+                    "wada-2027": ("sport", "prohibited"),
+                    "gnbf-2026": ("sport", "prohibited"),
+                    "us-dea-schedule-3": ("law", "restricted"),
+                    "de-antidopg-dmmv": ("law", "restricted"),
+                    "us-fda-prescription": ("medical_approval", "conditional"),
+                    "eu-ema-2014-referral": ("medical_approval", "conditional"),
+                },
+            )
+
+            src_rels = set(
+                db.execute(
+                    "SELECT source_id, related_source_id FROM source_relations"
+                ).fetchall()
+            )
+            self.assertIn(("vigen-2013-va-cohort", "vigen-2014-correction-language"), src_rels)
+            self.assertIn(("vigen-2013-va-cohort", "vigen-2014-correction-exclusions"), src_rels)
+            self.assertIn(("borst-2014-route-cv", "borst-2014-peer-review"), src_rels)
+            self.assertIn(("glaser-2026-pellets-retracted", "glaser-2026-pellets-retraction"), src_rels)
+
     def temp_build_dir(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)

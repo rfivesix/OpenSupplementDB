@@ -1,0 +1,60 @@
+{
+  "substance_id": "testosterone-propionate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Testosterone Propionate",
+  "short_description": "A short-acting injectable esterified prodrug of testosterone (83.7% free testosterone by mass) largely superseded in routine clinical replacement.",
+  "aliases": [
+    "Testosterone propionate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is",
+      "text": "Testosterone propionate (molecular formula C22H32O3; molecular weight 344.5) is a short-chain (3-carbon) fatty-acid ester prodrug of testosterone, containing approximately 83.7% unesterified testosterone by molecular weight. {ref:pubchem-testosterone-propionate} {ref:pubchem-testosterone} See the parent Testosterone entry for comprehensive clinical, performance, and long-term safety evidence. {ref:pubchem-testosterone-propionate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Pharmacokinetics and formulation context",
+      "text": "Because the propionate ester is shorter and less lipophilic than enanthate, cypionate, or undecanoate, intramuscular injection yields a rapid serum peak and short duration of action requiring frequent administration (every 2–3 days). {ref:shoskes-2016-trt-pharmacology} Consequently, routine contemporary clinical hypogonadism guidelines generally favor longer-acting parenteral esters, transdermal gels, or approved oral undecanoate over testosterone propionate. {ref:bhasin-2018-endocrine-guideline} {ref:shoskes-2016-trt-pharmacology}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "medical-use-and-evidence",
+      "kind": "effects",
+      "heading": "Clinical evidence and limitations",
+      "text": "Once hydrolysed in vivo, testosterone propionate delivers the same active hormone—testosterone—as other esters, so general androgen receptor, body-composition, and spermatogenic effects apply in proportion to systemic exposure. {ref:shoskes-2016-trt-pharmacology} {ref:liu-2006-spermatogenesis} However, large modern randomized safety trials such as TRAVERSE (transdermal gel) and contemporary phase 3 TRT registration studies evaluated other formulations rather than testosterone propionate. {ref:lincoff-2023-traverse-cv} {ref:shoskes-2016-trt-pharmacology}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks-and-interactions",
+      "kind": "risks",
+      "heading": "Risks, contraindications and interactions",
+      "text": "Testosterone propionate shares the class risks of parenteral testosterone, including HPG axis and spermatogenic suppression, erythrocytosis, blood pressure elevations, prostate/breast cancer contraindications, and interactions with anticoagulants and glucose-lowering agents. {ref:bhasin-2018-endocrine-guideline} {ref:ponce-2018-trt-meta} Illicit non-medical anabolic-androgenic steroid use is strongly associated with cardiovascular disease and increased mortality in observational cohorts. {ref:windfeld-mathiasen-2024-aas-mortality} {ref:windfeld-mathiasen-2025-aas-cv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and legal context",
+      "text": "Testosterone propionate is prohibited at all times in sport under WADA S1.1 and GNBF Anti-Doping Rules. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} In the United States it falls under Schedule III of the Controlled Substances Act (21 CFR 1308.13(f)), and in Germany non-medical sports doping possession is subject to the AntiDopG/DmMV 632 mg free-testosterone threshold (~755 mg as the propionate ester). {ref:us-dea-21cfr1308-13-schedule3} {ref:de-antidopg-dmmv-testosterone} {ref:pubchem-testosterone-propionate} The WADA 2027 list also prohibits exogenously administered testosterone and its esters at all times from 1 January 2027. {ref:wada-2027-prohibited-list}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

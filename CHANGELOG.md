@@ -4,10 +4,13 @@
 
 ### Changed
 
+- Clarified testosterone TUE guidance and fertility-recovery evidence, and added separately dated WADA 2027 statuses.
+
 - Schema version 2 adds an honest unreviewed AI source status and nullable unknown publication years and review dates; version 1 clients must not import it.
 
 ### Added
 
+- Testosterone evidence entry and four pharmaceutical ester child records (`testosterone-enanthate`, `testosterone-cypionate`, `testosterone-propionate`, `testosterone-undecanoate`), verified source records (including TRAVERSE, TTrials, AAS observational cohorts, WADA/GNBF/FDA/EMA/AntiDopG-DmMV statuses, Vigen 2014 corrections, Borst 2014 open peer review, and Glaser 2026 retraction), and research documentation (`ai_generated_source` status).
 - Caffeine evidence entry, structured source records (including WADA Monitoring Program, GNBF rules, EFSA/EU/FDA records, open peer review, correction, and retraction links), Train Libre identity/unit alignment without ambiguous nutrient mappings, and research documentation (`ai_generated_source` status).
 - Creatine monohydrate evidence entry, source records and research documentation; explicit unreviewed AI-generated English source status.
 - Initial empty catalog, machine-readable schemas, validation, SQLite build and GitHub release pipeline.

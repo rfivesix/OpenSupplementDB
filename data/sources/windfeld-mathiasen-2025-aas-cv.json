@@ -1,0 +1,28 @@
+{
+  "id": "windfeld-mathiasen-2025-aas-cv",
+  "type": "observational_study",
+  "title": "Cardiovascular Disease in Anabolic Androgenic Steroid Users",
+  "authors": [
+    "Josefine Windfeld-Mathiasen",
+    "Ida M. Heerfordt",
+    "Kim Peder Dalhoff",
+    "Jon Trærup Andersen",
+    "Michael Asger Andersen",
+    "Karl Sebastian Johansson",
+    "Tor Biering-Sørensen",
+    "Flemming Javier Olsen",
+    "Henrik Horwitz"
+  ],
+  "year": 2025,
+  "journal": "Circulation",
+  "doi": "10.1161/CIRCULATIONAHA.124.071117",
+  "pmid": "39945117",
+  "url": "https://doi.org/10.1161/CIRCULATIONAHA.124.071117",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "conflicts_of_interest": "K.P. Dalhoff served on the Board of Anti Doping Danmark (2015–2020); M.A. Andersen worked at Novo Nordisk (2023–2024); other authors reported none.",
+  "related_source_ids": [
+    "windfeld-mathiasen-2024-aas-mortality"
+  ],
+  "last_checked": "2026-12-05"
+}

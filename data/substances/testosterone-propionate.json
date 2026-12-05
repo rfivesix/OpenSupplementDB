@@ -1,0 +1,101 @@
+{
+  "id": "testosterone-propionate",
+  "status": "published",
+  "types": [
+    "hormone",
+    "drug"
+  ],
+  "classification_tags": [
+    "anabolic_agent",
+    "performance_enhancing_drug",
+    "prescription_drug"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-05",
+  "updated_at": "2026-12-05",
+  "parent_id": "testosterone",
+  "external_ids": {
+    "pubchem_cid": "5995"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg"
+    ]
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "prohibited",
+      "conditions": "Exogenously administered testosterone and its esters are prohibited at all times under S1.1. Therapeutic Use Exemptions (TUEs) require assessment under the applicable international criteria. WADA publishes distinct guidance for male hypogonadism and gender-affirming treatment. A TUE decision and sporting eligibility are separate matters.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2023-tue-male-hypogonadism",
+        "wada-2025-testosterone-tue-guidance"
+      ]
+    },
+    {
+      "id": "wada-2027",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "prohibited",
+      "conditions": "Exogenously administered testosterone and its esters are prohibited at all times under S1.1. Therapeutic Use Exemptions (TUEs) require assessment under the applicable international criteria. WADA publishes distinct guidance for male hypogonadism and gender-affirming treatment. A TUE decision and sporting eligibility are separate matters. The 2027 list takes effect on 1 January 2027.",
+      "effective_date": "2027-01-01",
+      "expires_at": null,
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "wada-2027-prohibited-list",
+        "wada-2023-tue-male-hypogonadism",
+        "wada-2025-testosterone-tue-guidance"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF members and GNBF-sanctioned competitions",
+      "status": "prohibited",
+      "conditions": "Prohibited at all times under GNBF Anti-Doping Rules (Stand: 18.07.2026), including with medical prescription or indication; 12-year doping-free declaration required.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "us-dea-schedule-3",
+      "domain": "law",
+      "authority": "U.S. Drug Enforcement Administration",
+      "jurisdiction": "United States",
+      "status": "restricted",
+      "conditions": "Schedule III controlled substance under 21 CFR 1308.13(f) (testosterone and its esters); prescription and DEA authorization required.",
+      "effective_date": "1991-02-27",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "us-dea-21cfr1308-13-schedule3"
+      ]
+    },
+    {
+      "id": "de-antidopg-dmmv",
+      "domain": "law",
+      "authority": "Federal Republic of Germany (AntiDopG / DmMV)",
+      "jurisdiction": "Germany",
+      "status": "restricted",
+      "conditions": "Subject to German prescription/anti-doping statutes. Under the DmMV, the 'not-insignificant quantity' threshold for injectable testosterone is 632 mg calculated as free testosterone (testosterone propionate is approximately 83.7% free testosterone by molecular weight).",
+      "effective_date": "2023-06-29",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "de-antidopg-dmmv-testosterone",
+        "pubchem-testosterone-propionate"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "substance_id": "testosterone-undecanoate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Testosterone Undecanoate",
+  "short_description": "A long-chain esterified prodrug of testosterone (63.2% free testosterone by mass) approved in distinct long-acting intramuscular and food-dependent oral formulations.",
+  "aliases": [
+    "Testosterone undecanoate",
+    "Aveed",
+    "Nebido",
+    "Jatenzo"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is",
+      "text": "Testosterone undecanoate (molecular formula C30H48O3; molecular weight 456.7) is a long-chain 11-carbon fatty-acid ester prodrug of testosterone containing approximately 63.2% unesterified testosterone by molecular weight. {ref:pubchem-testosterone-undecanoate} {ref:pubchem-testosterone} Unlike shorter esters, testosterone undecanoate is used clinically in two pharmacologically distinct prescription routes: an ultra-long-acting intramuscular oil injection and oral lipid-based capsules. {ref:shoskes-2016-trt-pharmacology} {ref:swerdloff-2020-oral-undecanoate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Route-specific pharmacokinetics (IM vs. oral)",
+      "text": "Deep intramuscular injection of testosterone undecanoate in oil creates a slow-release depot administered after an initial loading interval only every 10 to 14 weeks (or 10 weeks in US labeling). {ref:shoskes-2016-trt-pharmacology} {ref:dailymed-aveed-2026} By contrast, oral liquid-filled testosterone undecanoate capsules are absorbed primarily via the intestinal lymphatic system when taken with food, bypassing first-pass hepatic inactivation and requiring twice-daily administration with meals; in a phase 3 open-label active-controlled trial (n = 166 oral vs. 56 topical), 87% achieved eugonadal average testosterone concentrations. {ref:swerdloff-2020-oral-undecanoate} {ref:dailymed-jatenzo-2026}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "medical-use-and-evidence",
+      "kind": "effects",
+      "heading": "Approved medical uses and trial evidence",
+      "text": "Both intramuscular and oral testosterone undecanoate are approved solely as prescription replacement therapy for adult men with confirmed primary or hypogonadotropic hypogonadism (safety and efficacy are not established in age-related hypogonadism under US labeling). {ref:dailymed-aveed-2026} {ref:dailymed-jatenzo-2026} {ref:bhasin-2018-endocrine-guideline} In an 18-week placebo-controlled trial of 67 obese men with severe obstructive sleep apnea receiving 1,000 mg intramuscular undecanoate at weeks 0, 6, and 12 alongside a hypocaloric diet, sleep-disordered breathing worsened transiently at week 7 (oxygen desaturation index +10.3 events/hour) before returning to no significant difference at week 18. {ref:hoyos-2012-osa-undecanoate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks-and-interactions",
+      "kind": "risks",
+      "heading": "Formulation-specific risks and warnings",
+      "text": "Intramuscular testosterone undecanoate carries an FDA Boxed Warning for serious pulmonary oil microembolism (POME) reactions (cough urge, dyspnea, chest pain, syncope) and anaphylaxis, requiring certified-facility distribution under the Aveed REMS program and 30 minutes of post-injection medical observation. {ref:dailymed-aveed-2026} Oral testosterone undecanoate does not carry a POME REMS, but increased mean systolic blood pressure by 3 to 5 mmHg in phase 3 ambulatory monitoring and carries blood pressure warnings alongside class risks (polycythemia, VTE, fertility suppression, and interactions with anticoagulants, insulin/hypoglycemics, and corticosteroids). {ref:swerdloff-2020-oral-undecanoate} {ref:dailymed-jatenzo-2026}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and legal context",
+      "text": "Testosterone undecanoate is prohibited at all times in sport under WADA S1.1 and GNBF Anti-Doping Rules. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} In the United States it is a Schedule III controlled substance (21 CFR 1308.13) with separate FDA approvals for IM Aveed (REMS) and oral Jatenzo. {ref:us-dea-21cfr1308-13-schedule3} {ref:dailymed-aveed-2026} {ref:dailymed-jatenzo-2026} Under Germany's AntiDopG/DmMV, the 'not-insignificant quantity' free-testosterone threshold depends on route: 1,500 mg for oral forms (~2,375 mg as undecanoate) and 632 mg for injectable forms (~1,001 mg as undecanoate). {ref:de-antidopg-dmmv-testosterone} {ref:pubchem-testosterone-undecanoate} The WADA 2027 list also prohibits exogenously administered testosterone and its esters at all times from 1 January 2027. {ref:wada-2027-prohibited-list}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

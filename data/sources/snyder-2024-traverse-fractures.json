@@ -1,0 +1,29 @@
+{
+  "id": "snyder-2024-traverse-fractures",
+  "type": "randomized_trial",
+  "title": "Testosterone Treatment and Fractures in Men with Hypogonadism",
+  "authors": [
+    "Peter J. Snyder",
+    "Douglas C. Bauer",
+    "Susan S. Ellenberg",
+    "Jane A. Cauley",
+    "Kevin A. Buhr",
+    "Shalender Bhasin",
+    "Michael G. Miller",
+    "Nader S. Khan",
+    "Xue Li",
+    "Steven E. Nissen"
+  ],
+  "year": 2024,
+  "journal": "New England Journal of Medicine",
+  "doi": "10.1056/NEJMoa2308836",
+  "pmid": "38231621",
+  "url": "https://doi.org/10.1056/NEJMoa2308836",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "funding": "Funded by AbbVie and TRAVERSE consortium sponsors.",
+  "related_source_ids": [
+    "lincoff-2023-traverse-cv"
+  ],
+  "last_checked": "2026-12-05"
+}

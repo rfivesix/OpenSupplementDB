@@ -1,0 +1,18 @@
+{
+  "id": "vigen-2014-correction-language",
+  "type": "correction",
+  "title": "Incorrect Language [Correction to: Association of Testosterone Therapy With Mortality, Myocardial Infarction, and Stroke in Men With Low Testosterone Levels]",
+  "authors": [
+    "JAMA Editors"
+  ],
+  "year": 2014,
+  "journal": "JAMA",
+  "doi": "10.1001/jama.2013.283704",
+  "url": "https://doi.org/10.1001/jama.2013.283704",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "related_source_ids": [
+    "vigen-2013-va-cohort"
+  ],
+  "last_checked": "2026-12-05"
+}

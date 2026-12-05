@@ -1,0 +1,126 @@
+{
+  "substance_id": "testosterone",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Testosterone",
+  "short_description": "An endogenous androgenic-anabolic steroid hormone and prescription medication administered in unesterified and esterified forms for diagnosed hypogonadism.",
+  "aliases": [
+    "Testosterone",
+    "17beta-Hydroxyandrost-4-en-3-one",
+    "Testosterone gel",
+    "Testosterone replacement therapy"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is and endogenous vs. exogenous testosterone",
+      "text": "Testosterone (molecular formula C19H28O2; molecular weight 288.4) is the primary endogenous androgenic-anabolic steroid hormone in humans, synthesized mainly by testicular Leydig cells in men and in smaller amounts by the ovaries and adrenal cortex in women. {ref:pubchem-testosterone} {ref:bhasin-2018-endocrine-guideline} Endogenous secretion is pulsatile and follows a circadian rhythm driven by the hypothalamic-pituitary-gonadal (HPG) axis via gonadotropin-releasing hormone (GnRH), luteinizing hormone (LH), and follicle-stimulating hormone (FSH). {ref:bhasin-2018-endocrine-guideline} Pharmaceutical testosterone delivers exogenous hormone via transdermal gels or patches, nasal gel, buccal systems, subdermal pellets, or injectable and oral fatty-acid esters; unlike endogenous pulsatile secretion, exogenous administration produces sustained or peak-and-trough systemic exposure depending on the route and formulation and suppresses endogenous gonadotropins through negative feedback. {ref:shoskes-2016-trt-pharmacology} {ref:bhasin-2018-endocrine-guideline}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism-and-esters",
+      "kind": "mechanism",
+      "heading": "Mechanisms of action and pharmaceutical esters",
+      "text": "Testosterone binds directly to intracellular androgen receptors to regulate gene transcription and is also locally converted by 5alpha-reductase into dihydrotestosterone (DHT) and by aromatase into estradiol, mediating androgenic, anabolic, hematologic, bone, and neuroendocrine effects. {ref:shoskes-2016-trt-pharmacology} {ref:bhasin-2018-endocrine-guideline} Unesterified oral testosterone undergoes extensive first-pass hepatic metabolism, so pharmaceutical preparations either bypass the liver (transdermal, subcutaneous, intramuscular, nasal, buccal, subdermal) or esterify the 17beta-hydroxyl group to slow depot release or enable lymphatic absorption. {ref:shoskes-2016-trt-pharmacology} {ref:swerdloff-2020-oral-undecanoate} Because each ester adds fatty-acid mass, labeled milligram doses are not equivalent to free testosterone: testosterone propionate (MW 344.5) is ~83.7% testosterone, enanthate (MW 400.6) ~72.0%, cypionate (MW 412.6) ~69.9%, and undecanoate (MW 456.7) ~63.2%. {ref:pubchem-testosterone} {ref:pubchem-testosterone-propionate} {ref:pubchem-testosterone-enanthate} {ref:pubchem-testosterone-cypionate} {ref:pubchem-testosterone-undecanoate} Longer hydrophobic side chains generally lengthen intramuscular depot release—ranging from short-acting propionate to weekly/biweekly enanthate and cypionate (also studied via weekly subcutaneous auto-injector) and 10–14 week intramuscular undecanoate—whereas oral undecanoate uses lipid lymphatic transport when taken with food. {ref:shoskes-2016-trt-pharmacology} {ref:kaminetsky-2019-sc-enanthate} {ref:swerdloff-2020-oral-undecanoate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "medical-use",
+      "kind": "medical_use",
+      "heading": "Approved medical uses vs. non-medical enhancement",
+      "text": "For men with suspected hypogonadism, the cited clinical guideline recommends diagnosing testosterone deficiency only when symptoms are accompanied by unequivocally low morning serum testosterone on repeated measurement, followed by evaluation of the underlying cause. {ref:bhasin-2018-endocrine-guideline} {ref:ema-2014-testosterone-referral} In symptomatic older men with low testosterone (<275 to <300 ng/dL), large randomized trials found moderate improvements in sexual activity and desire (sustained at 24 months in TRAVERSE) and small improvements in mood/depressive symptoms, without improvements in vitality or erectile function in TRAVERSE or clear benefit in age-related decline without pathology. {ref:snyder-2016-ttrials} {ref:pencina-2024-traverse-sexual} An international consensus statement supports short-term transdermal testosterone for postmenopausal women only for hypoactive sexual desire disorder (HSDD) within premenopausal physiologic concentrations. {ref:davis-2019-women-consensus} By contrast, non-medical use for physique or athletic enhancement typically involves supraphysiologic doses and multi-drug combinations without diagnostic deficiency or clinical monitoring. {ref:pope-2014-ped-statement}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "muscle-and-performance",
+      "kind": "effects",
+      "heading": "Muscle mass, strength, body composition and physical performance",
+      "text": "Effects on body composition and physical performance depend heavily on baseline gonadal status, sex, dose, route, and duration. In middle-aged and older men with low or low-normal testosterone, a meta-analysis of 31 fat-free mass (FFM) and 17 strength RCTs reported larger average gains with intramuscular TRT (+5.7% FFM; 10–13% strength gains) than with transdermal TRT (+1.7% FFM; +2–5% total/upper-body strength and no significant lower-body strength change), while the 1-year Testosterone Trials in older men using gel showed a significant 50-meter walking-distance responder increase only across the combined cohort (20.5% vs. 12.6%) and no vitality benefit. {ref:skinner-2018-route-muscle} {ref:snyder-2016-ttrials} In healthy eugonadal men aged 19–40, a 10-week RCT of 600 mg/week intramuscular testosterone enanthate increased muscle size and strength both without exercise and substantially more with resistance training (+6.1 kg FFM, +22 kg bench press, +38 kg squat), and a 20-week GnRH-agonist clamp RCT (25–600 mg/week enanthate) demonstrated dose-dependent linear increases in FFM (+3.4, +5.2, and +7.9 kg at 125, 300, and 600 mg/week), muscle volume, leg-press strength, and power. {ref:bhasin-1996-supraphysiologic} {ref:bhasin-2001-dose-response} In 48 healthy, physically active young women randomized for 10 weeks to 10 mg/day testosterone cream vs. placebo (raising mean serum testosterone from 0.9 to 4.3 nmol/L), running time to exhaustion (+21.17 s, 8.5%) and lean mass (+923 vs. +135 g) increased significantly, whereas Wingate power, jump height, and knee-extension torque did not differ significantly. {ref:hirschberg-2020-women-performance}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-clinical-regimens",
+      "kind": "studied_amounts",
+      "heading": "Clinical regimens and studied exposure levels in context",
+      "text": "Approved clinical TRT aims to restore serum testosterone to the mid-normal male physiologic range with regular clinical and laboratory monitoring rather than maximizing serum concentrations. {ref:bhasin-2018-endocrine-guideline} In major trials and approved labels, physiological replacement has been delivered via titrated daily 1.62% transdermal gel (target 350–750 ng/dL in TRAVERSE), weekly subcutaneous testosterone enanthate (50–100 mg via auto-injector), intramuscular enanthate or cypionate, long-acting intramuscular testosterone undecanoate injections spaced by weeks after an initial loading interval, or twice-daily oral testosterone undecanoate taken with food. {ref:kaminetsky-2019-sc-enanthate} {ref:swerdloff-2020-oral-undecanoate} {ref:dailymed-aveed-2026} Experimental supraphysiologic studies in healthy men used 300–600 mg/week intramuscular testosterone enanthate for 10–20 weeks solely as controlled research models; these research exposures and clinical protocols are context only and are not individualized dosing or enhancement instructions. {ref:bhasin-2001-dose-response}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "fertility-and-blood",
+      "kind": "risks",
+      "heading": "Fertility suppression, hematocrit and fracture findings",
+      "text": "Exogenous testosterone suppresses pituitary LH and FSH, reducing intratesticular testosterone and impairing spermatogenesis, so clinical guidelines recommend against starting TRT in men planning near-term fertility. {ref:bhasin-2018-endocrine-guideline} An integrated analysis of contraceptive studies in 1,549 healthy men estimated a median of 3.4 months to reach a sperm concentration of 20 million/mL and model-based recovery probabilities of 67% by 6 months and 90% by 12 months. These estimates concern the studied regimens and are not guarantees of fertility or recovery after prolonged non-medical androgen use. {ref:liu-2006-spermatogenesis} A cross-sectional study compared 41 current users, 31 past users and 21 non-users of androgens, estimating recovery times from differences by time since cessation rather than following individuals through recovery. Its findings cannot establish an individual recovery timeline or guarantee full recovery. Testicular volume and SHBG remained lower in past users. {ref:shankara-narayana-2020-recovery} Erythrocytosis (elevated hemoglobin/hematocrit) is the most common dose-limiting adverse effect of TRT (RR 8.14 in a meta-analysis of 4 low-risk-of-bias RCTs, n = 1,579), requiring periodic hematocrit monitoring. {ref:ponce-2018-trt-meta} {ref:bhasin-2018-endocrine-guideline} Unexpectedly, the TRAVERSE fracture subtrial (n = 5,204; median 3.19 years) found a higher incidence of adjudicated clinical fractures with 1.62% testosterone gel than placebo (3.50% vs. 2.46%; HR 1.43, 95% CI 1.04 to 1.97). {ref:snyder-2024-traverse-fractures}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "cardiovascular-and-prostate",
+      "kind": "risks",
+      "heading": "Cardiovascular, blood pressure and prostate safety",
+      "text": "Earlier concerns after the premature termination of the small TOM trial in frail older men with mobility limitations (n = 209; 23 vs. 5 cardiovascular-related adverse events) prompted larger randomized evaluations. {ref:basaria-2010-tom-trial} An individual participant data meta-analysis (35 RCTs, n = 5,601; mean follow-up 9.5 months in 17 IPD trials) found no significant short-to-medium-term increase in cardiovascular events (OR 1.07, 95% CI 0.81 to 1.42) or mortality, while noting a lack of long-term data. {ref:hudson-2022-cv-ipd} In the TRAVERSE randomized trial (5,246 hypogonadal men aged 45–80 with cardiovascular disease or high risk; mean treatment 21.7 months, follow-up 33.0 months), 1.62% testosterone gel was noninferior to placebo for major adverse cardiovascular events (7.0% vs. 7.3%; HR 0.96, 95% CI 0.78 to 1.17), but showed higher incidences of atrial fibrillation, acute kidney injury, and pulmonary embolism. {ref:lincoff-2023-traverse-cv} Required ambulatory blood pressure monitoring studies also demonstrated blood pressure increases (e.g., +3 to 5 mmHg systolic BP with oral undecanoate), prompting FDA class-wide blood pressure warnings alongside 2025–2026 label updates. {ref:swerdloff-2020-oral-undecanoate} {ref:dailymed-jatenzo-2026} {ref:dailymed-xyosted-2026} In TRAVERSE's prostate safety analysis (excluding men with baseline PSA >3.0 ng/mL or severe urinary symptoms), high-grade prostate cancer (0.19% vs. 0.12%; HR 1.62, 95% CI 0.39 to 6.77), any prostate cancer, and urinary retention did not differ significantly over 14,304 person-years, though PSA rose more with testosterone. {ref:bhasin-2023-traverse-prostate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mood-and-sleep",
+      "kind": "risks",
+      "heading": "Mood, behavior and sleep-disordered breathing",
+      "text": "Psychiatric and sleep outcomes differ across clinical replacement vs. supraphysiologic exposure. In the TRAVERSE depression substudy (n = 5,204), transdermal testosterone produced modest improvements in mood and energy among men with significant depressive symptoms (n = 2,643) and overall, but did not clearly resolve persistent low-grade depressive disorder (n = 49) and did not improve cognition or sleep quality. {ref:bhasin-2024-traverse-depression} In contrast, a placebo-controlled crossover trial administering up to 600 mg/week intramuscular testosterone cypionate for 6 weeks to 56 healthy men (50 completed 600 mg/week) found significant mean increases in Young Mania Rating Scale scores (p = 0.002) and provoked aggression (p = 0.03), driven by heterogeneous individual sensitivity: 84% showed minimal psychiatric change, 12% developed mild hypomania, and 4% developed marked hypomania. {ref:pope-2000-mood-aggression} Regarding sleep apnea, a randomized placebo-controlled trial in 67 obese men with severe obstructive sleep apnea given 1,000 mg intramuscular testosterone undecanoate at weeks 0, 6, and 12 alongside weight loss found worsened oxygen desaturation index (+10.3 events/hour) and nocturnal hypoxemia at week 7 that resolved by week 18; guidelines nevertheless recommend against TRT in untreated severe obstructive sleep apnea. {ref:hoyos-2012-osa-undecanoate} {ref:bhasin-2018-endocrine-guideline}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "long-term-and-nonmedical",
+      "kind": "evidence_summary",
+      "heading": "Long-term unknowns and non-medical anabolic steroid use",
+      "text": "Controlled randomized trials of TRT provide safety data primarily over months to ~3 years using physiological replacement regimens (such as transdermal gel in TRAVERSE), leaving multi-decade outcomes and comparative long-term safety across injectable and oral esters uncertain. {ref:lincoff-2023-traverse-cv} {ref:hudson-2022-cv-ipd} Observational studies of illicit, non-medical anabolic-androgenic steroid (AAS) use—which frequently involves supraphysiologic doses and multi-agent stacking—cannot be equated with supervised physiological TRT and cannot prove single-drug causality, but consistently report severe cardiovascular and mortality associations. {ref:pope-2014-ped-statement} In a cross-sectional cohort of 140 male weightlifters aged 34–54, long-term AAS users (n = 86) had lower left ventricular ejection fraction (52% vs. 63%), impaired diastolic relaxation, and greater coronary plaque volume correlated with cumulative duration of use. {ref:baggish-2017-aas-cv} In a Danish registry cohort following 1,189 males sanctioned for AAS use vs. 59,450 matched controls over a mean of 11 years, AAS users had higher all-cause mortality (HR 2.81, 95% CI 1.98 to 3.99; unnatural deaths HR 3.64; natural deaths HR 2.24) and substantially elevated risks of myocardial infarction (aHR 3.00), venous thromboembolism (aHR 2.42), arrhythmias (aHR 2.26), cardiomyopathy (aHR 8.90), and heart failure (aHR 3.63). {ref:windfeld-mathiasen-2024-aas-mortality} {ref:windfeld-mathiasen-2025-aas-cv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions-and-contraindications",
+      "kind": "interactions",
+      "heading": "Contraindications and drug interactions",
+      "text": "Clinical guidelines and FDA prescribing information list breast cancer, prostate cancer (historically all known or suspected prostate cancer, with 2026 label updates narrowing strict contraindication language in some products while retaining screening/PSA/nodule precautions), untreated elevated hematocrit, untreated severe obstructive sleep apnea, uncontrolled heart failure, near-term fertility desire, and pregnancy/breastfeeding (fetal virilization risk, including from secondary transdermal gel transfer) as contraindications or reasons to avoid initiation. {ref:bhasin-2018-endocrine-guideline} {ref:dailymed-aveed-2026} {ref:dailymed-depo-testosterone-2026} Clinically documented drug interactions across FDA testosterone labels include increased sensitivity to oral anticoagulants (such as warfarin, requiring closer INR/prothrombin time monitoring), altered blood glucose and insulin or oral hypoglycemic requirements, and additive fluid retention/edema when co-administered with corticosteroids or ACTH. {ref:dailymed-aveed-2026} {ref:dailymed-jatenzo-2026} {ref:dailymed-xyosted-2026}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations-and-critique",
+      "kind": "limitations",
+      "heading": "Evidence quality, funding, corrections and retractions",
+      "text": "Major clinical datasets carry important caveats: TRAVERSE was funded by a consortium of testosterone manufacturers under an FDA mandate, used only 1.62% transdermal gel, had high discontinuation rates, and enrolled men aged 45–80 with cardiovascular disease or high risk; Hudson et al. (2022) and Hirschberg et al. (2020) also reported industry or sports-federation advisory disclosures. {ref:lincoff-2023-traverse-cv} {ref:hudson-2022-cv-ipd} {ref:hirschberg-2020-women-performance} Observational TRT studies have sparked sharp methodological controversy: Vigen et al. (2013) reported higher post-angiography event risk with TRT in a VA cohort, but required two 2014 JAMA corrections for misleading absolute/Kaplan-Meier risk phrasing and misreported patient exclusions, prompting published critiques regarding selection bias and unconfirmed hypogonadism. {ref:vigen-2013-va-cohort} {ref:vigen-2014-correction-language} {ref:vigen-2014-correction-exclusions} {ref:morgentaler-2015-cv-critique} In publicly available open peer review of Borst et al. (2014) in BMC Medicine, reviewers Farid Saad and Lin Xu challenged pooling an unapproved micronized oral testosterone trial in men with liver cirrhosis alongside standard oral testosterone undecanoate and flagged small-sample overinterpretation of oral cardiovascular risk (RR 2.20 across 4 trials); authors added limitations in revision. {ref:borst-2014-route-cv} {ref:borst-2014-peer-review} Separately, a 2026 Cureus review advocating symptom-driven subcutaneous testosterone pellet therapy—whose author held a related patent—was retracted in September 2026; both original and retraction records are linked. {ref:glaser-2026-pellets-retracted} {ref:glaser-2026-pellets-retraction}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and legal context",
+      "text": "As checked on 5 December 2026, sporting status is strictly distinct from medical approval and national drug law. Under WADA's 2026 Prohibited List, exogenously administered testosterone and its esters are prohibited at all times under S1.1; the published 2027 list, effective 1 January 2027, also lists testosterone and its esters. {ref:wada-2026-prohibited-list} {ref:wada-2027-prohibited-list} A Therapeutic Use Exemption is assessed under applicable international criteria. WADA provides separate guidance for male hypogonadism and gender-affirming treatment; a TUE does not by itself determine eligibility to compete. {ref:wada-2023-tue-male-hypogonadism} {ref:wada-2025-testosterone-tue-guidance} Under GNBF Anti-Doping Rules (Stand 18.07.2026), testosterone is prohibited at all times even with a medical prescription, and athletes must confirm 12 years free of prohibited substances. {ref:gnbf-2026-anti-doping-rules} Legally, testosterone and its esters are Schedule III controlled substances in the United States under 21 CFR 1308.13(f) and prescription-only medicines in Germany and the EU; non-medical sports doping possession or import in Germany is governed by the AntiDopG and DmMV ('not-insignificant quantity' thresholds: 1,500 mg transdermal/oral; 632 mg other/injectable free testosterone). {ref:us-dea-21cfr1308-13-schedule3} {ref:de-antidopg-dmmv-testosterone} The cited US Aveed product is approved for men with certain forms of hypogonadism, and the 2014 EMA referral addressed testosterone medicines used in male hypogonadism. Indications and prescribing requirements vary by product and jurisdiction. {ref:ema-2014-testosterone-referral} {ref:dailymed-aveed-2026}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

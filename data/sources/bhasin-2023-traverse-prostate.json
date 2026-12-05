@@ -1,0 +1,35 @@
+{
+  "id": "bhasin-2023-traverse-prostate",
+  "type": "randomized_trial",
+  "title": "Prostate Safety Events During Testosterone Replacement Therapy in Men With Hypogonadism: A Randomized Clinical Trial",
+  "authors": [
+    "Shalender Bhasin",
+    "Thomas G. Travison",
+    "Karol M. Pencina",
+    "Michael O’Leary",
+    "Glenn R. Cunningham",
+    "A. Michael Lincoff",
+    "Steven E. Nissen",
+    "M. Scott Lucia",
+    "Mark A. Preston",
+    "Mohit Khera",
+    "Nader Khan",
+    "Michael C. Snabes",
+    "Xue Li",
+    "Catherine M. Tangen",
+    "Kevin A. Buhr",
+    "Ian M. Thompson"
+  ],
+  "year": 2023,
+  "journal": "JAMA Network Open",
+  "doi": "10.1001/jamanetworkopen.2023.48692",
+  "pmid": "38150256",
+  "url": "https://doi.org/10.1001/jamanetworkopen.2023.48692",
+  "access_status": "open",
+  "publication_status": "published",
+  "funding": "TRAVERSE industry consortium (AbbVie and co-sponsors).",
+  "related_source_ids": [
+    "lincoff-2023-traverse-cv"
+  ],
+  "last_checked": "2026-12-05"
+}

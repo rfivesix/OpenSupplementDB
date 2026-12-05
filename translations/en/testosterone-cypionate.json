@@ -1,0 +1,61 @@
+{
+  "substance_id": "testosterone-cypionate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Testosterone Cypionate",
+  "short_description": "An injectable esterified prodrug of testosterone (69.9% free testosterone by mass) used intramuscularly for diagnosed male hypogonadism.",
+  "aliases": [
+    "Testosterone cypionate",
+    "Depo-Testosterone"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is",
+      "text": "Testosterone cypionate (molecular formula C27H40O3; molecular weight 412.6) is the cyclopentylpropionate ester prodrug of testosterone, comprising approximately 69.9% unesterified testosterone by molecular weight. {ref:pubchem-testosterone-cypionate} {ref:pubchem-testosterone} Labeled ester milligrams are not equal to free testosterone mass; see the parent Testosterone entry for full clinical and safety context. {ref:pubchem-testosterone-cypionate} {ref:shoskes-2016-trt-pharmacology}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Pharmacokinetics and administration",
+      "text": "Formulated in oil for deep intramuscular injection, testosterone cypionate provides depot release comparable in duration to testosterone enanthate and is cleaved in vivo to bioidentical testosterone. {ref:shoskes-2016-trt-pharmacology} Clinical replacement protocols adjust interval and dose (commonly every 1 to 2 or up to 2 to 4 weeks in older labels) based on clinical response and serum testosterone monitoring. {ref:bhasin-2018-endocrine-guideline} {ref:dailymed-depo-testosterone-2026}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "medical-use-and-evidence",
+      "kind": "effects",
+      "heading": "Medical use and research context",
+      "text": "FDA-approved testosterone cypionate is indicated as replacement therapy in males for confirmed primary or hypogonadotropic hypogonadism. {ref:dailymed-depo-testosterone-2026} {ref:bhasin-2018-endocrine-guideline} In meta-analyses pooling intramuscular TRT trials in middle-aged and older hypogonadal men, injectable esters produced larger fat-free mass and strength gains than transdermal gels, alongside higher erythrocytosis risk; in a 6-week RCT administering supraphysiologic cypionate (up to 600 mg/week) to healthy men, 16% developed mild-to-marked hypomanic symptoms while 84% showed minimal psychiatric change. {ref:skinner-2018-route-muscle} {ref:pope-2000-mood-aggression}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks-and-interactions",
+      "kind": "risks",
+      "heading": "Risks, contraindications and interactions",
+      "text": "FDA prescribing information for testosterone cypionate notes contraindications in breast or known/suspected prostate carcinoma and pregnancy, and warns of polycythemia/hematocrit elevation, blood pressure increases, venous thromboembolism, oligospermia/fertility suppression, edema, and drug interactions with oral anticoagulants and insulin/hypoglycemic agents. {ref:dailymed-depo-testosterone-2026} {ref:ponce-2018-trt-meta} Observational cohorts link illicit non-medical AAS use to elevated cardiovascular morbidity and mortality. {ref:windfeld-mathiasen-2024-aas-mortality} {ref:windfeld-mathiasen-2025-aas-cv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and legal context",
+      "text": "Testosterone cypionate is prohibited at all times under WADA S1.1 (subject to applicable TUE criteria) and prohibited under GNBF rules even with a medical prescription. {ref:wada-2026-prohibited-list} {ref:wada-2023-tue-male-hypogonadism} {ref:gnbf-2026-anti-doping-rules} In the United States it is a Schedule III prescription controlled substance (21 CFR 1308.13), and in Germany non-medical sports doping possession is subject to the AntiDopG/DmMV 632 mg free-testosterone threshold (~904 mg as the cypionate ester). {ref:us-dea-21cfr1308-13-schedule3} {ref:de-antidopg-dmmv-testosterone} {ref:pubchem-testosterone-cypionate} The WADA 2027 list also prohibits exogenously administered testosterone and its esters at all times from 1 January 2027. {ref:wada-2027-prohibited-list}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}
