@@ -1,0 +1,30 @@
+{
+  "id": "burke-2023-hypertrophy",
+  "type": "meta_analysis",
+  "title": "The Effects of Creatine Supplementation Combined with Resistance Training on Regional Measures of Muscle Hypertrophy: A Systematic Review with Meta-Analysis",
+  "authors": [
+    "Ryan Burke",
+    "Alec Piñero",
+    "Max Coleman",
+    "Adam Mohan",
+    "Max Sapuppo",
+    "Francesca Augustin",
+    "Alan A Aragon",
+    "Darren G Candow",
+    "Scott C Forbes",
+    "Paul Swinton",
+    "Brad J Schoenfeld"
+  ],
+  "year": 2023,
+  "journal": "Nutrients",
+  "url": "https://doi.org/10.3390/nu15092116",
+  "publication_status": "published",
+  "last_checked": "2026-12-05",
+  "doi": "10.3390/nu15092116",
+  "access_status": "open",
+  "funding": "No external funding reported.",
+  "conflicts_of_interest": "Schoenfeld, Candow and Forbes reported industry and/or commercial ties involving creatine or sports supplements.",
+  "related_source_ids": [
+    "burke-2023-peer-review"
+  ]
+}

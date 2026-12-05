@@ -99,6 +99,22 @@ class CatalogTest(unittest.TestCase):
             self.root / "translations/en/example-substance.json", self.translation()
         )
 
+    def test_source_unknown_year_is_preserved_and_invalid_year_rejected(self):
+        self.populate()
+        source = self.source()
+        source["year"] = None
+        write_json(self.root / "data/sources/example-study.json", source)
+        self.assertIsNone(load_catalog(self.root)["source"][0]["year"])
+        output = self.root / "out"
+        build_catalog(self.root, output, "test", "https://example.org/test")
+        with sqlite3.connect(output / "opensupplementdb.sqlite") as db:
+            record = db.execute("SELECT record_json FROM sources WHERE id = ?", ("example-study",)).fetchone()
+            self.assertIsNone(json.loads(record[0])["year"])
+        source["year"] = "unknown"
+        write_json(self.root / "data/sources/example-study.json", source)
+        with self.assertRaises(CatalogError):
+            load_catalog(self.root)
+
     def test_empty_catalog_builds_valid_database_and_manifest(self):
         output = self.root / "out"
         manifest = build_catalog(
@@ -118,7 +134,7 @@ class CatalogTest(unittest.TestCase):
             self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
             self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
         self.assertEqual(
-            json.loads((output / "schema.json").read_text())["schema_version"], 1
+            json.loads((output / "schema.json").read_text())["schema_version"], 2
         )
 
     def test_published_fixture_builds_references_and_regulatory_records(self):
@@ -217,6 +233,42 @@ class CatalogTest(unittest.TestCase):
         record["regulatory"] = []
         write_json(self.root / "data/substances/example-substance.json", record)
         with self.assertRaisesRegex(CatalogError, "current English"):
+            load_catalog(self.root)
+
+    def test_ai_generated_source_builds_without_human_review_claim(self):
+        self.populate()
+        translation = self.translation()
+        translation["translation_status"] = "ai_generated_source"
+        translation["reviewed_by"] = None
+        translation["reviewed_at"] = None
+        translation["sections"][0]["last_reviewed"] = None
+        write_json(self.root / "translations/en/example-substance.json", translation)
+        output = self.root / "out"
+        build_catalog(self.root, output, "test", "https://example.org/releases/test")
+        with sqlite3.connect(output / "opensupplementdb.sqlite") as db:
+            row = db.execute("SELECT status, record_json FROM translations").fetchone()
+            self.assertEqual(row[0], "ai_generated_source")
+            self.assertIsNone(json.loads(row[1])["sections"][0]["last_reviewed"])
+            self.assertEqual(db.execute("SELECT source_id FROM section_sources").fetchall(), [("example-study",)])
+
+    def test_ai_generated_source_rejects_non_english_or_review_claims(self):
+        self.populate()
+        translation = self.translation()
+        translation["translation_status"] = "ai_generated_source"
+        # A section review date would incorrectly imply review.
+        write_json(self.root / "translations/en/example-substance.json", translation)
+        with self.assertRaises(CatalogError):
+            load_catalog(self.root)
+        translation["sections"][0]["last_reviewed"] = None
+        translation["reviewed_by"] = "A human reviewer"
+        write_json(self.root / "translations/en/example-substance.json", translation)
+        with self.assertRaises(CatalogError):
+            load_catalog(self.root)
+        translation["reviewed_by"] = None
+        translation["language"] = "de"
+        write_json(self.root / "translations/de/example-substance.json", translation)
+        write_json(self.root / "translations/en/example-substance.json", self.translation())
+        with self.assertRaises(CatalogError):
             load_catalog(self.root)
 
     def test_unknown_reference_rejected(self):

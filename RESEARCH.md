@@ -1,6 +1,6 @@
 # Research and editorial method
 
-OpenSupplementDB aims to publish independently written, traceable evidence summaries. A planned substance is not a published finding. The initial catalog is empty.
+OpenSupplementDB aims to publish independently written, traceable evidence summaries. A planned substance is not a published finding.
 
 For each candidate, identify the question, population, outcome, intervention and time frame. Search relevant literature databases and trial registers, record search queries and date, and identify systematic reviews, meta-analyses, relevant trials and newer studies. Review study eligibility, risk of bias, precision, conflicts of interest, corrections, retractions, contrary findings and overlapping primary studies. Seek public peer-review reports and substantive published critiques where available. Internet discussions can identify leads; trace published claims back to the underlying evidence.
 

@@ -1,0 +1,115 @@
+{
+  "substance_id": "creatine-monohydrate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Creatine Monohydrate",
+  "short_description": "A creatine supplement studied for high-intensity exercise and resistance-training outcomes.",
+  "aliases": [
+    "Creatine monohydrate",
+    "Creatine"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is",
+      "text": "Creatine monohydrate is a supplemental form of creatine containing one molecule of water per molecule of creatine. Creatine also occurs naturally in the body and in food. Its best-studied uses here are exercise and resistance training in adults; a study in one population does not establish a benefit for everyone. {ref:pubchem-creatine-monohydrate} {ref:burke-2023-hypertrophy}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Studied mechanisms",
+      "text": "Muscle stores creatine and phosphocreatine. The creatine kinase system transfers phosphate from phosphocreatine to help rapidly regenerate ATP during intense activity. Oral supplementation can increase muscle creatine stores, with variation between individuals. Cell hydration and training adaptations have also been investigated; an observed change in lean mass does not by itself prove muscle protein growth or establish the mechanism of a performance effect. {ref:hultman-1996-muscle-loading} {ref:burke-2023-hypertrophy}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "strength",
+      "kind": "effects",
+      "heading": "Strength and training",
+      "text": "In a meta-analysis of adults under 50 undertaking resistance training, creatine groups improved upper- and lower-body strength more than control groups on average. Outcomes, training and populations varied, and subgroup analyses, including those by sex, were limited; a non-significant result in one subgroup is not proof of no benefit or of a difference between sexes. {ref:wang-2024-strength} An analysis of 13 placebo-controlled endurance studies in trained people found no clear endurance benefit (standardized mean difference −0.07, 95% confidence interval −0.32 to 0.18). This does not rule out effects on other performance tasks. {ref:fernandez-landa-2023-endurance} In 14 placebo-controlled studies of repeated sprints, short-term supplementation improved average power but not clearly peak power or fatigue; effects depended on the outcome and test. {ref:glaister-2022-sprints}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "lean-mass",
+      "kind": "effects",
+      "heading": "Lean mass and muscle size",
+      "text": "In 12 resistance-training studies of adults under 50, supplementation was associated with 1.14 kg greater lean body mass on average (95% confidence interval 0.69 to 1.59 kg). Lean mass includes water and is not equivalent to new contractile muscle. {ref:desai-2024-body-composition} {ref:burke-2023-hypertrophy} A separate imaging meta-analysis of 10 adult studies estimated a small standardized effect of 0.11, with a 95% credible interval from −0.02 to 0.25; the size and even direction of the average imaging outcome remain uncertain. {ref:burke-2023-hypertrophy}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "contrary-and-duration",
+      "kind": "evidence_summary",
+      "heading": "Contrary findings and duration",
+      "text": "A 2025 trial randomized 63 adults to 5 g daily or an untreated control; after a one-week wash-in, there was an early lean-mass difference, but no additional between-group difference during the subsequent 12 weeks of training. The absence of placebo and modest sample limit interpretation. {ref:desai-2025-wash-in} A 2026 trial randomized supplement within self-selected exercise/diet groups: 64 adults aged 45–65 completed 12 weeks, and the creatine group had greater DXA lean mass even in the non-exercise group. Exercise was not randomized, and DXA cannot distinguish water from muscle; the finding does not prove a training-free muscle-growth effect. {ref:chun-2026-exercise-diet} A two-year trial randomizing 237 postmenopausal women to creatine or placebo alongside training found no additional bench-press or hack-squat strength gain, with incomplete adherence. {ref:chilibeck-2023-two-year} In a 16-week trial of trained younger adults, 37 were randomized and 27 analyzed; 5 g on training days did not produce detectable additional gains, but the study was underpowered. {ref:mills-2026-trained-timing} Trials at different durations, doses and populations cannot directly establish whether benefits persist for years.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "amounts",
+      "kind": "studied_amounts",
+      "heading": "Amounts and administration studied",
+      "text": "In a muscle-biopsy study of 31 men, 20 g daily for 6 days rapidly increased muscle creatine; 3 g daily for 28 days produced a similar gradual average increase. A subsequent 2 g daily maintained elevated concentrations in the studied group. These are study protocols, not personalized prescriptions; individual uptake differs. {ref:hultman-1996-muscle-loading} Other trials used 5 g daily over 13 weeks, or 10 g daily in two 5 g portions over 12 weeks, in different populations and designs. {ref:desai-2025-wash-in} {ref:chun-2026-exercise-diet} Larger individual doses can be less well tolerated. {ref:ostojic-2008-gastrointestinal}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "side-effects",
+      "kind": "risks",
+      "heading": "Side effects and safety",
+      "text": "Body mass can increase early, partly reflecting water, and gastrointestinal symptoms occur. In 59 male football players, 10 g in one serving produced more diarrhea than two 5 g servings in a 28-day trial. {ref:burke-2023-hypertrophy} {ref:ostojic-2008-gastrointestinal} A small earlier crossover trial reported a higher DHT-to-testosterone ratio but did not measure hair loss. {ref:van-der-merwe-2009-dht} A 12-week placebo-controlled trial in resistance-trained men did not detect differences in dihydrotestosterone or measured hair outcomes; it cannot exclude effects over longer periods or in other populations. {ref:lak-2025-hair} In Parkinson disease, a trial randomized 1,741 people to 10 g/day or placebo with median follow-up about four years, and found no overall clinical benefit; its safety results do not prove lifelong safety in healthy users. {ref:net-pd-2015-parkinson} Evidence is insufficient to establish safety in pregnancy, breastfeeding, children, people with kidney disease, or with prolonged use across all doses. {ref:longobardi-2025-safety} {ref:raihan-2026-kidney}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "kidney",
+      "kind": "risks",
+      "heading": "Kidney markers and uncertainty",
+      "text": "Creatine can raise serum creatinine, which can lower creatinine-based estimated filtration without necessarily indicating kidney injury. Reviews report differing findings for estimated filtration; estimates dependent on creatinine are difficult to interpret in this setting. {ref:naeini-2025-kidney} {ref:almeida-2026-kidney} A 2026 review in healthy active adults found only one eligible trial using a creatinine-independent filtration measurement, with substantial attrition; certainty was low to very low. Long-term kidney safety and effects in kidney disease remain uncertain. {ref:raihan-2026-kidney} Tell a clinician about supplementation when interpreting kidney blood tests, particularly if kidney disease or other risks are present. {ref:ostojic-2026-drug-interactions} In open peer review of the 2025 review, a reviewer raised concerns about creatinine assays and omitted evidence; the authors added discussion but could not compare assay methods because reporting was incomplete. {ref:naeini-2025-peer-review}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Interactions and product quality",
+      "text": "Evidence for interactions with prescription drugs is limited and often indirect; a recent evidence map identifies plausible concerns rather than establishing clinical interactions for every drug. People with kidney disease or taking medicines that may affect kidney function should discuss use and monitoring with a clinician. {ref:ostojic-2026-drug-interactions} Commercial products can contain prohibited contaminants or other ingredients; anti-doping rules apply to the actual product and athlete, not solely the label. {ref:sport-integrity-australia-creatine}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence quality and independent critique",
+      "text": "Trials vary in exercise, dose, body-composition methods and duration, often have small samples, and many reviews reuse the same underlying studies. A 2026 umbrella review rated none of its included reviews high confidence by AMSTAR-2. {ref:almeida-2026-umbrella} Several authors in this field disclose industry relationships: for example, the imaging review reported no external funding but some authors disclosed creatine-industry advisory or research ties; the 2026 exercise/diet trial received donated creatine and one author reported industry ties. These disclosures do not prove bias, but matter when weighing interpretation. {ref:burke-2023-hypertrophy} {ref:chun-2026-exercise-diet} In publicly available peer review, one reviewer questioned pooling different training methods; the authors clarified the scope and argued that hypertrophy occurs across broad loading ranges. {ref:burke-2023-peer-review} A 2026 young-men meta-analysis was corrected for ineligible studies and errors in reported counts and jump results; corrected and original records are linked. {ref:gu-2026-correction}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "rules",
+      "kind": "regulatory_status",
+      "heading": "Rules and legal context",
+      "text": "As checked on 5 December 2026, creatine is not named on WADA’s 2026 Prohibited List, effective 1 January 2026; the list includes open-ended categories and other rules can apply. Sport Integrity Australia states that creatine is not prohibited but warns about contaminated supplements. {ref:wada-2026-prohibited-list} {ref:sport-integrity-australia-creatine} EU Regulation 432/2012 permits a specific creatine performance health claim under stated conditions, including a daily intake of 3 g and information to consumers; it does not establish legality of every product or use. {ref:eu-432-2012-creatine-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

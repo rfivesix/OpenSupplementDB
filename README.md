@@ -1,6 +1,6 @@
 # OpenSupplementDB
 
-OpenSupplementDB is a structured, versioned catalog for evidence-based information on supplements, nutrients, medicines, performance-enhancing drugs, peptides, and other substances. English is the source language. The repository is initialized with **zero substance entries**.
+OpenSupplementDB is a structured, versioned catalog for evidence-based information on supplements, nutrients, medicines, performance-enhancing drugs, peptides, and other substances. English is the source language.
 
 Source records are maintained as reviewable JSON files. The build validates the data and produces a SQLite catalog, machine-readable schemas and a manifest for applications such as Train Libre. Catalog data can be downloaded and used offline. Personal tracking data and user notes belong in the consuming app, not this repository.
 

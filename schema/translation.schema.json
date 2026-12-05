@@ -6,12 +6,16 @@
     "substance_id": {"$ref": "common.schema.json#/$defs/id"},
     "language": {"type": "string", "pattern": "^[a-z]{2,3}(?:-[A-Z]{2})?$"},
     "based_on_content_revision": {"type": "integer", "minimum": 1},
-    "translation_status": {"enum": ["draft", "machine_translated", "human_reviewed", "outdated"]},
+    "translation_status": {"enum": ["draft", "machine_translated", "human_reviewed", "ai_generated_source", "outdated"]},
     "reviewed_by": {"type": ["string", "null"]},
     "reviewed_at": {"oneOf": [{"$ref": "common.schema.json#/$defs/date"}, {"type": "null"}]},
     "name": {"type": "string", "minLength": 1},
     "short_description": {"type": "string", "minLength": 1},
     "aliases": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-    "sections": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["id", "kind", "heading", "text", "evidence_certainty", "last_reviewed"], "properties": {"id": {"$ref": "common.schema.json#/$defs/id"}, "kind": {"enum": ["overview", "mechanism", "effects", "evidence_summary", "studied_amounts", "medical_use", "risks", "interactions", "limitations", "regulatory_status"]}, "heading": {"type": "string", "minLength": 1}, "text": {"type": "string", "minLength": 1}, "evidence_certainty": {"enum": ["high", "moderate", "low", "very_low", "not_assessed"]}, "population": {"type": ["string", "null"]}, "last_reviewed": {"$ref": "common.schema.json#/$defs/date"}}}}
-  }
+    "sections": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["id", "kind", "heading", "text", "evidence_certainty", "last_reviewed"], "properties": {"id": {"$ref": "common.schema.json#/$defs/id"}, "kind": {"enum": ["overview", "mechanism", "effects", "evidence_summary", "studied_amounts", "medical_use", "risks", "interactions", "limitations", "regulatory_status"]}, "heading": {"type": "string", "minLength": 1}, "text": {"type": "string", "minLength": 1}, "evidence_certainty": {"enum": ["high", "moderate", "low", "very_low", "not_assessed"]}, "population": {"type": ["string", "null"]}, "last_reviewed": {"oneOf": [{"$ref": "common.schema.json#/$defs/date"}, {"type": "null"}]}}}}
+  },
+  "allOf": [{
+    "if": {"properties": {"translation_status": {"const": "ai_generated_source"}}, "required": ["translation_status"]},
+    "then": {"properties": {"language": {"const": "en"}, "reviewed_by": {"type": "null"}, "reviewed_at": {"type": "null"}, "sections": {"items": {"properties": {"last_reviewed": {"type": "null"}}}}}}
+  }]
 }

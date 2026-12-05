@@ -1,0 +1,52 @@
+{
+  "id": "creatine-monohydrate",
+  "status": "published",
+  "types": [
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-05",
+  "updated_at": "2026-12-05",
+  "external_ids": {
+    "train_libre_supplement_code": "creatine_monohydrate",
+    "pubchem_cid": "80116"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ]
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Creatine is not named on the 2026 Prohibited List; the list also contains open-ended classes and prohibited methods. Product contamination and other sporting rules remain relevant. This is not a determination of an individual athlete’s status.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "sport-integrity-australia-creatine"
+      ]
+    },
+    {
+      "id": "eu-health-claim-432-2012",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "A specified health claim for creatine and performance in successive bursts of short-term, high-intensity exercise is authorized subject to conditions, including 3 g daily intake and information that the beneficial effect is obtained with that intake. The claim is for adults undertaking high-intensity exercise. This is a food-claim rule, not a general finding on sale, use, or product legality.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-05",
+      "source_ids": [
+        "eu-432-2012-creatine-claims"
+      ]
+    }
+  ]
+}
