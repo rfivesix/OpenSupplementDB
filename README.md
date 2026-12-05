@@ -31,6 +31,9 @@ The `example.org` URL is a local-build placeholder. A release supplies the actua
 
 ## Releases and app consumption
 
+The initial catalog release is **0.0.1**. This content release number is distinct from the catalog schema version, currently **2**. The first release contains creatine monohydrate, caffeine, testosterone and four testosterone ester records. English content currently marked `ai_generated_source` is AI-generated and has not been human-reviewed. It is not individual medical advice.
+
+
 Every successful push to `main` builds and publishes a commit-specific GitHub release. Pull requests validate and build without publishing. `workflow_dispatch` can rerun the process; a published release for the same commit is left intact. Release artifacts are staged before the release is published, and the manifest points to that release's immutable commit-specific tag. A failed build never publishes an incomplete release.
 
 GitHub's latest release endpoint provides the latest release manifest at `https://github.com/<owner>/<repo>/releases/latest/download/manifest.json`. While the repository is private, release metadata and assets require authorized GitHub access. A public app cannot anonymously download them from a private repository; publication or a separately authorized distribution service is required before general users can receive updates.

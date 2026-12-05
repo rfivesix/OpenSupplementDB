@@ -6,4 +6,4 @@ Build scripts, tests, validation schemas, and workflow code are licensed under t
 
 Links to publications do not grant rights to reproduce their full texts, abstracts, figures, images, or tables. Record each source's original terms. Include third-party content only when its rights permit the intended redistribution and the stated outbound license. A citation is not a license. Do not copy material whose conditions conflict with the catalog's license.
 
-The database begins empty and contains no third-party content. Contributors retain attribution and must have permission to submit their contributions under these terms.
+Contributors retain attribution and must have permission to submit their contributions under these terms. Source metadata and links do not grant rights to reproduce third-party publications.

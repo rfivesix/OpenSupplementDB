@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.0.1 - 2026-12-05
+
 ### Changed
 
 - Clarified testosterone TUE guidance and fertility-recovery evidence, and added separately dated WADA 2027 statuses.
