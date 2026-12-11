@@ -1,0 +1,22 @@
+{
+  "id": "disler-1975-tea-iron",
+  "type": "observational_study",
+  "title": "The effect of tea on iron absorption.",
+  "authors": [
+    "P B Disler",
+    "S R Lynch",
+    "R W Charlton",
+    "J D Torrance",
+    "T H Bothwell",
+    "R B Walker",
+    "F Mayet"
+  ],
+  "year": 1975,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1410962/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1136/gut.16.3.193",
+  "journal": "Gut",
+  "pmid": "1168162"
+}

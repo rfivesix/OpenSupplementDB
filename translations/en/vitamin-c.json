@@ -1,0 +1,81 @@
+{
+  "substance_id": "vitamin-c",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin C",
+  "short_description": "Water-soluble L-ascorbic acid supporting collagen and immune homeostasis, with heavy-exertion cold benefits, high-dose endurance-signaling cautions, and male kidney-stone / G6PD risks.",
+  "aliases": [
+    "L-Ascorbic acid",
+    "Ascorbate",
+    "Sodium ascorbate",
+    "Calcium ascorbate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Ascorbic acid, mineral ascorbates, and liposomal pharmacokinetics",
+      "text": "Vitamin C (L-ascorbic acid, PubChem CID 54670067; MW 176.12 g/mol) is an essential water-soluble cofactor for prolyl/lysyl hydroxylases in collagen synthesis, catecholamine synthesis, and antioxidant recycling. {ref:pubchem-ascorbic-acid} {ref:nih-ods-vitc} Intestinal uptake via SVCT1 transporters saturates around ~200–400 mg single doses, with fractional absorption dropping steeply at gram boluses. {ref:efsa-2013-vitc-drv} Buffered mineral salts—sodium ascorbate (~88.9% ascorbate) and calcium ascorbate (~89.7% ascorbate, base of Ester-C)—reduce gastric acidity and produced fewer epigastric complaints in a Nestlé-funded systematic review, without proving superiority over plain ascorbic acid at standard doses. {ref:pubchem-sodium-ascorbate} {ref:pubchem-calcium-ascorbate} {ref:calder-2025-esterc-review} A 2025 scoping review of liposomal vitamin C found higher plasma Cmax and AUC in 9/10 pharmacokinetic trials, yet zero studies measured urinary clearance balance and almost none demonstrated clinical outcome superiority. {ref:carr-2025-liposomal-vitc}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Common colds, non-heme iron uptake, and endurance-adaptation blunting",
+      "text": "Across general community populations (Cochrane review, 29 trials, n = 10,708), regular vitamin C (>=0.2 g/day) did NOT prevent common colds (RR 0.97, 95% CI 0.94–1.00), whereas in 5 trials of marathon runners, skiers, and subarctic soldiers (n = 598) under brief severe physical stress it halved cold incidence (RR 0.48); regular dosing also shortened adult cold duration by ~8% and reduced severity by 15%, while starting after symptoms appeared showed no consistent overall benefit. {ref:hemila-2013-cochrane-cold} {ref:hemila-2023-cold-severity} {ref:hemila-2025-cold-pneumonia} In dietary meals, ascorbic acid reduces Fe3+ to Fe2+ and markedly increases non-heme iron uptake, yet an open-label RCT in 440 adults with iron-deficiency anemia proved oral iron alone yielded equivalent hemoglobin and ferritin recovery to iron plus vitamin C. {ref:cook-monsen-1977-iron} {ref:efsa-2014-vitc-iron} {ref:li-2020-ida-vitc-rct} In athletes, high isolated doses (~1,000 mg/day, frequently combined with vitamin E) blunted training-induced mitochondrial biogenesis markers (PGC-1alpha, COX4, SOD2) in several trials and lean-mass gains in older resistance-training men, yet did not impair VO2max in Paulsen 2014 or in other null RCTs and a 2020 meta-analysis (9 aerobic + 9 resistance trials), while correcting baseline vitamin C deficiency restored VO2max and torque; routine megadoses are therefore unnecessary and discouraged during endurance adaptation blocks unless deficient. {ref:gomez-cabrera-2008-endurance} {ref:paulsen-2014-endurance} {ref:morrison-2015-endurance} {ref:bjornsen-2016-strength} {ref:yfanti-2010-endurance} {ref:theodorou-2011-eccentric} {ref:clifford-2020-adaptations-meta} {ref:margaritelis-2023-vitc-def}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Dietary reference values and why automatic dosage is inactive",
+      "text": "EFSA sets PRIs of 110 mg/day (men) and 95 mg/day (women), and US IOM sets RDAs of 90 mg/day (men) and 75 mg/day (women, +35 mg/day for smokers) alongside an adult UL of 2,000 mg/day anchored to osmotic diarrhea (EFSA set no numeric UL). {ref:efsa-2013-vitc-drv} {ref:iom-2000-vitc-dri} EU Regulation 432/2012 limits its intense-exercise immune claim to +200 mg/day above recommended daily intake, while higher (~1,000 mg/day) supplements carry male stone and training-adaptation caveats and lack human review. {ref:eu-432-2012-food-claims} {ref:nih-ods-vitc}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Osmotic diarrhea, male nephrolithiasis, G6PD hemolysis, and iron overload",
+      "text": "Unabsorbed ascorbate causes dose-dependent osmotic diarrhea and GI cramps above ~1,000–2,000 mg/day. {ref:iom-2000-vitc-dri} {ref:efsa-2013-vitc-drv} Because ascorbate partially metabolizes to oxalate, prospective cohorts demonstrate an increased risk of calcium oxalate kidney stones in MEN taking ~1,000 mg/day supplements (Cohort of Swedish Men RR 2.23 at >=7 tablets/week; HPFS/NHS HR 1.19 in men, null in women). {ref:thomas-2013-stones-men} {ref:ferraro-2016-stones-hpfs-nhs} High-dose vitamin C is contraindicated in glucose-6-phosphate dehydrogenase (G6PD) deficiency—due to H2O2-triggered acute hemolysis and methemoglobinemia—and in hereditary hemochromatosis or untreated iron overload, where enhanced iron uptake and Fenton redox mobilization can precipitate fatal iron-overload cardiomyopathy. {ref:rees-1993-g6pd-hemolysis} {ref:lo-mok-2020-g6pd-iv} {ref:ahorlu-2026-g6pd-pediatric} {ref:mclaran-1982-hemochromatosis}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Iron mobilization and assay/drug considerations",
+      "text": "Vitamin C increases dietary non-heme iron absorption and should be avoided as supplements in patients with iron overload. {ref:efsa-2014-vitc-iron} {ref:mclaran-1982-hemochromatosis} High circulating ascorbate can interfere with enzymatic fingerstick point-of-care glucose meters and urine dipsticks, and large doses are typically co-discussed with anticoagulant/chemotherapy clinicians per NIH ODS precautions. {ref:nih-ods-vitc}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Trial heterogeneity, sponsorship, and paywalled texts",
+      "text": "Training-blunting studies frequently co-administered high-dose vitamin E alongside 1,000 mg/day vitamin C (Paulsen 2014 acknowledged Smartfish/Sana Pharma funding), making isolated vitamin C effects hard to separate, and Calder 2025 was funded by Nestlé Health Science. {ref:paulsen-2014-endurance} {ref:clifford-2020-adaptations-meta} {ref:calder-2025-esterc-review} Paywalled articles and empty PMC XML bodies (Cochrane 2013, Paulsen 2014, Thomas 2013, Clifford 2020) were evaluated via PubMed abstracts and CrossRef metadata.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health claims and sporting rules",
+      "text": "Oral vitamin C is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules; IV infusions >100 mL per 12 hours require compliance with WADA Method M2.2, and strict liability applies to supplement contamination. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} EU Regulation 432/2012 authorizes 15 vitamin C health claims (EU NRV 80 mg), including the conditional +200 mg/day claim for immune function during and after intense physical exercise. {ref:eu-432-2012-food-claims} {ref:eu-1169-2011-food-info}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

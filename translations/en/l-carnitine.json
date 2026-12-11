@@ -1,0 +1,91 @@
+{
+  "substance_id": "l-carnitine",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "L-Carnitine",
+  "short_description": "A mitochondrial fatty-acid shuttle with substantial salt-weight differences (LCLT ~68%, ALCAR ~79%), high-insulin muscle loading barriers, gut-microbial TMAO elevation, and thyroid/warfarin/valproate interactions.",
+  "aliases": [
+    "Levocarnitine",
+    "L-Carnitine L-tartrate",
+    "LCLT",
+    "Acetyl-L-carnitine",
+    "ALCAR"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Free base vs. LCLT (~68%) vs. ALCAR (~79%) and active tracking basis",
+      "text": "L-Carnitine (PubChem CID 10917; MW 161.20 g/mol) shuttles long-chain fatty acyl groups across the inner mitochondrial membrane via carnitine palmitoyltransferases. {ref:pubchem-l-carnitine} Commercial supplements use salts or esters that deliver less active L-carnitine per gram than pure base: L-carnitine L-tartrate (LCLT, CID 57349413; 2:1 salt) provides ~68.2% L-carnitine, while acetyl-L-carnitine (ALCAR, CID 7045767; more brain-penetrant and donating an acetyl group) provides ~79.3% L-carnitine molar equivalent (~67.3% as HCl salt). {ref:pubchem-l-carnitine-l-tartrate} {ref:pubchem-acetyl-l-carnitine} Verify whether product labels express active L-carnitine base or total compound mass.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "The insulin-mediated skeletal-muscle OCTN2 loading barrier",
+      "text": "Skeletal muscle maintains a >100-fold concentration gradient over plasma (~20–25 mmol/kg dry muscle vs. 40–60 uM), so oral L-carnitine alone fails to raise muscle carnitine stores. {ref:stephens-2006-carnitine-insulin} Controlled 12–25 week trials showed muscle carnitine increases (+20–21%) only when LCLT (~1.36–2 g L-carnitine equivalent twice daily) is co-ingested chronically with ~80 g simple carbohydrate per dose to induce hyperinsulinemic OCTN2 transport; whey protein co-ingestion acutely BLUNTED this uptake despite equivalent insulinemia, and 24-week HIIT + carnitine + carbohydrate failed to outperform HIIT + carbohydrate alone. {ref:wall-2011-carnitine-loading-24wk} {ref:stephens-2013-carnitine-gene} {ref:shannon-2016-protein-inhibits-carnitine} {ref:shannon-2018-carnitine-hiit-null} {ref:chee-2021-carnitine-older}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Weight loss, recovery markers, and clinical limitations",
+      "text": "Meta-analyses of weight loss in predominantly overweight/obese or clinical cohorts report tiny pooled reductions (~1.2–1.3 kg total weight over placebo) that wane over duration, lack effect on waist circumference or body fat %, and were critiqued as clinically trivial. {ref:pooyandjoo-2016-carnitine-weight} {ref:del-vecchio-2017-carnitine-critique} {ref:talenezhad-2020-carnitine-weight-meta} For exercise recovery, one 7-trial meta-analysis reported lower post-exercise DOMS and 24-hour CK/myoglobin/LDH (mainly in untrained cohorts, null after 24 h), while the broader systematic review concluded practical ergogenic benefits in healthy athletes remain limited and inconsistent. {ref:yarizadh-2020-carnitine-eimd-meta} {ref:sawicka-2020-carnitine-bright-dark}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and why automatic dosage is inactive",
+      "text": "Studies typically tested 1–4 g/day L-carnitine equivalents (e.g., 2–3 g LCLT/day), with weight-loss dose-response plateauing near ~2,000 mg/day and muscle-loading requiring months of high-sugar co-ingestion. {ref:talenezhad-2020-carnitine-weight-meta} {ref:wall-2011-carnitine-loading-24wk} Given salt-ratio variability, TMAO metabolite uncertainty, medication interactions, and EFSA claim rejections, automatic dosage suggestions remain inactive.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "GI distress, fishy odor, and gut-microbial TMAO conversion",
+      "text": "Oral L-carnitine above ~3 g/day frequently causes nausea, abdominal cramps, diarrhea, and a trimethylamine ('fishy') body odor. {ref:sawicka-2020-carnitine-bright-dark} Critically, omnivorous gut bacteria convert unabsorbed oral L-carnitine (via gamma-butyrobetaine to TMA, PubChem CID 1145 TMAO precursor) into circulating trimethylamine N-oxide (TMAO), a metabolite associated in observational and platelet-reactivity studies with thrombosis and cardiovascular events. {ref:pubchem-tmao} {ref:koeth-2013-carnitine-tmao} {ref:koeth-2019-carnitine-gbb-tmao} {ref:zhu-2016-tmao-thrombosis} A systematic review confirmed 12–24 weeks of L-carnitine consistently raised fasting TMAO without raising short-term inflammatory markers, leaving long-term human cardiovascular risk unresolved. {ref:sawicka-2020-carnitine-bright-dark}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Thyroid hormone antagonism, warfarin, and valproate",
+      "text": "Three clinically significant interactions require medical awareness: (1) L-carnitine acts as a peripheral thyroid hormone antagonist inhibiting nuclear T3/T4 uptake (studied clinically in hyperthyroidism, meaning it could blunt levothyroxine therapy in hypothyroid patients); {ref:benvenga-2001-carnitine-thyroid} (2) co-administration with warfarin or acenocoumarol carries case reports and clinical cautions of potentiated INR/bleeding risk; and (3) L-carnitine serves as a physician-managed rescue/antidote for valproate-induced hyperammonemia and hepatotoxicity. {ref:russell-2007-carnitine-valproate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Sponsorship ties, errata, and paywalled papers",
+      "text": "Fielding et al. (2018) disclosed Lonza Inc. sponsorship/co-authorship and carried a published erratum, Del Vecchio critiqued weight-loss clinical insignificance, and several paywalled sources (Pooyandjoo 2016, Talenezhad 2020, Yarizadh 2020, Stephens 2006, Shannon 2018) were evaluated from abstracts and CrossRef records; Sawicka 2020 had open peer review verified live. {ref:fielding-2018-carnitine-recovery} {ref:fielding-2018-erratum} {ref:sawicka-2020-carnitine-bright-dark}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim refusals and WADA M2.2 enforcement history",
+      "text": "Oral L-carnitine is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules; however, intravenous L-carnitine infusions exceeding 100 mL per 12 hours are strictly prohibited under WADA Method M2.2 (with high-profile anti-doping sanctions on record). {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the EU, EFSA rejected Article 13(1) exercise/fatigue/muscle claims (2011) and Article 13(5) lipid-metabolism claims (2018), culminating in formal refusal under Commission Regulation (EU) 2021/77. {ref:efsa-2011-carnitine-claims} {ref:efsa-2018-carnitine-lipid-claim} {ref:eu-2021-77-carnitine-refusal} {ref:eu-1924-2006-health-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

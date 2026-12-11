@@ -1,0 +1,80 @@
+{
+  "substance_id": "probiotics",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Probiotics",
+  "short_description": "A strain- and product-specific category of live microorganisms whose viability (CFU at expiry), efficacy, and systemic infection risks differ by strain and host—never interchangeable across labels.",
+  "aliases": [
+    "Probiotic strains",
+    "Live microorganisms",
+    "Lacticaseibacillus / Bifidobacterium / Saccharomyces boulardii"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Why probiotics are a strain-specific category, not one interchangeable substance",
+      "text": "Per the ISAPP consensus adopting the FAO/WHO definition, probiotics are live microorganisms that confer a health benefit when administered in adequate amounts, and clinical efficacy and safety are STRICTLY strain- and product-specific (for example, Lacticaseibacillus rhamnosus GG, Lactiplantibacillus plantarum 299v, or Saccharomyces boulardii CNCM I-745)—outcomes cannot be generalized across species or equal CFU counts of different strains. {ref:hill-2014-isapp-probiotic-consensus} {ref:mcfarland-2023-probiotic-sr-quality} Quality-control surveys repeatedly document misidentified strains, sub-potent viable counts, and die-off during storage; therefore, both ESPGHAN and ISSN standards stipulate labels must list genus, species, strain ID, and viable colony-forming units (CFU) guaranteed AT END OF SHELF LIFE rather than at time of manufacture (with flow cytometry emerging for viable-but-non-culturable cells). {ref:kolacek-2017-espghan-quality-control} {ref:jager-2019-issn-probiotics} {ref:arroyo-moreno-2025-vbnc-cfu}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Strain-dependent GI/URTI findings vs. low-certainty guidelines and null/contrarian data",
+      "text": "Across antibiotic-associated diarrhea (AAD) and C. difficile prophylaxis (Cochrane 2025, 47 RCTs, n = 15,260; 28 industry-affiliated), probiotics showed low-certainty CDAD reduction (1.6% vs. 3.2%, NNTB 65) concentrated at high baseline risk (>5%), yet a 2026 umbrella review (21 SRs; 13/21 critically low AMSTAR-2) found NO benefit in older adults (RR 0.96) and warned low-certainty data cannot support class-wide claims, while a Cell human intervention found a 11-strain probiotic delayed indigenous post-antibiotic mucosal recovery vs. spontaneous reconstitution. {ref:esmaeilinezhad-2025-cochrane-cdad} {ref:guo-2019-cochrane-pediatric-aad} {ref:xi-2026-aad-umbrella} {ref:suez-2018-cell-microbiome} In IBS (82 RCTs) and acute infectious diarrhea (82 RCTs), evidence certainty is largely low/very low (or RR 1.00 >=48 h in low-RoB acute diarrhea trials) with 2026 umbrella reviews grading 66.7% of IBS reviews critically low; consequently, the AGA guideline suggests AGAINST pediatric acute gastroenteritis use and recommends probiotics for IBS and active CDI only in clinical trials. {ref:goodoory-2023-ibs-meta} {ref:ballena-caicedo-2026-ibs-umbrella} {ref:maslennikov-2026-ibs-strains} {ref:collinson-2020-cochrane-acute-diarrhea} {ref:su-2020-aga-probiotics-guideline} In athletes, Cochrane pooling (23 RCTs) noted low-certainty URTI reduction (RR 0.76), whereas the ISSN Position Stand and a 2024 review note GI-permeability and recovery trials use heterogeneous strains without improving VO2max. {ref:zhao-2022-cochrane-urti} {ref:jager-2019-issn-probiotics} {ref:kearns-2024-athlete-gi-fatigue}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Strain-specific CFU ranges and why automatic dosing is omitted",
+      "text": "Clinical trials have spanned ~10^8 to >10^11 CFU/day across single- and multi-strain products (e.g., >=5x10^9 CFU/day in pediatric AAD subgroups), but CFU counts apply solely to the tested formulation at expiry and cannot be converted across products or unreviewed categories. {ref:guo-2019-cochrane-pediatric-aad} {ref:jager-2019-issn-probiotics} Accordingly, OpenSupplementDB tracks servings per product (`unit`) and keeps automatic dosage recommendations disabled.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "CRITICAL CONTRAINDICATIONS: Severe pancreatitis mortality, clonal bacteremia/fungemia, and preterm infants",
+      "text": "While generally mild (transient bloating/gas) in healthy ambulatory adults, live probiotics carry documented life-threatening risks in compromised hosts. In the PROPATRIA RCT (n = 296), enteral multispecies probiotics in predicted severe acute pancreatitis MORE THAN DOUBLED mortality (16% vs. 6%, RR 2.53) and caused 9 cases of bowel ischemia (8 fatal). {ref:besselink-2008-propatria-lancet} Whole-genome sequencing proved clonal ICU bloodstream bacteremia originating directly from L. rhamnosus GG capsules, a systematic review documented 49 pediatric invasive probiotic infections (6% mortality; predominantly premature/catheterized/intestinal-disease hosts), and EMA PRAC contraindicates Saccharomyces boulardii in critically ill, immunocompromised, and central-venous-catheter (CVC) patients—including risk of airborne catheter contamination when opening capsules nearby. {ref:yelin-2019-icu-bacteremia-natmed} {ref:dagostin-2021-pediatric-invasive} {ref:atici-2017-sboulardii-fungemia} {ref:eu-ema-sboulardii-prac-2017} {ref:merenstein-2023-isapp-safety} {ref:doron-2015-probiotic-safety} In 2023, US FDA explicitly warned against giving unapproved probiotic products to hospitalized preterm/VLBW infants after fatal Bifidobacterium sepsis, even as 2026 observational NEC analyses highlight ongoing tension over pharmaceutical-grade standardization. {ref:us-fda-2023-preterm-probiotics} {ref:tolia-2026-preterm-nec-us} {ref:mitha-2026-preterm-nec-sweden}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Antibiotics, antifungals, and catheter handling",
+      "text": "Concurrent bactericidal antibiotics or antifungals (for S. boulardii) can inactivate susceptible ingested strains unless separated by several hours or using yeast vs. bacterial preparations; additionally, opening S. boulardii sachets or capsules in clinical wards risks environmental fungal contamination of central venous catheters. {ref:eu-ema-sboulardii-prac-2017} {ref:doron-2015-probiotic-safety}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Heterogeneous pooling, COI, corrections, and paywalled papers",
+      "text": "Cross-strain meta-analyses routinely suffer from critically low AMSTAR-2 scores, industry trial dominance (28/47 trials in Esmaeilinezhad 2025; author/company disclosures in Jäger 2019, Merenstein 2023, and Kolaček 2017), and small athlete cohorts; Tolia 2026 carried a minor figure-swap correction (`tolia-2026-correction`) without altering results. {ref:esmaeilinezhad-2025-cochrane-cdad} {ref:jager-2019-issn-probiotics} {ref:tolia-2026-correction} Paywalled publisher articles (Hill 2014, Su 2020, Goodoory 2023, Collinson 2020, Suez 2018, Besselink 2008, Yelin 2019) and blocked regulatory pages were evaluated via PubMed abstracts, CrossRef metadata, and search grounding.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim restrictions, QPS, FDA preterm warning, and sport status",
+      "text": "Probiotics are not listed on the WADA 2026 Prohibited List or Monitoring Program and are permitted under GNBF 2026 rules, with strict liability against manufacturing cross-contamination. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} In the EU, the standalone term 'probiotic' is prohibited EU-wide as an unauthorized health claim under Regulation (EC) No 1924/2006 (aside from the specific Regulation 432/2012 claim for live yogurt starter cultures aiding lactose digestion), though select countries such as Italy, France, and Spain maintain national category-labeling allowances; EFSA's BIOHAZ QPS list evaluates taxonomic safety only, not efficacy. {ref:eu-1924-2006-health-claims} {ref:eu-432-2012-food-claims} {ref:efsa-biohaz-2026-qps} {ref:eu-ema-sboulardii-prac-2017} In the US, general adult probiotics are sold under DSHEA while FDA treats hospitalized preterm infant use as unapproved drug/biologic administration. {ref:us-fda-2023-preterm-probiotics}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

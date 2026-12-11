@@ -1,0 +1,31 @@
+{
+  "id": "miyauchi-2024-respect-epa",
+  "type": "randomized_trial",
+  "title": "Randomized Trial for Evaluation in Secondary Prevention Efficacy of Combination Therapy–Statin and Eicosapentaenoic Acid (RESPECT-EPA)",
+  "authors": [
+    "Katsumi Miyauchi",
+    "Hiroshi Iwata",
+    "Yuji Nishizaki",
+    "Teruo Inoue",
+    "Atsushi Hirayama",
+    "Kazuo Kimura",
+    "Yukio Ozaki",
+    "Toyoaki Murohara",
+    "Kenji Ueshima",
+    "Yoshihiro Kuwabara",
+    "Sachiko Tanaka-Mizuno",
+    "Naotake Yanagisawa",
+    "Tosiya Sato",
+    "Hiroyuki Daida",
+    "RESPECT-EPA Investigators"
+  ],
+  "year": 2024,
+  "journal": "Circulation",
+  "doi": "10.1161/circulationaha.123.065520",
+  "url": "https://doi.org/10.1161/CIRCULATIONAHA.123.065520",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "38873793",
+  "conflicts_of_interest": "Authors disclosed lecture/grant fees from Bayer, Daiichi-Sankyo, Mochida, Takeda, and others."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "vitamin-c",
+  "status": "published",
+  "types": [
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [
+    "vitamin"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "iron"
+  ],
+  "external_ids": {
+    "pubchem_cid": "54670067",
+    "pubchem_sodium_ascorbate_cid": "23667548",
+    "pubchem_calcium_ascorbate_cid": "54740489"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "L-Ascorbic acid (active vitamin C)",
+      "note": "Log active L-ascorbic acid mass in mg rather than mineral ascorbate or liposome weight (anhydrous sodium ascorbate is ~88.9% ascorbate; anhydrous calcium ascorbate is ~89.7% ascorbate). Active SVCT1 absorption saturates above ~200–400 mg single doses."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral vitamin C is not named on the 2026 WADA Prohibited List or Monitoring Program; intravenous infusions exceeding 100 mL per 12 hours are prohibited under WADA Section M2.2 unless medically justified, and strict liability applies for product contamination.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral vitamin C is not prohibited under the GNBF 2026 rules incorporating the current WADA/NADA Prohibited List; athletes remain responsible for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-432-2012-vitc",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "EU Regulation 432/2012 authorizes 15 vitamin C health claims (including collagen formation, immune function, oxidative protection, iron absorption, and maintaining normal immune function during and after intense physical exercise when taking an extra 200 mg/day above recommended intake). US IOM sets an adult UL of 2,000 mg/day; EFSA 2013 did not set a numeric UL.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-432-2012-food-claims",
+        "eu-1169-2011-food-info",
+        "efsa-2013-vitc-drv",
+        "efsa-2014-vitc-iron",
+        "iom-2000-vitc-dri"
+      ]
+    }
+  ]
+}

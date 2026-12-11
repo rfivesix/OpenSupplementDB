@@ -1,0 +1,79 @@
+{
+  "substance_id": "l-glutamine",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "L-Glutamine",
+  "short_description": "A non-essential (conditionally essential only in severe clinical catabolism) amino acid with null hypertrophy/strength evidence in healthy athletes, conflicting gut-permeability trials, and critical-illness/hepatic cautions.",
+  "aliases": [
+    "Glutamine",
+    "L-Gln"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Metabolic role and non-essential vs. conditional status",
+      "text": "L-Glutamine (PubChem CID 5961; C5H10N2O3, MW 146.14 g/mol) is the most abundant free amino acid in plasma and skeletal muscle, acting as an inter-organ nitrogen carrier, enterocyte and immune-cell fuel, and glutathione precursor. {ref:pubchem-l-glutamine} In healthy, well-fed adults it is nutritionally non-essential because endogenous glutamine synthetase maintains tissue pools, becoming conditionally essential mainly during severe clinical catabolic stress such as major trauma, burns, or sickle cell disease. {ref:niihara-2018-glutamine-sickle-cell}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Strength/body composition, gut permeability, and distinct clinical indications",
+      "text": "In healthy resistance-trained adults, well-controlled trials and meta-analyses show NO meaningful benefit: a systematic review (47 trials) and meta-analysis (25 trials) found null effects on lean body mass, body fat, VO2max, and lymphocytes, and a 6-week double-blind RCT testing 0.9 g/kg lean mass/day (~45–60 g/day) showed zero advantage over placebo for 1-RM squat, bench press, isokinetic torque, or DEXA lean mass (contrasting with one smaller non-PubMed student trial and modest short-term eccentric torque signals). {ref:ramezani-ahmadi-2019-glutamine-meta} {ref:candow-2001-glutamine-rt} {ref:hakimi-2012-glutamine-rt} {ref:legault-2015-glutamine-recovery} For exercise-induced gastrointestinal permeability, early small heat-stress studies (n = 7–10) reported lower lactulose:rhamnose ratios, whereas follow-up crossover trials found 0.9 g/kg FFM caused dose-dependent GI symptoms, acute 0.3 g/kg FFM failed to protect or even WORSENED exertional-heat GI permeability vs. placebo, and a 2024 clinical gut-permeability meta-analysis (10 RCTs, n = 352) found zero overall effect. {ref:zuhl-2014-glutamine-gi} {ref:pugh-2017-glutamine-heat-gi} {ref:ogden-2020-glutamine-tolerance} {ref:ogden-2022a-glutamine-low-dose-null} {ref:ogden-2022b-glutamine-ehst-worsened} {ref:abbasi-2024-glutamine-permeability-meta} Separately, pharmaceutical L-glutamine (0.3 g/kg twice daily) reduced painful vaso-occlusive crises in a 48-week Phase 3 sickle cell disease RCT (n = 230) via erythrocyte NAD redox support, a medical mechanism unrelated to athletic ergogenics. {ref:niihara-2018-glutamine-sickle-cell}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and why automatic dosage is omitted",
+      "text": "Sports trials have spanned ~5–15 g/day up to extreme boluses of 0.3–0.9 g/kg FFM without proving muscle-hypertrophy efficacy in healthy adults, while acute boluses ~60 g provoked nausea and GI pain. {ref:candow-2001-glutamine-rt} {ref:ogden-2020-glutamine-tolerance} Given null ergogenic data, EU claim rejections, serious critical-illness/hepatic hazards, and lack of human review, automatic dosage recommendations are disabled. {ref:ramezani-ahmadi-2019-glutamine-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "CRITICAL: ICU multiorgan failure mortality and hepatic encephalopathy ammonia hazard",
+      "text": "Although low-dose oral intake is generally tolerated by healthy adults, serious clinical contraindications exist. In the multicenter REDOXS ICU RCT (n = 1,223 patients with multiorgan failure), high-dose IV + enteral glutamine significantly INCREASED 28-day and 6-month mortality (28-day 32.4% vs. 27.2%). {ref:heyland-2013-redoxs-glutamine} Furthermore, in liver failure or hyperammonemia, excess glutamine acts as an astrocytic mitochondrial 'Trojan Horse'—hydrolyzed by phosphate-activated glutaminase to release toxic ammonia, worsening cerebral edema and hepatic encephalopathy; avoid supplemental glutamine in hepatic encephalopathy, liver/renal failure, and urea-cycle disorders. {ref:rama-rao-2014-glutamine-he} {ref:zielinska-2022-glutamine-ammonia}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Lactulose/ammonia therapy and clinical drug contexts",
+      "text": "Concentrated glutamine loads oppose ammonia-lowering strategies (such as lactulose or rifaximin) in cirrhotic hepatic encephalopathy. {ref:rama-rao-2014-glutamine-he} People receiving chemotherapy, antiepileptics, or renal/hepatic care should consult a physician before taking free-form glutamine supplements. {ref:heyland-2013-redoxs-glutamine}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence limitations and inaccessible full texts",
+      "text": "Published meta-analyses exhibit wide heterogeneity across clinical vs. athletic populations (with an abstract CI anomaly in Ramezani Ahmadi 2019), REDOXS carried a minor 2013 NEJM erratum, and Niihara 2018 was funded by Emmaus Medical. {ref:ramezani-ahmadi-2019-glutamine-meta} {ref:heyland-2013-redoxs-glutamine} {ref:niihara-2018-glutamine-sickle-cell} Paywalled articles (Ramezani Ahmadi 2019, Candow 2001, Legault 2015, Ogden 2022b) were assessed via PubMed abstracts and CrossRef records.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim refusals and sporting rules",
+      "text": "Oral L-glutamine is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules; IV infusions >100 mL per 12 hours are subject to WADA Method M2.2, and strict liability applies to contaminated sports products. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the EU, EFSA NDA opinions (2009 and 2011) rejected all submitted claims covering muscle mass, glycogen recovery, gut integrity, immunity, and neurological function, leaving glutamine health claims non-authorised under Regulation (EC) No 1924/2006. {ref:efsa-2009-glutamine-claims} {ref:efsa-2011-glutamine-claims} {ref:eu-1924-2006-health-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

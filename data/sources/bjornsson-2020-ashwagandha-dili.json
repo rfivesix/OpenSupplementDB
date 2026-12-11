@@ -1,0 +1,29 @@
+{
+  "id": "bjornsson-2020-ashwagandha-dili",
+  "type": "observational_study",
+  "title": "Ashwagandha‐induced liver injury: A case series from Iceland and the US Drug‐Induced Liver Injury Network",
+  "authors": [
+    "Helgi K. Björnsson",
+    "Einar S. Björnsson",
+    "Bharathi Avula",
+    "Ikhlas A. Khan",
+    "Jon G. Jonasson",
+    "Marwan Ghabril",
+    "Paul H. Hayashi",
+    "Victor Navarro"
+  ],
+  "year": 2020,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8041491/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1111/liv.14393",
+  "journal": "Liver International",
+  "pmid": "31991029",
+  "related_source_ids": [
+    "mohan-2020-ashwagandha-letter",
+    "bjornsson-2020-ashwagandha-reply"
+  ],
+  "funding": "NIH NIDDK / NCI (US DILIN U01).",
+  "conflicts_of_interest": "Authors declared no conflicts of interest."
+}

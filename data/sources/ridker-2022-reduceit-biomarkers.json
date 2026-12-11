@@ -1,0 +1,29 @@
+{
+  "id": "ridker-2022-reduceit-biomarkers",
+  "type": "randomized_trial",
+  "title": "Effects of Randomized Treatment With Icosapent Ethyl and a Mineral Oil Comparator on Interleukin-1β, Interleukin-6, C-Reactive Protein, Oxidized Low-Density Lipoprotein Cholesterol, Homocysteine, Lipoprotein(a), and Lipoprotein-Associated Phospholipase A2: A REDUCE-IT Biomarker Substudy",
+  "authors": [
+    "Paul M Ridker",
+    "Nader Rifai",
+    "Jean MacFadyen",
+    "Robert J. Glynn",
+    "Lixia Jiao",
+    "Ph. Gabriel Steg",
+    "Michael Miller",
+    "Eliot A. Brinton",
+    "Terry A. Jacobson",
+    "Jean-Claude Tardif",
+    "Christie M. Ballantyne",
+    "R. Preston Mason",
+    "Deepak L. Bhatt"
+  ],
+  "year": 2022,
+  "journal": "Circulation",
+  "doi": "10.1161/circulationaha.122.059410",
+  "url": "https://doi.org/10.1161/CIRCULATIONAHA.122.059410",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "35762321",
+  "funding": "REDUCE-IT substudy funded by Amarin Pharma."
+}

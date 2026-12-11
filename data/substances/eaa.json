@@ -1,0 +1,85 @@
+{
+  "id": "eaa",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "bcaa"
+  ],
+  "external_ids": {
+    "pubchem_l_histidine_cid": "6274",
+    "pubchem_l_isoleucine_cid": "6306",
+    "pubchem_l_leucine_cid": "6106",
+    "pubchem_l_lysine_cid": "5962",
+    "pubchem_l_methionine_cid": "6137",
+    "pubchem_l_phenylalanine_cid": "6140",
+    "pubchem_l_threonine_cid": "6288",
+    "pubchem_l_tryptophan_cid": "6305",
+    "pubchem_l_valine_cid": "6287"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ],
+    "basis": {
+      "kind": "compound_with_ratio",
+      "target": "Total active free-form essential amino acids (sum of all 9 EAAs)",
+      "note": "Log the summed active mass of the 9 essential amino acids (histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine), not total scoop mass. Commercial EAA products lack a single standard stoichiometry (e.g., standard vs leucine-enriched) and frequently include non-essential amino acids, taurine, electrolytes, or amino-acid salts."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Free-form essential amino acids are not named on the 2026 WADA Prohibited List or Monitoring Program; athletes remain strictly liable for prohibited contaminants in commercial products.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Essential amino acids are not prohibited under the GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain responsible for contamination-free product sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-1924-2006-eaa",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "Specific Article 13(1) muscle/recovery claims evaluated for the BCAA subset were non-authorised under Regulation (EC) No 1924/2006. Generic EU protein claims under Regulation (EU) 432/2012 require meeting formal food 'source of protein' criteria rather than arbitrary free-form amino acid blends.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2010-bcaa-claims",
+        "eu-432-2012-food-claims",
+        "eu-1924-2006-health-claims"
+      ]
+    }
+  ]
+}

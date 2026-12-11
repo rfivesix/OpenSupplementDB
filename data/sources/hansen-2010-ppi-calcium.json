@@ -1,0 +1,23 @@
+{
+  "id": "hansen-2010-ppi-calcium",
+  "type": "randomized_trial",
+  "title": "Do proton pump inhibitors decrease calcium absorption?",
+  "authors": [
+    "Karen E Hansen",
+    "Andrea N Jones",
+    "Mary J Lindstrom",
+    "Lisa A Davis",
+    "Toni E Ziegler",
+    "Kristina L Penniston",
+    "Amy L Alvig",
+    "Martin M Shafer"
+  ],
+  "year": 2010,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179281/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1002/jbmr.166",
+  "journal": "Journal of Bone and Mineral Research",
+  "pmid": "20578215"
+}

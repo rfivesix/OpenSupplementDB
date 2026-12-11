@@ -1,0 +1,79 @@
+{
+  "id": "magnesium",
+  "status": "published",
+  "types": [
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [
+    "mineral"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "magnesium-citrate",
+    "magnesium-bisglycinate",
+    "magnesium-oxide"
+  ],
+  "external_ids": {
+    "pubchem_cid": "5462224"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg"
+    ],
+    "basis": {
+      "kind": "elemental",
+      "target": "Elemental magnesium",
+      "note": "Always log elemental magnesium (mg), not total salt weight. Dietary Reference Values and supplemental Tolerable Upper Intake Levels (EFSA 250 mg/day; US IOM 350 mg/day) are expressed in elemental magnesium."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Magnesium (oral supplements) is not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, commercial supplements can contain prohibited contaminants, and athletes remain strictly liable under anti-doping rules. Note: intravenous infusions exceeding WADA Method M2 volume/interval limits remain prohibited without a valid TUE.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Magnesium (oral supplements) is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes are responsible for using products free of prohibited contaminants and declaring compliant status.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-432-2012",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "EU Regulation 432/2012 permits authorized nutrient health claims for magnesium (such as normal muscle function, electrolyte balance, energy metabolism, nervous system function, and reduction of tiredness and fatigue) when food conditions are met. Disease claims such as curing cramps or treating insomnia are not authorized.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-432-2012-food-claims",
+        "efsa-2015-magnesium-drv",
+        "scf-2001-magnesium-ul"
+      ]
+    }
+  ]
+}

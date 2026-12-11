@@ -1,0 +1,89 @@
+{
+  "substance_id": "sodium-bicarbonate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Sodium Bicarbonate",
+  "short_description": "An extracellular pH buffer delivering ~27.4% elemental sodium by mass; moderately effective for high-intensity bouts lasting 0.5–12 min, but frequently limited by GI distress and high sodium load.",
+  "aliases": [
+    "NaHCO3",
+    "Baking soda",
+    "Sodium hydrogen carbonate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Chemical form, sodium content, and delivery formats",
+      "text": "Sodium bicarbonate (NaHCO3, PubChem CID 516892; molecular weight 84.007 g/mol) is an inorganic salt containing approximately 27.37% elemental sodium by weight alongside 72.63% bicarbonate. {ref:pubchem-sodium-bicarbonate} Because an acute ergogenic dose of 0.3 g/kg for a 70 kg athlete (21.0 g NaHCO3) supplies ~5.75 g elemental sodium—nearly three times EFSA's 2.0 g/day safe and adequate adult sodium intake—tracking total NaHCO3 mass requires careful attention to both sodium load and delivery matrix. {ref:efsa-2019-sodium-drv} {ref:grgic-2021-issn-nahco3} Commercial formats range from standard dissolved baking soda/gelatin capsules (where gastric acid reacts with HCO3- to release CO2 gas, provoking bloating and nausea) to enteric-coated capsules/tablets and carbohydrate-hydrogel mini-tablets designed to delay release past the stomach. {ref:winter-2026-nahco3-gis} {ref:hilton-2020-enteric-gi}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Extracellular buffering and metabolic alkalosis",
+      "text": "Oral NaHCO3 induces transient metabolic alkalosis, elevating blood bicarbonate concentration by an average of +5.2 mmol/L (95% CrI 4.7–5.7) and raising extracellular pH. {ref:de-oliveira-2022-buffering-meta} This expanded blood bicarbonate gradient accelerates H+ and lactate efflux out of exercising skeletal muscle fibers via monocarboxylate transporters, delaying intramuscular acidosis during intense glycolytic exercise without entering myocytes directly like beta-alanine-derived carnosine. {ref:grgic-2021-issn-nahco3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Task-specific ergogenic benefits vs. null outcomes",
+      "text": "A 2022 Bayesian meta-analysis (189 articles, n = 2,019) reported a small pooled ergogenic effect (ES = 0.17, 95% CrI 0.12–0.21) concentrated in 0.5–10 minute efforts (ES = 0.18) and tasks >10 minutes (ES = 0.22) when blood HCO3- rises >4 mmol/L, outperforming sodium citrate. {ref:de-oliveira-2022-buffering-meta} The 2021 ISSN umbrella review graded certainty moderate for Wingate peak/mean power and Yo-Yo intermittent performance, and low for 45 s–8 min endurance, muscular endurance, and 2,000 m rowing, while finding NO benefit on general mean power, maximal strength, or repeated-sprint ability; similarly, a 2020 meta-analysis confirmed muscular endurance gains (13 studies, SMD 0.37) but null maximal strength (11 studies, SMD -0.03), matching a 2025 resistance-exercise null trial (n = 12). {ref:grgic-2021-nahco3-umbrella} {ref:grgic-2020-nahco3-strength} {ref:williams-2025-nahco3-resistance} Recent syntheses introduce key caveats: a 2025 meta-analysis of 11 continuous-running RCTs (n = 126) found negligible, non-significant overall benefit after adjusting for GI withdrawals and publication bias (SMD 0.18, p = 0.06), a 2026 team-sport HIIE meta-analysis (20 RCTs) saw 95% prediction intervals crossing zero with low-to-very-low GRADE certainty, and a small RCT in female swimmers (n = 6) found no 200 m benefit. {ref:miller-2025-nahco3-running} {ref:ge-2026-nahco3-hiie} {ref:newbury-2024-nahco3-swimmers} Newer enteric-coated and carbohydrate-hydrogel mini-tablet trials improved 4–40 km cycling time trials with fewer GI symptoms, though hydrogel evidence currently relies heavily on manufacturer-supplied trials. {ref:hilton-2020-enteric-cycling} {ref:leach-2023-fasted-cycling} {ref:shannon-2024-hydrogel-cycling}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied weight-based dosing and why automatic recommendations stay disabled",
+      "text": "The 2021 ISSN Position Stand notes 0.2–0.5 g/kg body weight (typically 0.3 g/kg acute 60–180 min pre-exercise, or 0.4–0.5 g/kg/day split across 3–7 days) to achieve a meaningful blood HCO3- rise. {ref:grgic-2021-issn-nahco3} Because dosing depends on body weight, timing-to-peak varies widely across individuals and formulations (fasted enteric absorption differs from fed uncoated powder), GI dropout is high (~30% GI symptoms in running trials), and each 0.3 g/kg bolus delivers a massive sodium load (~5–6 g Na), OpenSupplementDB leaves automatic dosing inactive pending clinical/legal review and individual screening. {ref:miller-2025-nahco3-running} {ref:efsa-2019-sodium-drv} {ref:jiang-2024-enteric-pk}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Gastrointestinal distress, acute sodium load, and clinical contraindications",
+      "text": "Across a 101-study GI systematic review, acute doses of 0.2–0.4 g/kg caused dose-dependent bloating, belching, nausea, abdominal pain, vomiting, and osmotic diarrhea; in continuous-running RCTs, GI symptoms occurred in 29.5% vs. 2.6% placebo (OR 5.9) and forced withdrawals in 8.7% vs. 1.6% placebo (OR 2.9). {ref:winter-2026-nahco3-gis} {ref:miller-2025-nahco3-running} Enteric-coated and hydrogel strategies lowered GI scores in individual crossover trials, yet head-to-head comparative trials across mitigation methods are lacking. {ref:winter-2026-nahco3-gis} {ref:antonio-2026-nahco3-qa} Crucially, acute ~5–6 g sodium intake far exceeds EFSA's 2.0 g/day sodium intake reference, risking acute fluid retention, blood-pressure spikes, and metabolic alkalosis; chronic medical NaHCO3 (1.5–3 g/day) in older stage 4–5 CKD patients (n = 300) failed to improve physical function and caused more adverse events than placebo. {ref:efsa-2019-sodium-drv} {ref:witham-2020-bicarb-ckd} NaHCO3 is unsafe for unmonitored ergogenic use in hypertension, heart failure, chronic kidney disease, edema, or salt-sensitive individuals. {ref:efsa-2019-sodium-drv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Co-supplementation with beta-alanine and drug/electrolyte interactions",
+      "text": "Co-administering sodium bicarbonate with beta-alanine provides additive intracellular-plus-extracellular buffering in sports meta-analyses, though GI distress remains dose-limiting. {ref:antonio-2026-nahco3-qa} Transient alkalinization of gastric and urinary pH, high sodium delivery, and hypokalemia during alkalosis can alter renal clearance or absorption of weakly acidic/basic medications (including lithium, loop/thiazide diuretics, corticosteroids, and ketoconazole/fluoroquinolones), warranting physician review for anyone on regular pharmacotherapy. {ref:efsa-2019-sodium-drv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Study quality, blinding, female underrepresentation, and sponsorship ties",
+      "text": "Major limitations include imperfect blinding (salty taste and GI distress reveal active treatment, and placebo expectations may drive part of the benefit), scarcity of female participants (<20% in many pooling analyses), and suspected publication bias in small positive trials. {ref:grgic-2021-issn-nahco3} {ref:grgic-2021-nahco3-umbrella} {ref:miller-2025-nahco3-running} Formulation trials carry direct commercial disclosures: Maurten AB supplied free hydrogel mini-tablets and later employed a co-author in Shannon 2024, two authors in Jiang 2024 worked for Jinyang Pharm., and several ISSN Position Stand co-authors disclosed supplement-industry consulting. {ref:shannon-2024-hydrogel-cycling} {ref:jiang-2024-enteric-pk} {ref:grgic-2021-issn-nahco3} Paywalled texts (de Oliveira 2022, Grgic 2020, Hilton 2020 IJSNEM, Leach 2023) were verified via PubMed abstracts and CrossRef records.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Legal and sporting rules",
+      "text": "Oral sodium bicarbonate is NOT prohibited on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules; however, intravenous bicarbonate infusions/injections exceeding 100 mL per 12 hours are prohibited under WADA Method M2 without a valid Therapeutic Use Exemption, and strict liability applies to contaminated sports products. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

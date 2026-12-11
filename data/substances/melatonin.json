@@ -1,0 +1,156 @@
+{
+  "id": "melatonin",
+  "status": "published",
+  "types": [
+    "hormone",
+    "dietary_supplement",
+    "drug"
+  ],
+  "classification_tags": [
+    "prescription_drug"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "external_ids": {
+    "pubchem_cid": "896"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg",
+      "mcg"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "Melatonin (N-acetyl-5-methoxytryptamine)",
+      "note": "Record labeled melatonin amount (mg or mcg) alongside release profile: immediate-release (IR) vs. prolonged-release (PR, e.g., 2 mg prescription tablets) produce very different pharmacokinetics. Note that commercial OTC melatonin supplements—particularly gummies—show severe measured content discrepancies (up to 0%–667% of label claims in analytic surveys) and occasional undeclared serotonin or CBD."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Melatonin is not named on the 2026 WADA Prohibited List or Monitoring Program; however, unregulated OTC melatonin products carry strict-liability contamination risks.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Melatonin is not prohibited under GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain strictly liable for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-ema-prescription-circadin",
+      "domain": "medical_approval",
+      "authority": "European Medicines Agency (EMA)",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Prolonged-release melatonin 2 mg (Circadin) is centrally authorized in the EU as a prescription medicine for monotherapy of short-term primary insomnia in adults aged >=55 years (up to 13 weeks); pediatric prolonged-release melatonin (Slenyto) is approved for insomnia in ASD/Smith-Magenis syndrome.",
+      "effective_date": "2007-06-29",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-ema-circadin-epar"
+      ]
+    },
+    {
+      "id": "eu-health-claims-432-2012-melatonin",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "Where national Member State law allows food-supplement marketing, Regulation (EU) No 432/2012 authorizes two claims: alleviation of subjective feelings of jet lag (0.5 mg minimum dose close to bedtime on travel day and following days) and reduction of time taken to fall asleep (1 mg close to bedtime). National medicinal-product classifications can override OTC food marketing.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-432-2012-food-claims",
+        "efsa-2010-melatonin-jet-lag",
+        "efsa-2011-melatonin-sleep-onset"
+      ]
+    },
+    {
+      "id": "de-bfr-2024-melatonin-borderline",
+      "domain": "law",
+      "authority": "German Federal Institute for Risk Assessment (BfR) & Administrative Courts",
+      "jurisdiction": "Germany",
+      "status": "conditional",
+      "conditions": "German borderline classification is dose- and product-dependent: OVG NRW (2021) did not uphold functional medicinal status for a specific 1 mg food supplement due to burden-of-proof limits, whereas higher-dose sleep products (for example, 5 mg) have been classified as prescription functional medicines. BfR Opinion 042/2024 warns against unmonitored/long-term OTC melatonin use (even <=1 mg) and advises against use in children, adolescents, pregnancy, and lactation.",
+      "effective_date": "2024-09-17",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "de-bfr-2024-melatonin",
+        "de-ovg-nrw-2021-melatonin"
+      ]
+    },
+    {
+      "id": "uk-mhra-melatonin-pom",
+      "domain": "law",
+      "authority": "Medicines and Healthcare products Regulatory Agency (MHRA) / NHS",
+      "jurisdiction": "United Kingdom",
+      "status": "restricted",
+      "conditions": "In the UK, melatonin is regulated as a Prescription-Only Medicine (POM) and is not permitted as an over-the-counter dietary supplement.",
+      "effective_date": "1995-01-01",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "uk-nhs-melatonin"
+      ]
+    },
+    {
+      "id": "us-fda-dshea-melatonin",
+      "domain": "law",
+      "authority": "U.S. Food and Drug Administration (DSHEA)",
+      "jurisdiction": "United States",
+      "status": "permitted",
+      "conditions": "Sold over the counter as a dietary supplement under DSHEA without FDA premarket approval for safety, efficacy, or dose accuracy, with major analytic discrepancies reported in commercial US gummies.",
+      "effective_date": "1994-10-25",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "us-nccih-melatonin",
+        "cohen-2023-jama-melatonin-gummies"
+      ]
+    },
+    {
+      "id": "au-tga-melatonin",
+      "domain": "law",
+      "authority": "Therapeutic Goods Administration (TGA)",
+      "jurisdiction": "Australia",
+      "status": "restricted",
+      "conditions": "Default Schedule 4 (Prescription-Only Medicine), with narrow Schedule 3 (Pharmacist-Only) access for modified-release <=2 mg tablets in adults >=55 years and immediate-release <=5 mg products for jet lag in adults >=18 years.",
+      "effective_date": "2021-06-01",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "au-tga-2025-melatonin-gummies"
+      ]
+    },
+    {
+      "id": "ca-hc-pdl-melatonin",
+      "domain": "law",
+      "authority": "Health Canada",
+      "jurisdiction": "Canada",
+      "status": "restricted",
+      "conditions": "Regulated as an OTC Natural Health Product for adults (>=18 years); effective June 2, 2026, Health Canada moved all sleep-related melatonin products for children and adolescents (<18 years) to the Prescription Drug List.",
+      "effective_date": "2026-06-02",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "ca-hc-pdl-2026-melatonin"
+      ]
+    }
+  ]
+}

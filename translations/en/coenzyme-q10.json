@@ -1,0 +1,81 @@
+{
+  "substance_id": "coenzyme-q10",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Coenzyme Q10",
+  "short_description": "Lipophilic mitochondrial electron-carrier quinone (ubiquinone/ubiquinol) with carrier-dependent absorption, conflicting statin-myalgia/heart-failure evidence, and a warfarin INR-lowering warning.",
+  "aliases": [
+    "CoQ10",
+    "Ubidecarenone",
+    "Ubiquinone",
+    "Ubiquinol"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Ubiquinone vs. ubiquinol and lipid-matrix absorption",
+      "text": "Coenzyme Q10 exists as oxidized ubiquinone (PubChem CID 5281915; MW 863.3 g/mol) and reduced ubiquinol (CID 9962735; MW 865.4 g/mol), both highly lipophilic quinones in the mitochondrial electron transport chain. {ref:pubchem-ubiquinone} {ref:pubchem-ubiquinol} Although ubiquinol can outperform poorly formulated crystalline ubiquinone in some comparisons, randomized crossover bioavailability trials prove that lipid/solubilized carrier matrices drive large absorption spreads across products—and ingested ubiquinone is reduced during enterocyte uptake so plasma CoQ10 circulates predominantly as ubiquinol regardless of swallowed form. {ref:lopez-lluch-2019-coq10-bioavailability} {ref:pravst-2020-coq10-elderly}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Heart failure, statin-associated muscle symptoms, and exercise outcomes",
+      "text": "In chronic heart failure (NYHA III–IV), the 2-year Q-SYMBIO RCT (n = 420, 300 mg/day ubiquinone) reported fewer MACE and lower mortality, yet short-term 16-week endpoints were null, recruitment lasted 7 years, Pharma Nord supplied capsules, and a 2021 Cochrane review (11 RCTs, n = 1,573; all high/unclear RoB) concluded there is currently NO convincing evidence to support or refute CoQ10 for heart failure. {ref:mortensen-2014-q-symbio} {ref:ezekowitz-2014-qsymbio-commentary} {ref:al-saadi-2021-cochrane-coq10-hf} For statin-associated muscle symptoms (SAMS), literature conflicts sharply: two meta-analyses reported pain reductions, whereas three other meta-analyses (Banach 2015, Kennedy 2020, Wei 2022) found NO benefit on myalgia, CK, or statin adherence; rigorously designed double-blind statin-rechallenge and muscle-biopsy studies confirmed 600 mg/day CoQ10 failed in confirmed simvastatin myalgia and LIFESTAT found muscle CoQ10 was not even depleted in statin-myalgic patients. {ref:qu-2018-coq10-statin-sams} {ref:banach-2015-coq10-statin-null} {ref:kennedy-2020-coq10-statin-null} {ref:wei-2022-coq10-statin-null} {ref:taylor-2015-coq10-confirmed-myalgia} {ref:dohlmann-2019-lifestat} {ref:dohlmann-2022-coq10-statin-rct} For sport, a 2025 three-level meta-analysis (24 RCTs) rated GRADE certainty very low to low, finding inconsistent, outlier-sensitive exercise-performance effects despite lower blood CK/LDH markers in some reviews. {ref:deng-2025-coq10-exercise-meta} {ref:talebi-2024-coq10-eimd-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and why automatic dosage is inactive",
+      "text": "Clinical trials commonly tested 100–300 mg/day (up to 400–600 mg/day in myalgia trials), taken with lipid-containing meals. {ref:mortensen-2014-q-symbio} {ref:taylor-2015-coq10-confirmed-myalgia} Because efficacy in heart failure, statin myalgia, and sport remains inconclusive, absorption varies widely across carrier matrices, warfarin interaction requires medical oversight, and human review has not occurred, automatic dosing stays disabled. {ref:nccih-coq10}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "General tolerability and mild adverse effects",
+      "text": "CoQ10 is generally well tolerated up to ~300–600 mg/day in adult trials; the most frequently reported side effects are mild GI symptoms (nausea, epigastric discomfort, loose stools, loss of appetite) and occasional insomnia when taken late in the day. {ref:al-saadi-2021-cochrane-coq10-hf} {ref:nccih-coq10}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "CRITICAL: Vitamin K homology and warfarin INR reduction",
+      "text": "Because CoQ10 shares a quinone ring and polyisoprenoid chain structurally analogous to Vitamin K2 menaquinone, clinical case reports document decreased warfarin anticoagulation (lower INR / warfarin resistance) starting CoQ10 and returning to target upon withdrawal. {ref:spigset-1994-warfarin-coq10} {ref:heck-2000-warfarin-interactions} Although a small 4-week crossover RCT (100 mg/day, n = 24) saw no mean shift, clinical guidelines advise against unsupervised CoQ10 use alongside warfarin without frequent INR monitoring; additive blood-pressure or glucose lowering with antihypertensives/antidiabetics is also possible. {ref:engelsen-2002-warfarin-coq10-rct} {ref:nccih-coq10}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Study quality, sponsorship, and paywalled texts",
+      "text": "All 11 heart-failure RCTs in Cochrane 2021 carried high or unclear risk of bias, Q-SYMBIO predated SGLT2i/ARNI standard care and used Pharma Nord product supply, and paywalled articles (López-Lluch 2019, Banach 2015, Wei 2022, Dohlmann 2019, Deng 2025, Spigset 1994, Heck 2000, Engelsen 2002) were verified via PubMed abstracts and CrossRef. {ref:al-saadi-2021-cochrane-coq10-hf} {ref:ezekowitz-2014-qsymbio-commentary}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim refusals and sporting rules",
+      "text": "Coenzyme Q10 is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules, subject to strict liability for commercial supplement contamination. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} In the EU, EFSA's 2010 opinion rejected all submitted claims (energy metabolism, blood pressure, DNA/lipid oxidative protection, endurance, cognition), keeping CoQ10 claims non-authorised under Regulation (EC) No 1924/2006. {ref:efsa-2010-coq10-claims} {ref:eu-1924-2006-health-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

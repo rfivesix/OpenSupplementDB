@@ -1,0 +1,17 @@
+{
+  "id": "ascend-2018-omega3",
+  "type": "randomized_trial",
+  "title": "Effects of n−3 Fatty Acid Supplements in Diabetes Mellitus",
+  "authors": [
+    "The ASCEND Study Collaborative Group"
+  ],
+  "year": 2018,
+  "journal": "New England Journal of Medicine",
+  "doi": "10.1056/nejmoa1804989",
+  "url": "https://doi.org/10.1056/NEJMoa1804989",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "30146932",
+  "funding": "British Heart Foundation and UK MRC; drug supply from Solvay/Mylan/Abbott/Bayer."
+}

@@ -1,0 +1,94 @@
+{
+  "id": "omega-3-fatty-acids",
+  "status": "published",
+  "types": [
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "fish-oil"
+  ],
+  "external_ids": {
+    "pubchem_epa_cid": "446284",
+    "pubchem_dha_cid": "445580",
+    "pubchem_ala_cid": "5280934"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg",
+      "g"
+    ],
+    "basis": {
+      "kind": "active_ingredient",
+      "target": "Combined EPA + DHA",
+      "note": "Track actual EPA plus DHA from the Supplement Facts or Nutrition panel, not total capsule or fish oil weight (for example, 1,000 mg of standard fish oil often supplies ~300 mg EPA + DHA)."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Omega-3 fatty acids (EPA, DHA, and ALA) is not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, commercial supplements can contain prohibited contaminants, and athletes remain strictly liable under anti-doping rules.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Omega-3 fatty acids (EPA, DHA, and ALA) is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes are responsible for using products free of prohibited contaminants and declaring compliant status.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-432-2012",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "EU Regulation 432/2012 authorizes specific nutrient health claims at 250 mg/day EPA+DHA (normal heart function) and 250 mg/day DHA (normal brain function and vision), plus claims at 2 g/day DHA/EPA (triglycerides) and 3 g/day EPA+DHA (blood pressure) carrying mandatory warnings not to exceed 5 g/day supplemental combined EPA and DHA. These are food-claim rules, not treatment approvals.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-432-2012-food-claims",
+        "efsa-2012-omega3-ul"
+      ]
+    },
+    {
+      "id": "us-fda-prescription-vs-food-gras",
+      "domain": "medical_approval",
+      "authority": "U.S. Food and Drug Administration & European Medicines Agency",
+      "jurisdiction": "United States and European Union",
+      "status": "conditional",
+      "conditions": "In the US, menhaden oil GRAS food use is capped at 3.0 g/day EPA+DHA combined under 21 CFR 184.1472 and qualified CHD/hypertension claims carry inconclusive-evidence disclaimers. Separately, purified icosapent ethyl and omega-3-acid ethyl esters (4 g/day) are approved prescription medicines; EMA PRAC (2023) added dose-dependent atrial fibrillation as a common adverse reaction on prescription omega-3-acid ethyl esters.",
+      "effective_date": "2023-09-28",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "us-fda-21cfr184-1472",
+        "us-fda-omega3-qhc",
+        "dailymed-vascepa-2026",
+        "dailymed-lovaza-2026",
+        "ema-prac-2023-omega3-afib"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "vitamin-d2",
+  "status": "published",
+  "types": [
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [
+    "vitamin"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "parent_id": "vitamin-d",
+  "related_ids": [
+    "vitamin-d",
+    "vitamin-d3"
+  ],
+  "external_ids": {
+    "pubchem_cid": "5280793"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mcg",
+      "iu"
+    ],
+    "basis": {
+      "kind": "active_ingredient",
+      "target": "Ergocalciferol (Vitamin D2)",
+      "note": "1 mcg ergocalciferol equals 40 IU. Record the active Vitamin D2 quantity in mcg or IU rather than capsule or oil carrier weight; comparative meta-analyses generally show smaller total 25(OH)D increases per IU than Vitamin D3."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Vitamin D2 (ergocalciferol) is not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, commercial supplements can contain prohibited contaminants, and athletes remain strictly liable under anti-doping rules.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Vitamin D2 (ergocalciferol) is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes are responsible for using products free of prohibited contaminants and declaring compliant status.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    }
+  ]
+}

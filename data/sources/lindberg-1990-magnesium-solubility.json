@@ -1,0 +1,20 @@
+{
+  "id": "lindberg-1990-magnesium-solubility",
+  "type": "randomized_trial",
+  "title": "Magnesium bioavailability from magnesium citrate and magnesium oxide.",
+  "authors": [
+    "J S Lindberg",
+    "M M Zobitz",
+    "J R Poindexter",
+    "C Y Pak"
+  ],
+  "year": 1990,
+  "journal": "Journal of the American College of Nutrition",
+  "doi": "10.1080/07315724.1990.10720349",
+  "url": "https://doi.org/10.1080/07315724.1990.10720349",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "2407766",
+  "funding": "NIH grants."
+}

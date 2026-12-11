@@ -1,0 +1,28 @@
+{
+  "id": "lombardi-2021-afib-meta",
+  "type": "meta_analysis",
+  "title": "Omega-3 fatty acids supplementation and risk of atrial fibrillation: an updated meta-analysis of randomized controlled trials",
+  "authors": [
+    "Marco Lombardi",
+    "Salvatore Carbone",
+    "Marco Giuseppe Del Buono",
+    "Juan Guido Chiabrando",
+    "Giovanni Maria Vescovo",
+    "Massimiliano Camilli",
+    "Rocco Antonio Montone",
+    "Rocco Vergallo",
+    "Antonio Abbate",
+    "Giuseppe Biondi-Zoccai",
+    "Dave L Dixon",
+    "Filippo Crea"
+  ],
+  "year": 2021,
+  "journal": "European Heart Journal - Cardiovascular Pharmacotherapy",
+  "doi": "10.1093/ehjcvp/pvab008",
+  "url": "https://doi.org/10.1093/ehjcvp/pvab008",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "33910233",
+  "funding": "AHA and NIH NCATS grants."
+}

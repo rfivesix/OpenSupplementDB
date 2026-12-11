@@ -1,0 +1,88 @@
+{
+  "substance_id": "bcaa",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "BCAA (Branched-Chain Amino Acids)",
+  "short_description": "A three-amino-acid mixture (L-leucine, L-isoleucine, L-valine) lacking the six other essential amino acids needed for sustained net muscle protein synthesis when total protein intake is already adequate.",
+  "aliases": [
+    "Branched-chain amino acids",
+    "L-Leucine / L-Isoleucine / L-Valine"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Composition, ratios, and product vs. active BCAA weight",
+      "text": "Branched-chain amino acids (BCAAs) comprise three dietary essential amino acids—L-leucine, L-isoleucine, and L-valine—that share an aliphatic branched side chain and undergo initial catabolism primarily in skeletal muscle rather than the liver. {ref:pubchem-l-leucine} {ref:pubchem-l-isoleucine} {ref:pubchem-l-valine} {ref:wolfe-2017-bcaa-mps} Commercial BCAA powders vary in mass ratio (most commonly 2:1:1 supplying 50% leucine, 25% isoleucine, and 25% valine; higher-leucine 4:1:1 and 8:1:1 blends supply 66.7% and 80% leucine, displacing isoleucine and valine) and frequently include non-BCAA additives such as citric/malic acid, sweeteners, electrolytes, or glutamine. {ref:jackman-2017-bcaa-mps} {ref:knezek-2026-leucine-eaa-older} Users should log active BCAA weight (g or mg) rather than total scoop weight, and note the leucine ratio on the label. {ref:jackman-2017-bcaa-mps} Disproportionately high free leucine can antagonize isoleucine and valine kinetics: adding excess free leucine to a balanced EAA drink reduced plasma isoleucine by 16% and lowered intracellular branched-chain keto-acid pools in older adults. {ref:knezek-2026-leucine-eaa-older}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Anabolic signaling vs. substrate limitation for net protein synthesis",
+      "text": "L-leucine potently stimulates mTORC1/S6K1 intracellular anabolic signaling, and post-exercise ingestion of 5.6 g free BCAAs increased myofibrillar protein synthesis (MPS) by 22% over 4 hours vs. placebo in young trained men. {ref:jackman-2017-bcaa-mps} {ref:moberg-2016-leucine-bcaa-eaa} However, new muscle protein cannot be synthesized unless all nine essential amino acids (EAAs) and sufficient non-essential nitrogen are simultaneously available. {ref:wolfe-2017-bcaa-mps} In the post-absorptive state, supplying only the three BCAAs forces the other six EAAs to come from endogenous muscle protein breakdown, leaving net muscle protein balance negative; correspondingly, the 22% post-exercise MPS rise after 5.6 g free BCAAs was roughly half that observed after 20 g whey protein matched for identical BCAA content, and 4-way crossover data confirmed an mTORC1 activation hierarchy of placebo < leucine < BCAA < full EAAs. {ref:wolfe-2017-bcaa-mps} {ref:jackman-2017-bcaa-mps} {ref:moberg-2016-leucine-bcaa-eaa}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Evidence in the context of total protein intake, soreness, and performance",
+      "text": "When total daily dietary protein meets ~1.62 g/kg/day (the meta-analytic breakpoint across 49 resistance-training RCTs beyond which supplemental protein produced no further lean-mass gain), adding isolated BCAAs provides no demonstrated advantage for hypertrophy or maximal strength. {ref:morton-2018-protein-meta} {ref:plotkin-2021-bcaa-narrative} Systematic reviews in athletes and endurance trials likewise conclude that despite acute biochemical shifts, benefits of isolated BCAA supplementation on exercise performance and body composition are negligible, while a widely cited 2016 caloric-deficit claim (28 g/day BCAA preserving lean mass) was refuted in a statistical critique pointing out inappropriate t-test analyses. {ref:martinho-2022-bcaa-athletes-sr} {ref:del-guerra-2026-bcaa-endurance-sr} {ref:dieter-2016-bcaa-critique} In sarcopenic older adults performing resistance training, a 2026 meta-analysis (12 RCTs, n = 459) found modest skeletal muscle index gains (SMD 0.34) with BCAA-rich supplements but no improvement in total lean mass or strength/functional tests. {ref:li-2026-bcaa-sarcopenia-meta} Meta-analyses of exercise-induced muscle damage consistently report lower perceived soreness (DOMS) and occasional reductions in serum creatine kinase—mainly with pre-loaded protocols (>200 mg/kg/day for >10 days) or trained cohorts—yet find NO consistent LDH reduction and NO improvement in functional muscle strength or power recovery at 24–48 hours, with most trials failing to match total daily dietary protein against an isonitrogenous control. {ref:foure-2017-bcaa-muscle-damage} {ref:khemtong-2021-bcaa-trained-meta} {ref:weber-2021-bcaa-doms-meta} {ref:doma-2021-bcaa-eimd-meta} {ref:salem-2024-bcaa-eimd-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and why no automatic dosage is enabled",
+      "text": "Acute tracer studies have examined ~5–6 g free BCAAs, while DOMS trials typically tested ~100–255 mg/kg/day (~7–18 g/day for a 70 kg adult) around eccentric exercise. {ref:jackman-2017-bcaa-mps} {ref:foure-2017-bcaa-muscle-damage} {ref:weber-2021-bcaa-doms-meta} Because BCAA utility depends entirely on whether baseline daily protein (~1.6 g/kg/day for resistance training) is unmet, because commercial ratios vary (2:1:1 vs. 8:1:1), and because human clinical/legal review has not occurred, OpenSupplementDB deliberately disables automatic BCAA dosage suggestions. {ref:morton-2018-protein-meta} {ref:martinho-2022-bcaa-athletes-sr}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Contraindications (MSUD), upper-limit signals, GI effects, and diabetes caveats",
+      "text": "Branched-chain amino acid supplements are STRICTLY CONTRAINDICATED in Maple Syrup Urine Disease (MSUD), an autosomal recessive deficiency of the BCKDH complex where accumulating BCAAs and branched-chain keto-acids cause acute cerebral edema, encephalopathy, and neurological injury. {ref:amaral-2022-msud-pathophysiology} {ref:xu-2020-msud-brain-bcaa} In healthy young men, acute graded leucine loading elevated blood ammonia above normal above ~500 mg/kg/day (~35 g/day in a 70 kg adult; single acute dose-escalation study, n = 5). {ref:elango-2012-leucine-ul} Across clinical cirrhosis RCTs (n = 1,015), high-dose oral BCAAs increased nausea and diarrhea risk (12% vs. 3% control, RR 2.05, very low certainty). {ref:aamann-2026-cochrane-bcaa-he} Prospective cohort metabolomics and meta-analyses associate higher fasting plasma BCAAs with ~2-fold future type 2 diabetes risk, and rodent high-fat feeding links BCAAs to insulin resistance; however, bidirectional Mendelian randomization studies indicate that elevated circulating BCAAs are largely a biomarker and downstream consequence of impaired insulin sensitivity/beta-cell dysfunction rather than proven direct causes in healthy humans, leaving chronic high-dose supplementation in insulin-resistant populations uncertain. {ref:wang-2011-metabolites-diabetes} {ref:ramzan-2022-bcaa-t2d-meta} {ref:newgard-2009-bcaa-insulin-resistance} {ref:mosley-2024-bcaa-t2d-mr} {ref:zhou-2026-bcaa-catabolism-mr}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Amino-acid competition and clinical cautions",
+      "text": "Because the three BCAAs and large neutral amino acids share the LAT1 transporter and branched-chain dehydrogenase/aminotransferase pathways, large isolated doses of leucine depress plasma isoleucine and valine concentrations. {ref:knezek-2026-leucine-eaa-older} People with MSUD, urea-cycle/ammonia-clearance disorders, advanced renal disease, or metabolic syndrome/insulin resistance should seek medical evaluation rather than self-supplementing concentrated free amino acids. {ref:amaral-2022-msud-pathophysiology} {ref:ferrando-2023-issn-eaa}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Methodological gaps, corrections, and conflicts of interest",
+      "text": "The biggest confounder in BCAA sports trials is failure to record or equalize total daily dietary protein against an isonitrogenous control. {ref:martinho-2022-bcaa-athletes-sr} {ref:salem-2024-bcaa-eimd-meta} Published records also document transparency corrections—a 2020 BJSM correction added industry advisory disclosures to the protein meta-analysis, and a 2009 Cell Metabolism erratum corrected an insulin-resistance report—as well as industry patents/consulting in major position stands and amino-acid reviews. {ref:morton-2020-protein-correction} {ref:newgard-2009-bcaa-insulin-resistance} {ref:wolfe-2017-bcaa-mps} Paywalled full texts for Plotkin 2021, Fedewa 2019, Weber 2021, Del Guerra 2026, and Li 2026 were evaluated from PubMed abstracts and CrossRef records, while open peer-review reports were verified for Ramzan 2022 and indexed for Zhou 2026.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim refusals and sporting rules",
+      "text": "BCAAs are not listed on the 2026 WADA Prohibited List or Monitoring Program and are permitted under GNBF 2026 rules, subject to strict athlete liability for contaminated supplements. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the European Union, EFSA's 2010 NDA Panel opinion concluded no cause-and-effect relationship was established between BCAA consumption and muscle growth/maintenance, attenuation of power decline at altitude, faster fatigue recovery, cognition, reduced exertion, or immune health; accordingly, all proposed Article 13(1) BCAA health claims remain non-authorised under Regulation (EC) No 1924/2006. {ref:efsa-2010-bcaa-claims} {ref:eu-432-2012-food-claims} {ref:eu-1924-2006-health-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "iron",
+  "status": "published",
+  "types": [
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [
+    "mineral"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "vitamin-c",
+    "calcium"
+  ],
+  "external_ids": {
+    "pubchem_cid": "23925",
+    "pubchem_ferrous_sulfate_heptahydrate_cid": "62662",
+    "pubchem_ferrous_sulfate_monohydrate_cid": "62712",
+    "pubchem_ferrous_fumarate_cid": "6433164",
+    "pubchem_ferrous_gluconate_dihydrate_cid": "198008",
+    "pubchem_ferrous_bisglycinate_cid": "9837124",
+    "pubchem_heme_cid": "26945",
+    "pubchem_ferric_pyrophosphate_cid": "24877"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg"
+    ],
+    "basis": {
+      "kind": "elemental",
+      "target": "Elemental iron (mg Fe)",
+      "note": "ALWAYS log elemental iron (mg Fe), NEVER total iron-salt mass. Salt densities vary 3-fold (ferrous sulfate heptahydrate ~20.1% [325 mg salt = 65 mg Fe]; dried sulfate or fumarate ~32.9%; ferrous gluconate dihydrate ~11.6% [325 mg salt = ~38 mg Fe]; commercial ferrous bisglycinate ~20%). Iron dosing depends strictly on individual laboratory need; there is NO universal sports dosage."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral elemental iron supplements are not prohibited on the 2026 WADA Prohibited List or Monitoring Program. CRITICAL METHOD RULE: Intravenous infusions or injections exceeding 100 mL per 12-hour period (such as diluted IV iron drips outside hospital treatment, surgery, or diagnostic procedures) are prohibited at all times under WADA Section M2.2 without a valid TUE.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral iron is not prohibited under the GNBF 2026 rules incorporating the current WADA/NADA Prohibited List and Section M2 rules; athletes remain strictly liable for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-432-2012-iron",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "EU Regulation 432/2012 authorizes 7 claims for iron (cognitive function, energy metabolism, red blood cell and hemoglobin formation, oxygen transport, immune function, tiredness reduction, cell division) when food conditions are met. EFSA 2024 set an adult Safe Level of Intake of 40 mg/day total iron (excluding therapeutic medical therapy); US IOM sets an adult UL of 45 mg/day.",
+      "effective_date": "2024-06-12",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-432-2012-food-claims",
+        "efsa-2015-iron-drv",
+        "efsa-2024-iron-ul",
+        "iom-2001-micronutrients-dri"
+      ]
+    }
+  ]
+}

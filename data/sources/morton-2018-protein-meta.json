@@ -1,0 +1,30 @@
+{
+  "id": "morton-2018-protein-meta",
+  "type": "meta_analysis",
+  "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+  "authors": [
+    "Robert W Morton",
+    "Kevin T Murphy",
+    "Sean R McKellar",
+    "Brad J Schoenfeld",
+    "Menno Henselmans",
+    "Eric Helms",
+    "Alan A Aragon",
+    "Michaela C Devries",
+    "Laura Banfield",
+    "James W Krieger",
+    "Stuart M Phillips"
+  ],
+  "year": 2018,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/",
+  "access_status": "open",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.1136/bjsports-2017-097608",
+  "journal": "British Journal of Sports Medicine",
+  "pmid": "28698222",
+  "related_source_ids": [
+    "morton-2020-protein-correction"
+  ],
+  "conflicts_of_interest": "2020 correction disclosed B.J. Schoenfeld advisory board role for Dymatize Nutrition."
+}

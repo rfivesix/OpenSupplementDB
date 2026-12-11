@@ -1,0 +1,97 @@
+{
+  "substance_id": "vitamin-d",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin D",
+  "short_description": "A fat-soluble secosteroid hormone precursor (D3 cholecalciferol and D2 ergocalciferol; 1 mcg = 40 IU) governing calcium homeostasis, where supplementation benefits primarily depend on baseline deficiency.",
+  "aliases": [
+    "Calciferol",
+    "Vitamin D3 and D2"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Forms (D3 vs. D2) and exact unit conversion",
+      "text": "Vitamin D exists primarily as cholecalciferol (Vitamin D3, synthesized in human skin via UVB irradiation of 7-dehydrocholesterol or sourced from lanolin/lichen) and ergocalciferol (Vitamin D2, UV-irradiated fungal/yeast ergosterol). {ref:nih-ods-vitamin-d} {ref:pubchem-cholecalciferol} {ref:pubchem-ergocalciferol} By international unit definition, 1 mcg equals 40 IU (1 IU = 0.025 mcg) for both vitamers. {ref:nih-ods-vitamin-d} Always track active vitamin D in mcg or IU rather than capsule carrier-oil weight, and note that EFSA 2023 assigned calcidiol monohydrate (25(OH)D3) a separate 2.5x conversion factor into vitamin D3 equivalents. {ref:efsa-2023-vitd-ul}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Activation pathway, sunlight variability and D3 vs. D2 potency",
+      "text": "Both D3 and D2 undergo hepatic 25-hydroxylation to circulating serum 25-hydroxyvitamin D [25(OH)D]—the clinical status marker—followed by tightly regulated renal 1alpha-hydroxylation into active calcitriol (1,25(OH)2D), which regulates calcium/phosphate absorption and nuclear vitamin D receptor transcription. {ref:nih-ods-vitamin-d} Endogenous status varies dramatically with season, latitude, UVB exposure, skin melanin, age, diet/fortification, and adiposity. {ref:nih-ods-vitamin-d} {ref:vandenheuvel-2024-d2-vs-d3} Three sequential meta-analyses show D3 raises total serum 25(OH)D more effectively than equimolar IU doses of D2 (Tripkovic 2012, especially bolus dosing; Balachandar 2021, +15.69 nmol/L across 24 studies; van den Heuvel 2024, daily LC-MS/MS D2 rise -10.39 nmol/L or ~40% lower than D3), though BMI >25 kg/m2 attenuated the between-vitamer difference. {ref:tripkovic-2012-d2-vs-d3} {ref:balachandar-2021-d2-vs-d3} {ref:vandenheuvel-2024-d2-vs-d3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-bone-and-ari",
+      "kind": "effects",
+      "heading": "Bone fractures, falls and acute respiratory infections",
+      "text": "Benefits of vitamin D supplementation are strongly conditional on baseline deficiency (<25–30 nmol/L) rather than extra benefit in replete adults. In the 5.3-year VITAL RCT (n = 25,871 mostly replete US adults, baseline 25(OH)D 30.7 ng/mL, 2,000 IU/day D3), supplementation did NOT reduce total (HR 0.98, p = 0.70), nonvertebral, or hip fractures. {ref:leboff-2022-vital-fractures} A trial sequential meta-analysis of 81 RCTs (n = 53,537) similarly found futility for fractures (RR 1.00) and falls (RR 0.97) in predominantly non-deficient populations. {ref:bolland-2018-vitd-musculoskeletal} For acute respiratory infections, although a 2021 meta-analysis reported a modest reduction (OR 0.92, 95% CI 0.86 to 0.99), the 2025 updated stratified meta-analysis adding large newer trials (46 RCTs, n = 64,086; corrected 2025 erratum) found overall ARI protection was no longer statistically significant (OR 0.94, 95% CI 0.88 to 1.00, p = 0.057), with funnel asymmetry (Egger p = 0.002). {ref:jolliffe-2021-vitd-ari} {ref:jolliffe-2025-vitd-ari} {ref:jolliffe-2025-vitd-ari-erratum}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-strength-athletes",
+      "kind": "effects",
+      "heading": "Muscle strength and athletic performance",
+      "text": "Early small syntheses suggested strength gains in healthy young adults or small athlete subsets, and older-adult meta-analysis (30 RCTs, n = 5,615) found minor strength gains driven specifically by severe baseline deficiency (<30 nmol/L) and adults >=65 years while younger adults were null (SMD 0.03). {ref:tomlinson-2015-vitd-strength} {ref:beaudart-2014-vitd-muscle} Subsequent athlete-specific RCT meta-analyses demonstrate that raising 25(OH)D in athletes does NOT produce statistically significant gains in upper-body strength, 1-RM bench press, quadriceps maximal force, lower-body strength, or jump power when baseline status is sufficient or moderately insufficient. {ref:han-2019-vitd3-athletes-meta} {ref:sist-2023-vitd-athletes-meta} {ref:chiang-2017-vitd-athletes}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Reference intakes, serum thresholds and upper limits",
+      "text": "Assuming minimal sun exposure, both the North American RDA (ages 1–70 y) and EFSA Adequate Intake (ages 1+ y) are 15 mcg/day (600 IU/day), increasing to 20 mcg/day (800 IU/day) for adults >70 y in US guidelines, targeting serum 25(OH)D >=50 nmol/L (20 ng/mL); <30 nmol/L (<12 ng/mL) indicates deficiency risk. {ref:iom-2011-vitd-dri} {ref:efsa-2016-vitd-drv} {ref:nih-ods-vitamin-d} Both EFSA (2023 re-evaluation) and US IOM set the adult and adolescent Tolerable Upper Intake Level (UL) at 100 mcg/day (4,000 IU/day) from ALL sources combined (diet + fortified foods + supplements), based on persistent hypercalciuria, and 50 mcg/day (2,000 IU/day) for children 1–10 years. {ref:efsa-2023-vitd-ul} {ref:iom-2011-vitd-dri} Because needs depend on blood 25(OH)D, sun exposure, fortified food intake, and clinical history, generic automated personalization is inappropriate without individual assessment. {ref:nih-ods-vitamin-d}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Hypercalcemia, bolus toxicity and medical cautions",
+      "text": "Chronic intakes above the 4,000 IU/day UL can induce hypercalciuria, hypercalcemia, nephrocalcinosis, kidney stones, and vascular/renal toxicity; NIH ODS also notes potential risk associations at serum 25(OH)D >125 nmol/L (>50 ng/mL). {ref:efsa-2023-vitd-ul} {ref:nih-ods-vitamin-d} Large annual bolus dosing (500,000 IU once yearly in women >=70 y, n = 2,256) paradoxically increased falls (RR 1.15; RR 1.31 in months 0–3) and fractures (RR 1.26) vs placebo. {ref:sanders-2010-vitd-bolus} People with granulomatous diseases (sarcoidosis, tuberculosis, lymphomas), primary hyperparathyroidism, or calcium kidney stones face elevated risk of autonomous calcitriol overproduction and hypercalcemia and require medical supervision. {ref:nih-ods-vitamin-d}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Medication interactions",
+      "text": "Thiazide diuretics reduce urinary calcium excretion and can precipitate hypercalcemia when combined with vitamin D supplements; corticosteroids/glucocorticoids impair calcium absorption and vitamin D metabolism; and fat-malabsorption or bile-acid drugs (orlistat, cholestyramine) reduce intestinal vitamin D absorption. {ref:nih-ods-vitamin-d} Enzyme-inducing anticonvulsants and high-dose statins are also noted among potential metabolic interactions. {ref:nih-ods-vitamin-d}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Assay variability, funding disclosures and access limits",
+      "text": "Interpreting trials is complicated by unstandardized 25(OH)D immunoassays vs LC-MS/MS, widespread ethical exclusion of severely deficient participants in long trials (only 2.4% <12 ng/mL in VITAL), and variable UV/dietary background. {ref:leboff-2022-vital-fractures} {ref:vandenheuvel-2024-d2-vs-d3} Industry disclosures include Scelta Mushrooms employment on van den Heuvel 2024, AstraZeneca employment on Sist 2023, and past supplement grants on Jolliffe 2025, while VITAL, Han 2019, and Balachandar 2021 reported public/no commercial support. {ref:vandenheuvel-2024-d2-vs-d3} {ref:sist-2023-vitd-athletes-meta} {ref:jolliffe-2025-vitd-ari} Several paywalled full texts (Bolland 2018, Beaudart 2014, Tomlinson 2015, Chiang 2017, Jolliffe 2021, Jolliffe 2025 erratum, and Sanders 2010) were verified via PubMed/CrossRef abstracts only. {ref:bolland-2018-vitd-musculoskeletal} {ref:jolliffe-2025-vitd-ari-erratum}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU authorized claims and anti-doping status",
+      "text": "As checked on 11 December 2026, vitamin D is not on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules (subject to strict liability for supplement contamination). {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} EU Regulation 432/2012 permits nutrient health claims for normal bones, teeth, muscle function, blood calcium, calcium/phosphorus absorption, immune function, and cell division, while disease-prevention claims remain outside Article 13(1) authorization and EFSA's 100 mcg (4,000 IU)/day adult UL applies across total intake. {ref:eu-432-2012-food-claims} {ref:efsa-2023-vitd-ul}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

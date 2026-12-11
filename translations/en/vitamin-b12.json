@@ -1,0 +1,82 @@
+{
+  "substance_id": "vitamin-b12",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin B12",
+  "short_description": "An essential cobalt-containing cofactor (cobalamin) critical for erythropoiesis and myelin integrity, with clear deficiency indications, null ergogenic effects in replete athletes, and metformin/PPI/N2O interactions.",
+  "aliases": [
+    "Cobalamin",
+    "Cyanocobalamin",
+    "Methylcobalamin",
+    "Adenosylcobalamin",
+    "Hydroxocobalamin"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Vitamin B12 vitamers and intracellular convergence",
+      "text": "Vitamin B12 (cobalamin) acts as an obligate cofactor for cytosolic methionine synthase and mitochondrial methylmalonyl-CoA mutase. {ref:nih-ods-b12} {ref:obeid-2015-b12-forms} Commercial supplements provide four main forms: synthetic cyanocobalamin (CID 166596686; highest heat and photostability), bioidentical methylcobalamin (CID 10898559) and adenosylcobalamin (CID 6474320), and natural hydroxocobalamin (CID 44475014; commonly used for parenteral depot injections). {ref:pubchem-cyanocobalamin} {ref:pubchem-methylcobalamin} {ref:pubchem-adenosylcobalamin} {ref:pubchem-hydroxocobalamin} {ref:temova-rakusa-2022-b12} Following intrinsic-factor-mediated ileal uptake or passive (~1%) diffusion, the cytosolic chaperone MMACHC removes the upper axial ligand from all four forms to produce a common intermediate used to generate intracellular methylcobalamin and adenosylcobalamin—meaning routine superiority claims for oral methylcobalamin over cyanocobalamin lack clinical proof, though high-dose cyanocobalamin should be avoided in diabetic nephropathy or advanced renal impairment where post-hoc IPD meta-analysis found accelerated renal decline and excess cardiovascular events. {ref:obeid-2015-b12-forms} {ref:paul-brady-2017-b12} {ref:spence-2017-b12-renal}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Deficiency correction vs. null performance claims in replete athletes",
+      "text": "Supplementation is essential to prevent or treat megaloblastic anemia, glossitis, peripheral neuropathy, and subacute combined spinal degeneration in populations with inadequate intake or impaired absorption—including vegans and vegetarians, older adults with atrophic gastritis (food-bound cobalamin malabsorption), pernicious anemia, and post-bariatric surgery patients. {ref:wolffenbuttel-2024-b12} {ref:behringer-2025-b12} High-dose oral B12 (1,000–2,000 mcg/day via ~1% passive diffusion) and sublingual routes achieve serum B12 normalization comparable to intramuscular injection in a low-certainty Cochrane review (3 RCTs, n = 153) and a 2024 network meta-analysis (13 studies, n = 4,275), though guidelines favor parenteral hydroxocobalamin when severe neurological symptoms or confirmed malabsorption demand guaranteed delivery. {ref:wang-2018-cochrane-b12} {ref:abdelwahab-2024-b12-nma} {ref:wolffenbuttel-2024-b12} By contrast, in B12-replete athletes, systematic reviews consistently confirm NO ergogenic benefit on endurance, strength, or aerobic capacity; screening rather than empirical loading is advised for vegan or energy-restricted athletes. {ref:lukaski-2004-vitamins} {ref:woolf-manore-2006-bvit}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Dietary reference values and why no automatic dosage is active",
+      "text": "US IOM sets an adult RDA of 2.4 mcg/day (2.6 mcg pregnancy, 2.8 mcg lactation) and EFSA sets an adult Adequate Intake of 4.0 mcg/day (4.5 mcg pregnancy, 5.0 mcg lactation), whereas therapeutic oral regimens for malabsorption or deficiency typically use 1,000–2,000 mcg/day under laboratory monitoring (serum B12, holotranscobalamin, or methylmalonic acid). {ref:iom-1998-b12-dri} {ref:efsa-2015-b12-drv} {ref:wang-2018-cochrane-b12} Because appropriate dosing depends on diet, gastric intrinsic factor status, underlying medications, and clinical diagnosis—and human clinical/legal review has not taken place—OpenSupplementDB keeps automatic dosage suggestions inactive. {ref:nih-ods-b12}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Upper-limit profile, acneiform eruptions, and folate-masking caution",
+      "text": "Neither EFSA nor US IOM established a numeric Tolerable Upper Intake Level because saturable active absorption and renal excretion confer very low toxicity in healthy adults. {ref:efsa-2015-b12-drv} {ref:iom-1998-b12-dri} However, high-dose parenteral or oral vitamin B12 can precipitate monomorphic inflammatory papulopustular acneiform eruptions—mechanistically linked to repression of vitamin B12 synthesis genes and excess porphyrin production by Cutibacterium acnes—which resolve after stopping supplementation. {ref:kang-2015-b12-acne} {ref:bahbouhi-2023-b12-acne} Additionally, excess folic acid intake (>5 mg/day) can mask the hematologic anemia of B12 deficiency while neurological deterioration progresses, and high-dose cyanocobalamin should be avoided in diabetic nephropathy. {ref:miller-2024-folate-b12} {ref:spence-2017-b12-renal}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Metformin, acid-suppressing drugs, and nitrous oxide",
+      "text": "Three clinically important drug interactions cause or unmask vitamin B12 deficiency: (1) chronic metformin therapy impairs calcium-dependent cubam-receptor uptake in the terminal ileum—in the 4.3-year HOME RCT (n = 390), metformin cut serum B12 by 19% and raised deficiency risk by 7.2 percentage points (NNH = 13.8), risking diabetic neuropathy misattribution; {ref:de-jager-2010-metformin-b12} {ref:sayedali-2023-metformin-b12} (2) long-term proton pump inhibitors (>=2 years, OR 1.65) and H2-receptor antagonists (OR 1.25; 2023 meta-analysis pooled OR 1.42) reduce gastric peptic release of food-bound B12 while sparing crystalline supplement uptake; {ref:lam-2013-ppi-h2ra-b12} {ref:choudhury-2023-ppi-b12} and (3) nitrous oxide (anesthetic or recreational exposure) irreversibly oxidizes cobalamin's cobalt core, precipitating acute functional B12 myeloneuropathy or neuropsychiatric psychosis even when baseline serum B12 tests normal. {ref:paulus-2021-n2o-b12}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence limitations and inaccessible full texts",
+      "text": "The Cochrane oral-vs-IM review encompasses only 3 small short-term trials (n = 153, low certainty), optimal maintenance schedules for pernicious anemia vary across clinics, and several review/trial full texts (Wang 2018 PMC body, EFSA 2015 PMC XML, Spence 2017, Wolffenbuttel 2024, Lam 2013, Choudhury 2023, Lukaski 2004, Woolf 2006) plus NIH ODS pages were behind paywalls or automated-access blocks and verified via PubMed abstracts, CrossRef metadata, and search grounding. {ref:wang-2018-cochrane-b12} {ref:nih-ods-b12}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health claims and sporting rules",
+      "text": "Oral vitamin B12 is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules, though intravenous infusions/injections >100 mL per 12 hours require a TUE or hospital exception under WADA Method M2.2, and athletes bear strict liability for supplement contamination. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} EU Regulation 432/2012 authorizes 8 nutrient claims (nervous system, red blood cell formation, homocysteine, energy metabolism, immunity, psychological function, tiredness reduction, cell division) alongside EU NRV 2.5 mcg and approved cobalamin forms. {ref:eu-432-2012-food-claims} {ref:eu-1169-2011-food-info} {ref:efsa-2008-b12-forms}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

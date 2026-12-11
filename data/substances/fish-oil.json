@@ -1,0 +1,73 @@
+{
+  "id": "fish-oil",
+  "status": "published",
+  "types": [
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "parent_id": "omega-3-fatty-acids",
+  "related_ids": [
+    "omega-3-fatty-acids"
+  ],
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg",
+      "g",
+      "ml"
+    ],
+    "basis": {
+      "kind": "product_mass",
+      "target": "Total fish oil product mass",
+      "note": "Important: 1,000 mg of fish oil is not 1,000 mg of EPA + DHA. Non-concentrated fish oil typically delivers ~300 mg EPA + DHA per 1,000 mg oil, whereas concentrates vary from ~500 to >850 mg. Prefer logging active EPA + DHA under Omega-3 Fatty Acids when known."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Fish oil dietary supplements is not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, commercial supplements can contain prohibited contaminants, and athletes remain strictly liable under anti-doping rules.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Fish oil dietary supplements is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes are responsible for using products free of prohibited contaminants and declaring compliant status.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "us-fda-menhaden-21cfr184-1472",
+      "domain": "law",
+      "authority": "U.S. Food and Drug Administration",
+      "jurisdiction": "United States",
+      "status": "conditional",
+      "conditions": "21 CFR 184.1472 affirms menhaden oil as GRAS in specified food categories only when combined EPA and DHA intake does not exceed 3.0 g/person/day.",
+      "effective_date": "2005-03-23",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "us-fda-21cfr184-1472",
+        "nih-ods-omega3"
+      ]
+    }
+  ]
+}

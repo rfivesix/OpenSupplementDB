@@ -1,0 +1,108 @@
+{
+  "substance_id": "omega-3-fatty-acids",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Omega-3 Fatty Acids (EPA & DHA)",
+  "short_description": "Long-chain polyunsaturated fatty acids (eicosapentaenoic and docosahexaenoic acids) tracked by active EPA + DHA amount rather than carrier oil weight.",
+  "aliases": [
+    "EPA + DHA",
+    "Marine omega-3",
+    "n-3 PUFA",
+    "Eicosapentaenoic acid and docosahexaenoic acid"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Active EPA and DHA vs. ALA and oil weight",
+      "text": "Marine omega-3 fatty acids—primarily all-cis eicosapentaenoic acid (EPA; 20:5n-3; MW 302.5) and docosahexaenoic acid (DHA; 22:6n-3; MW 328.5)—are distinct from plant-derived alpha-linolenic acid (ALA; 18:3n-3; MW 278.4). {ref:pubchem-epa} {ref:pubchem-dha} {ref:pubchem-ala} Endogenous conversion of ALA to EPA is low and conversion to DHA is minimal/negligible in adults (somewhat higher in women than men), so dietary or supplemental ALA cannot reliably replace preformed DHA. {ref:brenna-2009-issfal-ala} {ref:burdge-2006-ala-metabolism} Critically, tracking should record active EPA + DHA mass from the Nutrition/Supplement Facts panel rather than total softgel oil weight: 1,000 mg of standard fish oil often supplies only ~300 mg combined EPA + DHA. {ref:nih-ods-omega3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Cell membranes, chemical forms and bioavailability",
+      "text": "EPA and DHA incorporate into phospholipid bilayers, alter membrane fluidity and eicosanoid/specialized pro-resolving mediator signaling, and dose-dependently reduce hepatic VLDL-triglyceride output (~15% serum triglyceride lowering on average). {ref:abdelhamid-2020-cochrane-omega3} {ref:wang-2023-omega3-dyslipidemia} Concentrates vary in chemical form: unmodified fish oil occurs as triacylglycerols (TG), molecular distillation often converts it to ethyl esters (EE), and re-esterification yields rTG. {ref:alijani-2025-omega3-bioavailability} While single-dose bioavailability generally ranks free fatty acids > phospholipids > rTG > natural TG > EE (2-week incorporation vs fish oil: rTG 124% vs EE 73%, and rTG lowered triglycerides at 6 months where EE missed significance vs placebo), acute absorption gaps largely narrow when supplements are consumed chronically with fat-containing meals. {ref:dyerberg-2010-omega3-bioavailability} {ref:schuchardt-2011-rtg-vs-ee} {ref:alijani-2025-omega3-bioavailability}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-cardiovascular",
+      "kind": "effects",
+      "heading": "Cardiovascular evidence and REDUCE-IT vs. STRENGTH divergence",
+      "text": "A 2020 Cochrane systematic review of 86 RCTs (n = 162,796) found little or no effect of long-chain omega-3s on all-cause mortality (RR 0.97, high certainty), total CV events (RR 0.96, high certainty), or stroke (RR 1.02), alongside slight reductions in CHD mortality (RR 0.90, NNTB 334, low certainty) and CHD events (RR 0.91, NNTB 167, low certainty). {ref:abdelhamid-2020-cochrane-omega3} Large primary/general-population RCTs using 1 g/day omega-3 ethyl esters (VITAL, n = 25,871; ASCEND, n = 15,480) failed to reduce primary composite MACE. {ref:manson-2019-vital-omega3} {ref:ascend-2018-omega3} In contrast, REDUCE-IT (n = 8,179 statin-treated high-risk patients) reported 25% MACE reduction with 4 g/day purified prescription icosapent ethyl vs mineral oil (HR 0.75, p < 0.001), whereas STRENGTH (n = 13,078) halted for futility with 4 g/day EPA+DHA carboxylic acids vs corn oil (HR 0.99, p = 0.84), and open-label RESPECT-EPA (1,800 mg/d EPA, n = 2,506) missed primary statistical significance (HR 0.79, p = 0.055) while JELIS (2007, open-label 1,800 mg/d EPA) had reported 19% fewer major coronary events. {ref:bhatt-2019-reduce-it} {ref:nicholls-2020-strength} {ref:miyauchi-2024-respect-epa} {ref:yokoyama-2007-jelis}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mineral-oil-controversy",
+      "kind": "evidence_summary",
+      "heading": "Mineral oil placebo controversy and observational contrast",
+      "text": "Post-hoc analyses showed REDUCE-IT's mineral oil comparator arm had significant rises in LDL-C (+10.9%), hsCRP (+21.9–38.5%), IL-1beta (+28.9–48.7%), and oxLDL (+10.9%), which a Copenhagen cohort simulation estimated could explain roughly part (modeled HR 0.88 vs 0.75 observed) of REDUCE-IT's benefit; an AstraZeneca-linked critique argued mineral oil invalidated the comparison, whereas an Amarin-funded review contended mineral oil effects were minor and EPA-specific mechanisms explained the gap. {ref:ridker-2022-reduceit-biomarkers} {ref:doi-2021-reduceit-strength-cohort} {ref:goff-2022-omega3-cv-critique} {ref:olshansky-2020-mineral-oil} Post-2020 meta-analyses likewise show larger CV event reductions with EPA monotherapy than EPA+DHA, driven heavily by REDUCE-IT and JELIS. {ref:khan-2021-omega3-cv-meta} {ref:dinu-2024-revascularization-meta} {ref:yan-2024-omega3-cv-meta} In 415,737 UK Biobank adults, regular OTC fish oil use was linked to higher incident AF (HR 1.13) and stroke (HR 1.05) among CVD-free individuals, but lower progression risks among patients with existing CVD—observational patterns subject to confounding and missing dose composition. {ref:chen-2024-ukbiobank-fishoil}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-exercise-muscle",
+      "kind": "effects",
+      "heading": "Exercise recovery, DOMS and muscle mass across ages",
+      "text": "In the 2025 ISSN Position Stand and a 2026 athlete network meta-analysis (35 RCTs, n = 1,211), EPA/DHA ranked favorably for exercise recovery (SMD 0.40) and attenuated delayed-onset muscle soreness (DOMS), though small pilot RCTs showed mixed between-group strength preservation or inflammatory biomarker differences. {ref:jager-2025-issn-omega3} {ref:wang-2026-omega3-athlete-nma} {ref:kyriakidou-2021-omega3-eimd} {ref:heileson-2024-epa-vs-dha-eimd} Importantly, omega-3 supplementation does NOT consistently increase lean body mass or muscle hypertrophy in young adults, and a 2022 meta-analysis in older adults (>=55 y, 16 studies) found no gain in lean tissue mass (SMD 0.09, 95% CI -0.10 to 0.28) or upper-body strength despite improved lower-body strength (SMD 0.54) and sit-to-stand performance—tempering positive mechanistic clamp and 6-month pilot trials of anabolic resistance. {ref:jager-2025-issn-omega3} {ref:cornish-2022-omega3-older-muscle} {ref:smith-2011-omega3-mps-older} {ref:smith-2015-omega3-muscle-volume}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and ceiling levels",
+      "text": "Studied intakes span nutrition/food-claim thresholds (250 mg/day EPA+DHA for normal heart maintenance; 250 mg/day DHA for brain/vision), typical OTC supplement regimens (1–3 g/day EPA+DHA in sports recovery trials), US GRAS food caps (<=3.0 g/day EPA+DHA), EFSA's adult supplemental safety ceiling (~5 g/day combined EPA+DHA), and prescription 4 g/day ethyl ester drugs (icosapent ethyl or omega-3-acid ethyl esters taken with meals). {ref:eu-432-2012-food-claims} {ref:jager-2025-issn-omega3} {ref:us-fda-21cfr184-1472} {ref:efsa-2012-omega3-ul} {ref:dailymed-vascepa-2026} {ref:dailymed-lovaza-2026} High-dose 4 g/day therapy for severe hypertriglyceridemia or ASCVD risk reduction is a medically supervised prescription use, not a self-prescribed supplement target. {ref:dailymed-vascepa-2026}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks-afib-bleeding",
+      "kind": "risks",
+      "heading": "Atrial fibrillation signal, bleeding and oxidation",
+      "text": "Multiple RCT meta-analyses establish a dose-dependent increase in atrial fibrillation (AF): Gencer 2021 (7 RCTs, n = 81,210) found HR 1.25 overall—HR 1.12 at <=1 g/day and HR 1.49 above 1 g/day (meta-regression +11% per 1 g/day)—echoed by Lombardi 2021 (IRR 1.37), O'Keefe 2025 (RR 1.24), and RESPECT-EPA (3.1% vs 1.6%, p = 0.017). {ref:gencer-2021-afib-meta} {ref:lombardi-2021-afib-meta} {ref:okeefe-2025-afib-vagal} {ref:miyauchi-2024-respect-epa} Industry-funded expert commentary notes absolute AF risk differences are <1% and argues OTC intakes <=1.5 g/day remain uncertain, yet EMA PRAC (2023) formally added dose-dependent AF (highest at 4 g/day) as a common adverse reaction requiring permanent discontinuation on prescription ethyl esters. {ref:harris-2026-afib-opinion} {ref:ema-prac-2023-omega3-afib} For bleeding, a 2024 meta-analysis (11 RCTs, n = 120,643) found no overall bleeding rise (RR 1.09, p = 0.34), but high-dose purified EPA raised relative bleeding risk ~50% (+0.6% absolute increase); DHA-containing products can also mildly elevate LDL-C, and market surveys reveal wide oxidation/TOTOX noncompliance—especially in flavored U.S. oils (where flavorings can also confound p-AV assays) and some UAE/Polish samples. {ref:javaid-2024-omega3-bleeding} {ref:dailymed-lovaza-2026} {ref:hands-2024-omega3-rancidity} {ref:jairoun-2020-uae-fishoil} {ref:piasecka-lenartowicz-2026-polish-omega3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Drug interactions and allergies",
+      "text": "High-dose EPA and DHA may potentiate bleeding risk alongside anticoagulant or antiplatelet medications (warfarin, DOACs, aspirin, P2Y12 inhibitors, NSAIDs), warranting clinical monitoring when combined. {ref:nih-ods-omega3} {ref:dailymed-vascepa-2026} {ref:javaid-2024-omega3-bleeding} Fish-derived supplements require caution in individuals with fish or shellfish allergies, and prescription ethyl ester capsules must be taken with food to ensure pancreatic-lipase absorption. {ref:dailymed-lovaza-2026} {ref:alijani-2025-omega3-bioavailability}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence limitations, conflicts and access gaps",
+      "text": "Interpretation is complicated by mixing low-dose dietary supplements with 4 g/day prescription drugs, mineral oil vs corn/olive oil placebos, background dietary seafood variability, and strong industry funding across key trials and reviews (Amarin funded REDUCE-IT, Olshansky 2020, and Javaid 2024; AstraZeneca funded STRENGTH; DSM-Firmenich funded Harris 2026). {ref:bhatt-2019-reduce-it} {ref:nicholls-2020-strength} {ref:olshansky-2020-mineral-oil} {ref:javaid-2024-omega3-bleeding} {ref:harris-2026-afib-opinion} Several paywalled full texts (including Abdelhamid 2020 Cochrane PDF, REDUCE-IT, STRENGTH, VITAL, ASCEND, JELIS, RESPECT-EPA, Dyerberg 2010, Alijani 2025, Hands 2024, and EFSA 2012) were verified via PubMed/CrossRef abstracts or official summaries rather than full PDFs, and pre-publication peer reviews were largely unavailable. {ref:abdelhamid-2020-cochrane-omega3} {ref:efsa-2012-omega3-ul}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Regulatory distinctions and sporting status",
+      "text": "As checked on 11 December 2026, omega-3 fatty acids are not listed on the WADA 2026 Prohibited List or Monitoring Program and are permitted under GNBF 2026 rules, subject to product-contamination liability. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} EU Regulation 432/2012 authorizes specific heart, brain, vision, triglyceride (2 g/day), and blood-pressure (3 g/day) claims while mandating a 5 g/day supplemental combined EPA+DHA warning; US FDA limits GRAS menhaden food use to <=3.0 g/day while regulating icosapent ethyl and omega-3-acid ethyl esters (4 g/day) as prescription drugs. {ref:eu-432-2012-food-claims} {ref:us-fda-21cfr184-1472} {ref:dailymed-vascepa-2026} {ref:dailymed-lovaza-2026}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

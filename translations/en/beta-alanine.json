@@ -1,0 +1,98 @@
+{
+  "substance_id": "beta-alanine",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Beta-Alanine",
+  "short_description": "A non-essential beta-amino acid rate-limiting for muscle carnosine synthesis, studied for high-intensity exercise capacity lasting roughly 0.5 to 10 minutes.",
+  "aliases": [
+    "β-Alanine",
+    "Beta alanine",
+    "3-Aminopropanoic acid"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is",
+      "text": "Beta-alanine (3-aminopropanoic acid; C3H7NO2) is a non-proteogenic beta-amino acid obtained from dietary meat, poultry, and fish (via dipeptides such as carnosine and anserine) as well as endogenous uracil degradation, and is widely sold in immediate-release and sustained-release dietary supplements. {ref:pubchem-beta-alanine} {ref:trexler-2015-issn-beta-alanine} Its primary studied sports use is loading skeletal muscle carnosine over weeks rather than acute single-dose stimulation. {ref:trexler-2015-issn-beta-alanine} {ref:rezende-2020-carnosine-emax}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Mechanism and muscle carnosine loading",
+      "text": "Oral beta-alanine serves as the rate-limiting precursor for intramuscular carnosine (beta-alanyl-L-histidine) synthesis via carnosine synthase, because L-histidine is present in far higher baseline intramuscular concentrations. {ref:trexler-2015-issn-beta-alanine} Elevated muscle carnosine increases intracellular H+ buffering capacity during intense glycolytic exercise, though antioxidant or calcium-sensitivity contributions remain hypotheses. {ref:trexler-2015-issn-beta-alanine} {ref:saunders-2017-beta-alanine-bjsm} A Bayesian Emax meta-analysis (n = 99 individual participants) showed non-linear carnosine accumulation with a large storage ceiling (common 4–24 week protocols did not saturate muscle carnosine) and estimated that 99.3% of individuals increase muscle carnosine regardless of sex or baseline levels. {ref:rezende-2020-carnosine-emax}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-and-capacity",
+      "kind": "effects",
+      "heading": "Exercise capacity and task-duration specificity",
+      "text": "Across 40 double-blind parallel-group RCTs (n = 1,461), beta-alanine produced a small overall ergogenic effect (effect size 0.180, 95% CI 0.078 to 0.284) with substantial heterogeneity (~72%). {ref:saunders-2017-beta-alanine-bjsm} Effects depended strongly on task duration and test design: benefits were concentrated in tasks lasting 0.5 to 10 minutes (ES 0.224; 1–4 min ES 0.210; 4+ min ES 0.233), matching earlier findings in 60–240 second efforts. {ref:saunders-2017-beta-alanine-bjsm} {ref:hobson-2012-beta-alanine-meta} Crucially, within 0.5–10 minute efforts, open-ended exercise capacity tests (ES 0.4998) improved significantly more than fixed-distance or fixed-duration performance time trials (ES 0.1078, 95% CI -0.201 to 0.416; p = 0.01). {ref:saunders-2017-beta-alanine-bjsm} Focused 2024–2026 syntheses reported small-to-moderate gains in trained young males (ES 0.39 across 18 RCTs, n = 331), women's time to exhaustion (SMD 0.49 across 8 trials, very low GRADE certainty), and team-sport high-intensity intermittent exercise (Hedges' g = 0.33 across 14 RCTs, low GRADE certainty). {ref:georgiou-2024-ba-trained-males} {ref:gu-2026-ba-women} {ref:sun-2026-ba-team-sports}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "contrary-and-null-findings",
+      "kind": "evidence_summary",
+      "heading": "Null domains, body composition and duration limits",
+      "text": "Effects are consistently null for single efforts shorter than 30 seconds (ES 0.040, 95% CI -0.220 to 0.300) and statistically uncertain for continuous endurance tasks exceeding 10 minutes (ES 0.174, 95% CI -0.030 to 0.377). {ref:saunders-2017-beta-alanine-bjsm} A 2026 multilevel meta-analysis of 17 RCTs (>=2 weeks) found no ergogenic benefit on mean repeated sprint ability (SMD -0.018, p = 0.841), peak repeated sprint ability (SMD 0.205, p = 0.130), or fatigue decrement (p = 0.929), and simulated match-play subgroups in team sports were also non-significant (g = 0.18, 95% CI -0.46 to 0.82). {ref:liang-2026-ba-repeated-sprint} {ref:sun-2026-ba-team-sports} Likewise, a GRADE-assessed meta-analysis of 20 RCTs (n = 492) showed no effect on body mass (-0.15 kg), fat mass, body fat percentage, or fat-free mass (+0.05 kg, p = 0.889), and women-specific pooled estimates for peak power, anaerobic performance, and VO2max were imprecise or null. {ref:ashtary-larky-2022-ba-body-comp} {ref:gu-2026-ba-women}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and dosing patterns",
+      "text": "Human trials typically examine 3.2 to 6.4 g/day of beta-alanine for 4 to 24 weeks (accumulating roughly 135 to >400 g total) because carnosine loading is cumulative rather than acute. {ref:trexler-2015-issn-beta-alanine} {ref:saunders-2017-beta-alanine-bjsm} To limit acute paresthesia, regimens commonly divide daily intake into portions of 0.8 to 1.6 g spaced several hours apart or use sustained-release tablets. {ref:trexler-2015-issn-beta-alanine} {ref:ong-2025-ba-dosing-strength} In strength and resistance-training studies (9 trials, n = 197), fragmented dosing of 4–6.4 g/day over 5–8 weeks during high-metabolic-stress training showed more consistent benefits than single large boluses, though dietary meat intake was rarely standardized. {ref:ong-2025-ba-dosing-strength} These figures describe trial regimens rather than individualized prescriptions. {ref:saunders-2017-beta-alanine-bjsm}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "safety-and-side-effects",
+      "kind": "risks",
+      "heading": "Side effects, paresthesia and taurine uncertainty",
+      "text": "In a systematic risk assessment of 101 human and 50 animal studies, paresthesia (transient tingling/flushing of skin typically beginning above ~800 mg immediate-release single doses and subsiding within 60–90 minutes) was the only consistently elevated adverse event in humans (OR 8.9, 95% CrI 2.2 to 32.6), without increased dropouts. {ref:dolan-2019-beta-alanine-risk} {ref:trexler-2015-issn-beta-alanine} Although beta-alanine shares the TauT transporter with taurine and depleted tissue taurine in rodents consuming >=3% beta-alanine in water, pooled human data showed no significant reduction in muscle taurine (ES 0.156, 95% CrI -0.38 to 0.72) or histidine, while circulating ALT increased slightly within normal clinical ranges (ES 0.274). {ref:dolan-2019-beta-alanine-risk} A 30-day pilot RCT testing 15 g/day sustained-release microgranules (n = 19) reported mainly mild paresthesia and no statistically significant between-group blood chemistry differences versus placebo, but safety beyond 24 weeks and in pregnancy, youth, or renal/hepatic disease remains inadequately studied. {ref:maestre-hernandez-2023-ba-sr-safety} {ref:dolan-2019-beta-alanine-risk}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Co-supplementation, stacking and product quality",
+      "text": "Co-supplementation with extracellular sodium bicarbonate yielded an additional effect over beta-alanine alone in meta-analysis (ES 0.242, p = 0.006), though bicarbonate carries high gastrointestinal distress rates. {ref:saunders-2017-beta-alanine-bjsm} Beta-alanine is frequently included in multi-ingredient pre-workout blends alongside creatine, citrulline malate, and stimulants; a 2026 case report documented severe exercise-induced rhabdomyolysis in a young man combining prolonged (>4 hour) resistance exercise with creatine, beta-alanine, 10 g citrulline malate, and other supplements, though individual causality cannot be isolated from a single case. {ref:chowaniec-2026-rhabdomyolysis-case} No formal pharmacokinetic prescription drug interaction trials were identified; product contamination risks also apply under strict-liability anti-doping rules. {ref:wada-2026-prohibited-list}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Study quality, conflicts and evidence gaps",
+      "text": "Major limitations include small trial sample sizes, heavy reliance on male participants until recently, wide variation in background meat/carnosine intake, long washout periods (6–20 weeks) that invalidate poorly spaced crossover trials, and low or very low GRADE certainty in several 2026 subgroup syntheses. {ref:saunders-2017-beta-alanine-bjsm} {ref:gu-2026-ba-women} {ref:sun-2026-ba-team-sports} Industry ties are notable in parts of the literature: Natural Alternatives International (CarnoSyn supplier) funded co-authors of the 2015 ISSN Position Stand and one co-author of the 2022 body-composition review disclosed prior beta-alanine research/speaker funding, whereas major meta-analyses from Brazil and China reported public grants or no funding and no conflicts. {ref:trexler-2015-issn-beta-alanine} {ref:ashtary-larky-2022-ba-body-comp} {ref:saunders-2017-beta-alanine-bjsm} {ref:liang-2026-ba-repeated-sprint} Open peer-review identities were transparent in 2026 Frontiers reviews, while publisher full texts for Dolan 2019 could not be retrieved past PMC abstract/funding metadata and pre-publication reports for earlier meta-analyses were unavailable. {ref:liang-2026-ba-repeated-sprint} {ref:dolan-2019-beta-alanine-risk}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Legal and sporting rules",
+      "text": "As checked on 11 December 2026, beta-alanine is not listed on the WADA 2026 Prohibited List or Monitoring Program and is not prohibited under the GNBF 2026 Anti-Doping Rules; however, athletes remain strictly liable for undeclared prohibited contaminants in commercial products. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the European Union, EFSA NDA opinions in 2010 and 2014 found insufficient evidence to substantiate performance, time-to-exhaustion, or carnosine-linked food health claims, and Commission Regulation (EU) 2016/371 formally refused authorization; this restricts health-claim marketing rather than deciding general product legality in every member state. {ref:efsa-2010-beta-alanine-claims} {ref:efsa-2014-beta-alanine-claim} {ref:eu-2016-371-beta-alanine-refusal}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

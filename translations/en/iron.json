@@ -1,0 +1,92 @@
+{
+  "substance_id": "iron",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Iron",
+  "short_description": "An essential oxygen-transport trace mineral tracked strictly by elemental iron (mg Fe), indicated only for verified individual need or deficiency—never as a universal sports supplement.",
+  "aliases": [
+    "Elemental iron",
+    "Fe",
+    "Ferrous sulfate",
+    "Ferrous fumarate",
+    "Ferrous gluconate",
+    "Ferrous bisglycinate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Elemental iron stoichiometry and form differences",
+      "text": "Iron (PubChem CID 23925; atomic weight 55.84 g/mol) is required for hemoglobin oxygen transport, myoglobin, mitochondrial cytochromes, and cellular energy metabolism. {ref:pubchem-iron} {ref:nih-ods-iron} Oral supplements use inorganic or chelated salts with ~3-fold differences in elemental iron content: ferrous sulfate heptahydrate (~20.1% Fe; 325 mg salt = ~65 mg Fe), dried monohydrate (~32.9%), ferrous fumarate (~32.9%), ferrous gluconate dihydrate (~11.6%; 325 mg salt = ~38 mg Fe), commercial ferrous bisglycinate chelates (~20% Fe vs. 27.4% pure theoretical 1:2 chelate), ferric pyrophosphate (~30.0%), and heme iron (~9.1%). {ref:pubchem-ferrous-sulfate-heptahydrate} {ref:pubchem-ferrous-fumarate} {ref:pubchem-ferrous-gluconate-dihydrate} {ref:pubchem-ferrous-bisglycinate} {ref:pubchem-heme} Always track elemental iron (mg Fe) rather than compound weight. {ref:nih-ods-iron} Soluble ferrous (Fe2+) salts enter enterocyte DMT1 transporters directly, whereas water-insoluble ferric (Fe3+) salts depend on solubilization and reduction unless micronized; meta-analyses show ferrous sulfate doubles GI side effects vs. placebo (OR 2.32), whereas ferrous bisglycinate reduces GI adverse events by 64% (IRR 0.36) and heme iron showed very low-certainty superiority only in anemic children. {ref:tolkien-2015-iron-gi-meta} {ref:fischer-2023-bisglycinate-meta} {ref:milman-2024-iron-pregnancy} {ref:galloruelas-2024-heme-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Hepcidin mucosal block, alternate-day dosing, and exercise timing",
+      "text": "Hepatic hepcidin-25 degrades basolateral ferroportin and blocks intestinal iron export, creating a self-limiting mucosal block after oral iron boluses. {ref:moretti-2015-iron-hepcidin} Isotope trials in iron-depleted and anemic women proved that morning doses >=60 mg Fe raise 24-hour hepcidin and suppress the next day's fractional iron absorption by 35–50%; alternate-day single morning dosing improved cumulative fractional absorption vs. consecutive daily dosing and lowered GI symptoms, while twice-daily split dosing raised hepcidin without boosting total iron absorbed. {ref:moretti-2015-iron-hepcidin} {ref:stoffel-2017-iron-alternate-day} {ref:stoffel-2020-iron-ida-alternate} Longer 8-week to 6-month trials and 2024–2025 meta-analyses confirm similar final Hb/ferritin per equal total dose with substantially fewer GI adverse events on alternate-day regimens (though daily dosing may be preferred if rapid calendar-time Hb recovery is urgent). {ref:vonsiebenthal-2023-iron-alternate-rct} {ref:mccormick-2020-iron-runners} {ref:dhanvijay-2025-iron-alternate-meta} {ref:dhanush-2025-iron-alternate-rct} In athletes, exercise-induced IL-6 elevates hepcidin peaking 3–6 hours post-exercise alongside a natural afternoon diurnal rise, making the morning pre-exercise or 30-minute post-exercise window superior for fractional absorption; note also that ferritin fluctuates as an acute-phase protein and drops in the early follicular phase. {ref:peeling-2014-exercise-hepcidin} {ref:mccormick-2019-iron-timing} {ref:alfaro-2022-iron-menstrual}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Deficiency correction vs. no benefit in iron-replete athletes",
+      "text": "Iron is strictly an individual deficiency therapy rather than an empirical ergogenic aid: humans have NO regulated active excretory pathway for systemic iron. {ref:pasricha-2021-iron-lancet} {ref:efsa-2015-iron-drv} While supplementation clearly improves VO2max and endurance in iron-deficiency anemia and in depleted non-anemic female athletes (especially baseline ferritin <=12–20 ug/L; Smid 2024 oral athlete meta-analysis n = 449 showed ferritin gains concentrated at baseline <=12 ug/L with non-significant pooled VO2max overall, Rubeor 2018 found benefits only when studies used ferritin <=20 ug/L, and Pengelly 2025 noted mostly small underpowered female trials), Cochrane and abridged meta-analyses of IV iron in non-anemic iron deficiency rated VO2 and functional evidence low to very low certainty, and IV iron in elite IDNA runners failed to increase hemoglobin mass or VO2max. {ref:pasricha-2014-iron-wra-meta} {ref:burden-2015a-idna-meta} {ref:burden-2015b-iv-iron-rct} {ref:rubeor-2018-idna-sr} {ref:miles-2019-cochrane-iv-iron} {ref:dugan-2022-naid-iv-iron} {ref:smid-2024-iron-athletes-meta} {ref:pengelly-2025-female-iron-sr} Both the IOC 2023 REDs consensus and AIS sports framework restrict supplementation to medically confirmed deficiency. {ref:mountjoy-2023-ioc-reds}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Individualized need and why NO universal sports dosage exists",
+      "text": "Dietary requirements depend sharply on menstrual status and bioavailability: US IOM RDAs are 8 mg/day (adult men and postmenopausal women), 18 mg/day (premenopausal women), and 27 mg/day (pregnancy), while EFSA PRIs are 11 mg/day and 16 mg/day respectively. {ref:iom-2001-micronutrients-dri} {ref:efsa-2015-iron-drv} US IOM sets an adult UL of 45 mg/day total iron, whereas EFSA's 2024 re-evaluation could not set a conventional chronic-overload UL and set a Safe Level of Intake of 40 mg/day total iron for non-therapeutic general populations based on black-stool onset. {ref:efsa-2024-iron-ul} Because unneeded iron suppresses hepcidin, risks organ overload, and cannot improve performance in replete adults, OpenSupplementDB provides NO universal sports dosage and keeps all automatic recommendations inactive; testing (ferritin, TSAT, Hb, CRP) and clinical diagnosis must precede supplementation. {ref:pasricha-2021-iron-lancet} {ref:nih-ods-iron}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Acute pediatric fatality, GI effects, and hereditary hemochromatosis",
+      "text": "Accidental pediatric ingestion is a medical emergency: elemental iron >20 mg/kg causes corrosive hemorrhagic gastroenteritis, and >60 mg/kg risks shock, metabolic acidosis, liver failure, and death (requiring IV deferoxamine). {ref:chandran-2023-pediatric-iron} {ref:nih-ods-iron} Unnecessary chronic supplementation risks systemic iron accumulation and is strictly contraindicated in hereditary hemochromatosis (HFE C282Y/H63D) and iron-loading anemias (e.g., thalassemia major), where elevated transferrin saturation drives hepatic cirrhosis, cardiomyopathy, and endocrinopathy. {ref:barton-2006-hfe-overload} {ref:moretti-2013-hemochromatosis} Common oral GI adverse effects (nausea, constipation, epigastric pain, dark stools) are driven by unabsorbed luminal iron generating ROS. {ref:tolkien-2015-iron-gi-meta} {ref:efsa-2024-iron-ul}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Chelation drug interactions, calcium/polyphenol inhibition, and vitamin C",
+      "text": "Oral iron chelates in the gut and severely impairs absorption of levothyroxine (separate by >=4 hours and monitor TSH; persistent malabsorption may require liquid T4), fluoroquinolone and tetracycline antibiotics (separate antibiotics >=2 hours before or 4–6 hours after iron), and oral bisphosphonates. {ref:eizalatt-2026-iron-levothyroxine} {ref:walden-2021-cation-antibiotics} {ref:nih-ods-iron} Calcium supplements or dairy (>=165–600 mg Ca) cut single-meal iron absorption by 50–60% (separate by >=2 hours), tea/coffee polyphenols inhibit non-heme uptake by 50–72%, and chronic PPIs impair non-heme iron solubilization. {ref:hallberg-1991-calcium-iron} {ref:disler-1975-tea-iron} {ref:ndiaye-2020-polyphenol-iron} {ref:ito-jensen-2010-ppi-malabsorption} Although vitamin C enhances plant-meal non-heme iron uptake, randomized trials and a 2023 meta-analysis show adding vitamin C to standard ferrous tablets adds NO clinical Hb or ferritin advantage in IDA. {ref:li-2020-ida-vitc-rct} {ref:loganathan-2023-iron-vitc-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Study quality, COI, and inaccessible full texts",
+      "text": "IDNA athletic studies suffer from inconsistent ferritin cutoffs (12 vs. 20 vs. 35 ug/L), small subgroup sizes, and frequent failure to adjust for post-exercise inflammation or menstrual cycle phase; Cochrane IV iron authors reported institutional ties to Vifor/Pharmacocosmos, and several published studies carry minor errata or methodological exchanges (Alfaro 2022, Pasupathy 2023, Šmid 2024). {ref:smid-2024-iron-athletes-meta} {ref:miles-2019-cochrane-iv-iron} {ref:pasupathy-2023-correction} Paywalled publisher articles (Moretti 2015, Stoffel 2017, Burden 2015a/b, IOM 2001) and blocked NIH ODS fetches were verified via PubMed abstracts and search grounding.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health claims, ULs, and WADA M2.2 infusion rules",
+      "text": "Oral iron is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules; however, intravenous infusions/injections exceeding 100 mL per 12 hours are prohibited at all times under WADA Method M2.2 outside legitimate hospital/surgical/diagnostic care unless covered by a TUE. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} EU Regulation 432/2012 authorizes 7 claims for iron (cognitive function, energy metabolism, red blood cell/hemoglobin formation, oxygen transport, immunity, tiredness reduction, cell division), alongside EFSA's 40 mg/day non-therapeutic Safe Level of Intake and US IOM's 45 mg/day UL. {ref:eu-432-2012-food-claims} {ref:efsa-2024-iron-ul} {ref:iom-2001-micronutrients-dri}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

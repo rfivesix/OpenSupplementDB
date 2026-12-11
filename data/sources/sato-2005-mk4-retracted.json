@@ -1,0 +1,22 @@
+{
+  "id": "sato-2005-mk4-retracted",
+  "type": "randomized_trial",
+  "title": "RETRACTED: Menatetrenone and vitamin D2 with calcium supplements prevent nonvertebral fracture in elderly women with Alzheimer's disease",
+  "authors": [
+    "Yoshihiro Sato",
+    "Tomohiro Kanoko",
+    "Kei Satoh",
+    "Jun Iwamoto"
+  ],
+  "year": 2005,
+  "url": "https://doi.org/10.1016/j.bone.2004.09.018",
+  "access_status": "restricted",
+  "publication_status": "retracted",
+  "last_checked": "2026-12-11",
+  "doi": "10.1016/j.bone.2004.09.018",
+  "journal": "Bone",
+  "pmid": "15664003",
+  "related_source_ids": [
+    "sato-2018-mk4-retraction"
+  ]
+}

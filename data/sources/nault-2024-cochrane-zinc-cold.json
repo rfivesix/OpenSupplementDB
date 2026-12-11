@@ -1,0 +1,27 @@
+{
+  "id": "nault-2024-cochrane-zinc-cold",
+  "type": "systematic_review",
+  "title": "Zinc for prevention and treatment of the common cold",
+  "authors": [
+    "Daryl Nault",
+    "Taryn A Machingo",
+    "Andrea G Shipper",
+    "Daniel A Antiporta",
+    "Candyce Hamel",
+    "Sahar Nourouzpour",
+    "Menelaos Konstantinidis",
+    "Erica Phillips",
+    "Elizabeth A Lipski",
+    "Lisa S Wieland"
+  ],
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11078591/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1002/14651858.CD014914.pub2",
+  "journal": "Cochrane Database of Systematic Reviews",
+  "pmid": "38719213",
+  "funding": "NIH NCCIH institutional support.",
+  "conflicts_of_interest": "No commercial COI."
+}

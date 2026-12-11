@@ -1,0 +1,73 @@
+{
+  "id": "l-glutamine",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "external_ids": {
+    "pubchem_cid": "5961"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "L-Glutamine (free-form or dipeptide equivalent)",
+      "note": "Track pure L-glutamine mass (g or mg), not flavored blend scoop mass. Note that clinical prescription L-glutamine for sickle cell disease (0.3 g/kg twice daily) is an entirely distinct medical indication from non-indicated sports or critical-illness use."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral L-glutamine is not named on the 2026 WADA Prohibited List or Monitoring Program; intravenous infusions exceeding 100 mL per 12 hours are prohibited under WADA Section M2.2 unless medically justified, and strict liability applies for product contamination.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral L-glutamine is not prohibited under GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain strictly liable for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-1924-2006-glutamine",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Following EFSA NDA opinions in 2009 and 2011 concluding no cause-and-effect relationship was established, EU Article 13(1) health claims for glutamine (muscle growth/maintenance, glycogen restoration, intestinal permeability, immunity, neurological function) remain non-authorised under Regulation (EC) No 1924/2006.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2009-glutamine-claims",
+        "efsa-2011-glutamine-claims",
+        "eu-1924-2006-health-claims"
+      ]
+    }
+  ]
+}

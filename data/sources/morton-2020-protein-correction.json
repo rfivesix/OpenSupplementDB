@@ -1,0 +1,19 @@
+{
+  "id": "morton-2020-protein-correction",
+  "type": "correction",
+  "title": "Correction: A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+  "authors": [
+    "British Journal of Sports Medicine"
+  ],
+  "year": 2020,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7513243/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1136/bjsports-2017-097608corr1",
+  "journal": "British Journal of Sports Medicine",
+  "pmid": "32943392",
+  "related_source_ids": [
+    "morton-2018-protein-meta"
+  ]
+}

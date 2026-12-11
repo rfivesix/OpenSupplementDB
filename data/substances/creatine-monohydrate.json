@@ -59,6 +59,17 @@
       "amount": 0.1,
       "unit": "g",
       "frequency": "daily",
+      "basis": "substance",
+      "schedule": {
+        "kind": "daily"
+      },
+      "applicability": {
+        "adult_only": true,
+        "requires_body_weight": true,
+        "min_weight_kg": 30,
+        "max_weight_kg": 250,
+        "requires_individual_assessment": false
+      },
       "jurisdictions": [],
       "conditions": "Draft only. Clinical and legal review are required before a client may use this recommendation. Do not infer product legality from health claims or sport status.",
       "source_ids": [

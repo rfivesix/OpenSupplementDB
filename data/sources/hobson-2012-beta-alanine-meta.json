@@ -1,0 +1,21 @@
+{
+  "id": "hobson-2012-beta-alanine-meta",
+  "type": "meta_analysis",
+  "title": "Effects of β-alanine supplementation on exercise performance: a meta-analysis",
+  "authors": [
+    "R. M. Hobson",
+    "B. Saunders",
+    "G. Ball",
+    "R. C. Harris",
+    "C. Sale"
+  ],
+  "year": 2012,
+  "journal": "Amino Acids",
+  "doi": "10.1007/s00726-011-1200-z",
+  "url": "https://doi.org/10.1007/s00726-011-1200-z",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "22270875",
+  "conflicts_of_interest": "No conflicts of interest declared."
+}

@@ -1,0 +1,89 @@
+{
+  "substance_id": "ashwagandha",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Ashwagandha",
+  "short_description": "An adaptogenic botanical (Withania somnifera) with wide phytochemical differences across root vs. leaf extracts and unstandardized powders, and documented hepatotoxicity and thyroid cautions.",
+  "aliases": [
+    "Withania somnifera",
+    "Indian ginseng",
+    "Winter cherry"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Plant parts, withanolide markers, and extract non-equivalence",
+      "text": "Ashwagandha (Withania somnifera, Solanaceae) contains steroidal lactones known as withanolides alongside alkaloids and oligosaccharides. {ref:dutta-gupta-2026-root-vs-leaf} {ref:kumar-2023-whole-plant-vs-root-leaf} Four verified C28H38O6 marker withanolides (MW 470.6 g/mol) differ sharply in distribution and biological reactivity: root preparations predominantly supply withanolide A, withanolide D, and glycosylated withanosides, whereas leaves and aerial parts concentrate markedly higher levels of withaferin A, which carries an electrophilic reactive enone/epoxide moiety and higher theoretical cytotoxicity. {ref:pubchem-withaferin-a} {ref:pubchem-withanolide-a} {ref:pubchem-withanone} {ref:pubchem-withanolide-d} {ref:dutta-gupta-2026-root-vs-leaf} Commercial products are NOT interchangeable milligram for milligram: dried raw root powder (used historically at multi-gram intakes) differs substantially from aqueous root-only extracts such as KSM-66 (standardized to >=5% withanolides with low withaferin A), aqueous root-plus-leaf extracts such as Sensoril (>=10% withanolide glycosides), and high-potency root-plus-leaf Shoden extracts (>=35% withanolide glycosides); in vitro digestion also transforms leaf and root constituents differently, and analytical surveys report leaf/stem adulteration in some root-labeled products. {ref:barr-2026-ashwagandha-digestive} {ref:dutta-gupta-2026-root-vs-leaf} {ref:de-bfr-2024-ashwagandha}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-stress-sleep",
+      "kind": "effects",
+      "heading": "Evidence for stress, anxiety, and sleep",
+      "text": "Short-term randomized trials (typically 6–12 weeks) have reported reductions in perceived stress, anxiety scales, and morning cortisol with standardized extracts, though uncertainty and heterogeneity are high. Early systematic review data (5 RCTs) showed positive anxiety signals but judged all 5 trials at unclear or high risk of bias. {ref:pratte-2014-ashwagandha-anxiety} A 2022 meta-analysis (12 RCTs, n = 1,002) reported lower anxiety (SMD -1.55; I^2 = 93.8%) and stress (SMD -1.75; I^2 = 83.1%) yet rated overall evidence certainty as low, and a 2023 systematic review (9 trials) noted that downstream adrenal consequences remain untested. {ref:akhgarjand-2022-ashwagandha-anxiety-stress} {ref:della-porta-2023-ashwagandha-cortisol} Later reviews reported cortisol and symptom reductions alongside clinical-population reductions in anxiety (14 studies; depression gains did not hold in Bayesian sensitivity models) and dose-dependent serum/salivary cortisol reductions. {ref:arumugam-2024-ashwagandha-stress-anxiety} {ref:marchi-2025-ashwagandha-mental-disorders} {ref:rajaie-2026-ashwagandha-cortisol-thyroid} However, a 2025 meta-analysis (7 cortisol and 6 perceived-stress RCTs, n = 488) found significant cortisol lowering (-1.16 ug/dL) with NO statistically significant improvement in perceived stress (SMD -0.355, p = 0.40), indicating biochemical changes do not consistently translate into subjective stress relief. {ref:albalawi-2025-ashwagandha-cortisol-stress} For sleep, a 2021 meta-analysis (5 RCTs, n = 400) showed small-to-moderate improvement (SMD -0.59, larger in insomnia cohorts at >=600 mg/day for >=8 weeks), while a 2024 review (5 RCTs, n = 254; I^2 = 98% for HAM-A) showed improvements in sleep onset latency and PSQI but not wake after sleep onset, and a 2026 4-arm RCT (n = 200) reported comparable moderate sleep gains to 3 mg melatonin. {ref:cheah-2021-ashwagandha-sleep} {ref:fatima-2024-ashwagandha-anxiety-insomnia} {ref:movva-2026-ashwagandha-melatonin-sleep}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-strength-vo2-hormones",
+      "kind": "effects",
+      "heading": "Exercise performance, strength, VO2max, and male hormone claims",
+      "text": "Evidence for resistance training and athletic performance is small, geographically concentrated, often manufacturer-supplied, and statistically fragile. Early single-center trials reported unusually large strength and testosterone increases with 600 mg/day KSM-66 in untrained men in India (8 weeks, n = 57) and improved 1-RM squat/bench with 500 mg/day Sensoril in recreationally active men (12 weeks, n = 38; most other body-composition measures null). {ref:wankhede-2015-ashwagandha-strength} {ref:ziegenfuss-2018-star-sensoril} A 2020 meta-analysis on VO2max pooled only 5 small RCTs (n = 162 total), and a 2021 Bayesian review pooled 12 heterogeneous studies while disclosing lead-author employment for a company selling ashwagandha. {ref:perez-gomez-2020-ashwagandha-vo2max} {ref:bonilla-2021-ashwagandha-performance} Crucially, an independent 2026 meta-analysis found only 3 poolable healthy-adult resistance-training RCTs (n = 161): under Hartung-Knapp-Sidik-Jonkman small-sample adjustment, BOTH upper- and lower-body 1-RM strength gains lost statistical significance, body fat did not change significantly, and GRADE certainty was rated low to very low. {ref:lee-heo-2026-ashwagandha-resistance} For endocrine outcomes, one 16-week crossover in overweight men (Shoden, 21 mg/day glycosides) raised salivary testosterone (+14.7%) without improving fatigue, vigor, or sexual well-being, whereas a 60-day trial of 240 mg/day Shoden found no significant testosterone difference vs. placebo (p = 0.158); a 2026 meta-analysis (23 RCTs) noted male testosterone increases (+57.4 ng/dL) with substantial heterogeneity and no effect in women, while 2021 and 2026 reviews concluded low-RoB data and long-term reproductive safety remain insufficient. {ref:lopresti-2019-shoden-aging-males} {ref:lopresti-2019-shoden-stress-hormones} {ref:fornalik-2026-ashwagandha-hormones} {ref:smith-2021-herbs-testosterone} {ref:roy-2026-ashwagandha-reproductive}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and why no safe automatic dosage can be set",
+      "text": "Clinical trials have commonly tested 300–600 mg/day of root extract (e.g., KSM-66) or 120–500 mg/day of higher-glycoside root+leaf extracts (Shoden or Sensoril) over 4 to 16 weeks, while studies using unstandardized dried root powder have spanned multi-gram amounts (up to 12,000 mg/day in older syntheses). {ref:chandrasekhar-2012-ksm66-stress} {ref:deshpande-2020-shoden-sleep} {ref:akhgarjand-2022-ashwagandha-anxiety-stress} {ref:nih-ods-ashwagandha} However, major European food-safety agencies—including DTU (Denmark), BfR (Germany), ANSES (France), and RIVM (Netherlands)—independently concluded that available human and toxicological data are insufficient to establish a safe daily intake threshold across diverse plant parts and extracts. {ref:dtu-2020-withania-risk-assessment} {ref:de-bfr-2024-ashwagandha} {ref:fr-anses-2024-ashwagandha} {ref:nl-rivm-2024-botanicals} Accordingly, this catalog entry does not support automatic personal dosage recommendations.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks-dili-thyroid",
+      "kind": "risks",
+      "heading": "Idiosyncratic liver injury (DILI/HILI), thyrotoxicosis, and contraindicated groups",
+      "text": "Although industry-affiliated reviews of short-term healthy-adult RCTs (<=180 days, n = 2,317) report no serious adverse events, small clinical trials lack statistical power to detect rare idiosyncratic organ toxicity. {ref:coope-2026-sare-safety} {ref:de-bfr-2024-ashwagandha} Independent pharmacovigilance and clinical series have documented ashwagandha-associated idiosyncratic herb-induced liver injury (DILI/HILI), typically presenting 2–12 weeks after starting use with cholestatic or mixed hepatitis, jaundice, and pruritus. {ref:nih-livertox-ashwagandha} {ref:bjornsson-2020-ashwagandha-dili} {ref:perez-perez-2026-ashwagandha-rucam} Chemical testing in adjudicated Icelandic, US DILIN, and Indian cohorts excluded synthetic hepatotoxic adulterants, and in a multicenter Indian series of 8 single-ingredient cases, patients with underlying chronic liver disease experienced acute-on-chronic liver failure resulting in 3 deaths; a 2026 scoping review (25 patients globally) likewise documented 1 liver transplant and 3 cirrhosis-associated deaths. {ref:bjornsson-2020-ashwagandha-dili} {ref:philips-2023-ashwagandha-hili-india} {ref:mcintyre-2026-ashwagandha-dili-scoping} Ashwagandha also elevates T3/T4 hormones in subclinical hypothyroidism (n = 50, 8 weeks) and has been linked to human cases of thyrotoxicosis, painless thyroiditis, and supraventricular tachycardia resolving after cessation. {ref:sharma-2018-ashwagandha-hypothyroid} {ref:van-der-hooft-2005-ashwagandha-thyrotoxicosis} {ref:kamal-2022-ashwagandha-thyrotoxicosis-svt} {ref:hayashi-2024-ashwagandha-thyroiditis} National risk agencies advise against use during pregnancy (given traditional abortifacient concerns and inadequate human safety data), breastfeeding, childhood/adolescence (<18 years), pre-existing or prior liver disease, cardiac conditions, hyperthyroidism/dysthyroidism, and hyperandrogenism. {ref:de-bfr-2024-ashwagandha} {ref:fr-anses-2024-ashwagandha} {ref:tallon-2026-ashwagandha-teratogenic} {ref:ippoliti-2026-italian-nutrivigilance}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Medication and physiological interactions",
+      "text": "Authoritative clinical and regulatory monographs identify five major interaction areas: (1) thyroid hormone replacement (e.g., levothyroxine) or antithyroid drugs, due to documented endogenous T3/T4 elevation and thyrotoxicosis risk; (2) CNS depressants, sedatives, and benzodiazepines, due to additive drowsiness and sedation; (3) immunosuppressants and autoimmune therapies, due to potential immunostimulatory effects; (4) antihypertensive medications, due to potential additive blood-pressure lowering; and (5) antidiabetic/hypoglycemic agents, due to potential additive glucose lowering. {ref:nih-ods-ashwagandha} {ref:de-bfr-2024-ashwagandha} {ref:fr-anses-2024-ashwagandha} People taking prescription medicines or managing chronic hepatic, thyroid, or cardiac conditions should consult a clinician before exposure. {ref:nih-ods-ashwagandha} {ref:likhitsup-2024-hepatotoxic-botanicals-us}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Study quality, sponsorship bias, and inaccessible records",
+      "text": "Key limitations include heavy industry involvement—major KSM-66, Sensoril, and Shoden trials and recent reviews received manufacturer funding, free product supply, or disclosures from industry-employed authors—alongside short trial durations (<=16 weeks), small regional samples, inadequate adverse-event capture, extreme meta-analytic heterogeneity (including implausibly large pooled SMDs in some 2026 syntheses), and lack of standardized reporting across plant parts. {ref:chandrasekhar-2012-ksm66-stress} {ref:ziegenfuss-2018-star-sensoril} {ref:lopresti-2019-shoden-stress-hormones} {ref:coope-2026-sare-safety} {ref:alsanie-2026-ashwagandha-mental-health} {ref:lee-heo-2026-ashwagandha-resistance} Scientific debate also surrounds causality in published DILI series versus root-only extracts. {ref:mohan-2020-ashwagandha-letter} {ref:bjornsson-2020-ashwagandha-reply} {ref:philips-2024-ayush-hepatotoxicity} Several meta-analyses and clinical reports (including Akhgarjand 2022, Fatima 2024, Albalawi 2025, Rajaie 2026, Sharma 2018, Kumar 2023, Barr 2026, and Ippoliti 2026) were behind paywalls or publisher embargoes and evaluated via PubMed/CrossRef abstracts rather than full text.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Legal status across jurisdictions and sporting rules",
+      "text": "In sport, ashwagandha is NOT listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules, subject to strict athlete liability for contaminated supplements. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} Under European national law, regulation diverges sharply: Denmark prohibited marketing food supplements, teas, and beverages containing Withania somnifera in April 2023 following DTU's 2020 risk assessment; in Germany, ashwagandha remains on the supplement market, but BfR (039/2024) advises general adult restraint and avoidance in vulnerable groups; in France, ANSES (2024) flagged specific high-risk contraindications; and in the Netherlands, RIVM (2024-0029) similarly highlighted inability to verify a safe level and serious liver/thyroid signals. {ref:dtu-2020-withania-risk-assessment} {ref:dk-fvst-ashwagandha-ban} {ref:de-bfr-2024-ashwagandha} {ref:fr-anses-2024-ashwagandha} {ref:nl-rivm-2024-botanicals}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

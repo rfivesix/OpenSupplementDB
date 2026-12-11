@@ -1,0 +1,79 @@
+{
+  "substance_id": "vitamin-k",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin K",
+  "short_description": "Fat-soluble naphthoquinone cofactors (phylloquinone K1 and menaquinones K2) essential for coagulation and bone-matrix carboxylation, carrying a critical interaction with coumarin anticoagulants.",
+  "aliases": [
+    "Phylloquinone and menaquinones",
+    "Vitamin K1 / K2"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Phylloquinone (K1) vs. menaquinones (K2) and pharmacokinetics",
+      "text": "Vitamin K encompasses fat-soluble 2-methyl-1,4-naphthoquinone derivatives required by gamma-glutamyl carboxylase to activate hepatic clotting factors (II, VII, IX, X, proteins C/S) and extrahepatic Gla proteins such as osteocalcin and matrix Gla protein (MGP). {ref:nih-ods-vitk} {ref:efsa-2017-vitk-drv} Primary supplemental forms differ sharply in pharmacokinetics: Vitamin K1 (phylloquinone, PubChem CID 5284607) is taken up rapidly by the liver with a 1–2 hour half-life; Vitamin K2 MK-4 (CID 5282367) is short-chain and studied mostly in pharmacological 45 mg/day (45,000 mcg) regimens; and Vitamin K2 MK-7 (CID 5287554) circulates on lipoproteins with a ~3-day half-life and accumulates 7- to 8-fold during daily mcg dosing. {ref:pubchem-phylloquinone} {ref:pubchem-menaquinone-4} {ref:pubchem-menaquinone-7} {ref:schurgers-2007-k1-vs-mk7} Because EFSA concluded human evidence is insufficient to establish separate DRVs for menaquinones, sub-entries distinguish Vitamin K1 and Vitamin K2 explicitly. {ref:efsa-2017-vitk-drv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Bone fractures, vascular markers, and distortion from retracted trials",
+      "text": "Although K1, MK-4, and MK-7 consistently lower undercarboxylated osteocalcin and dp-ucMGP biomarkers, clinical outcomes are mixed and historically distorted by scientific misconduct. {ref:xie-2024-vitk-bmd-meta} Several Japanese 45 mg/day MK-4 fracture RCTs by Y. Sato were retracted in 2018 for data fabrication, prompting a formal Expression of Concern on Cockayne et al. (2006); once compromised and high-risk-of-bias trials were excluded and YOPS corrected in 2019–2020, low-risk-of-bias pooling showed NO statistically significant reduction in clinical fractures (OR 0.76, 95% CI 0.58–1.01) or vertebral fractures (OR 0.96). {ref:sato-2005-mk4-retracted} {ref:sato-2018-mk4-retraction} {ref:cockayne-2018-eoc} {ref:mott-2019-vitk-bone-meta} {ref:mott-2020-yops-correction} Multi-year K1 RCTs also showed null DXA BMD effects, while newer MK-7 vascular calcification/stiffness trials conflict sharply between positive industry-linked postmenopausal/CAD studies and null independent CKD/hemodialysis/T2D trials. {ref:booth-2008-k1-bmd} {ref:cheung-2008-ecko-k1} {ref:knapen-2015-mk7-stiffness} {ref:witham-2020-k4kidneys} {ref:de-vriese-2020-valkyrie}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Dietary reference values across forms and why dosing stays inactive",
+      "text": "EFSA sets an Adequate Intake of 1 mcg phylloquinone/kg body weight/day (70 mcg/day for all adults), while US IOM sets adult AIs of 120 mcg/day (men) and 90 mcg/day (women). {ref:efsa-2017-vitk-drv} {ref:iom-2001-micronutrients-dri} Because trials span mcg-scale K1/MK-7 (90–500 mcg/day) through mg-scale MK-4 (45,000 mcg/day) and vitamin K strongly interacts with coumarin anticoagulants, automatic personal dosage recommendations remain inactive. {ref:theuwissen-2013-mk7-vka}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Tolerable upper limit profile and exclusion of synthetic K3",
+      "text": "Neither EFSA nor US IOM established a numeric UL for dietary or supplemental K1 or K2 menaquinones due to lack of observed organ toxicity in healthy non-anticoagulated individuals. {ref:efsa-2017-vitk-drv} {ref:iom-2001-micronutrients-dri} By contrast, synthetic vitamin K3 (menadione) is excluded from dietary supplements because of hemolytic anemia, neonatal kernicterus, and hepatotoxicity. {ref:nih-ods-vitk}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "CRITICAL: Antagonism of coumarin vitamin K antagonists",
+      "text": "ALL forms of vitamin K (K1, MK-4, and MK-7) bypass VKOR inhibition and directly antagonize coumarin anticoagulants (warfarin, phenprocoumon, acenocoumarol), lowering the International Normalized Ratio (INR) and creating acute thromboembolic risk. {ref:ufer-2005-vka-pk} {ref:schurgers-2007-k1-vs-mk7} Even 10–45 mcg/day of long-acting MK-7 measurably lowered INR in anticoagulated volunteers. {ref:theuwissen-2013-mk7-vka} Patients taking coumarin VKAs should maintain a consistent daily dietary vitamin K1 intake rather than avoiding greens completely, and must NOT start or stop OTC vitamin K supplements without explicit anticoagulation-clinic supervision. {ref:violi-2016-diet-vka} {ref:mahtani-2014-cochrane-vka} (Direct oral anticoagulants such as apixaban, rivaroxaban, edoxaban, and dabigatran act independently of vitamin K.)",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Scientific integrity distortions, COI, and paywalled papers",
+      "text": "Historically positive vitamin K fracture meta-analyses relied on fabricated Japanese MK-4 trials and poorly controlled studies, while major MK-7 trials disclosed VitaK/NattoPharma or Lesaffre commercial sponsorships and several key texts (Cockayne 2006, Mott 2019, Theuwissen 2013, Schurgers 2007, Witham 2020, Vossen 2026) were paywalled or restricted in PMC XML. {ref:cockayne-2018-eoc} {ref:torgerson-2018-caution} {ref:mott-2020-yops-correction} {ref:de-vries-2025-mk7-stiffness}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health claims and sporting rules",
+      "text": "Vitamin K (K1 and K2) is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules, subject to strict liability for supplement contamination. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the EU, Regulation 432/2012 authorizes two claims under the umbrella 'Vitamin K' (normal blood clotting and maintenance of normal bones; EU NRV 75 mcg), while arterial-stiffness and vascular-calcification claims remain unapproved. {ref:eu-432-2012-food-claims} {ref:eu-1169-2011-food-info} {ref:efsa-2009-vitk-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

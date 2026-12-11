@@ -1,0 +1,25 @@
+{
+  "id": "de-jager-2010-metformin-b12",
+  "type": "randomized_trial",
+  "title": "Long term treatment with metformin in patients with type 2 diabetes and risk of vitamin B-12 deficiency: randomised placebo controlled trial",
+  "authors": [
+    "J. de Jager",
+    "A. Kooy",
+    "P. Lehert",
+    "M. G. Wulffele",
+    "J. van der Kolk",
+    "D. Bets",
+    "J. Verburg",
+    "A. J. M. Donker",
+    "C. D. A. Stehouwer"
+  ],
+  "year": 2010,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2874129/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1136/bmj.c2181",
+  "journal": "BMJ",
+  "pmid": "20488910",
+  "funding": "Merck Sharp & Dohme grant."
+}

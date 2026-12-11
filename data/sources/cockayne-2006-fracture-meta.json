@@ -1,0 +1,25 @@
+{
+  "id": "cockayne-2006-fracture-meta",
+  "type": "meta_analysis",
+  "title": "Vitamin K and the Prevention of Fractures",
+  "authors": [
+    "Sarah Cockayne",
+    "Joy Adamson",
+    "Susan Lanham-New",
+    "Martin J. Shearer",
+    "Simon Gilbody",
+    "David J. Torgerson"
+  ],
+  "year": 2006,
+  "url": "https://doi.org/10.1001/archinte.166.12.1256",
+  "access_status": "restricted",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.1001/archinte.166.12.1256",
+  "journal": "Archives of Internal Medicine",
+  "pmid": "16801507",
+  "related_source_ids": [
+    "cockayne-2018-eoc",
+    "torgerson-2018-caution"
+  ]
+}

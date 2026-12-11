@@ -1,0 +1,23 @@
+{
+  "id": "anderson-2022-nitrate-strength",
+  "type": "systematic_review",
+  "title": "Effects of Nitrate Supplementation on Muscle Strength and Mass: A Systematic Review",
+  "authors": [
+    "Olivia K. Anderson",
+    "María Martinez-Ferran",
+    "Jorge Lorenzo-Calvo",
+    "Sergio L. Jiménez",
+    "Helios Pareja-Galeano"
+  ],
+  "year": 2022,
+  "url": "https://doi.org/10.1519/JSC.0000000000004101",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1519/JSC.0000000000004101",
+  "journal": "Journal of Strength & Conditioning Research",
+  "pmid": "36417361",
+  "related_source_ids": [
+    "martin-olmedo-2023-nitrate-clarification"
+  ]
+}

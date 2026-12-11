@@ -1,0 +1,21 @@
+{
+  "id": "deshpande-2020-shoden-sleep",
+  "type": "randomized_trial",
+  "title": "A randomized, double blind, placebo controlled study to evaluate the effects of ashwagandha (Withania somnifera) extract on sleep quality in healthy adults",
+  "authors": [
+    "Abhijit Deshpande",
+    "Nushafreen Irani",
+    "Ratna Balkrishnan",
+    "Irin Rosanna Benny"
+  ],
+  "year": 2020,
+  "url": "https://doi.org/10.1016/j.sleep.2020.03.012",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1016/j.sleep.2020.03.012",
+  "journal": "Sleep Medicine",
+  "pmid": "32540634",
+  "funding": "Funded by Arjuna Natural Private Ltd. (Kerala, India).",
+  "conflicts_of_interest": "Manufacturer-funded trial of Shoden extract."
+}

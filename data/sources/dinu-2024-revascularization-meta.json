@@ -1,0 +1,28 @@
+{
+  "id": "dinu-2024-revascularization-meta",
+  "type": "meta_analysis",
+  "title": "Effects of omega-3 fatty acids on coronary revascularization and cardiovascular events: a meta-analysis",
+  "authors": [
+    "Monica Dinu",
+    "Francesco Sofi",
+    "Sofia Lotti",
+    "Barbara Colombini",
+    "Anna Vittoria Mattioli",
+    "Alberico L Catapano",
+    "Manuela Casula",
+    "Andrea Baragetti",
+    "Nathan D Wong",
+    "Philippe Gabriel Steg",
+    "Giuseppe Ambrosio"
+  ],
+  "year": 2024,
+  "journal": "European Journal of Preventive Cardiology",
+  "doi": "10.1093/eurjpc/zwae184",
+  "url": "https://doi.org/10.1093/eurjpc/zwae184",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "38869144",
+  "funding": "Italian Ministry of Health, IRCCS MultiMedica; University departments received an unconditioned Amarin grant.",
+  "conflicts_of_interest": "Steg was a REDUCE-IT co-author."
+}

@@ -1,0 +1,75 @@
+{
+  "id": "dietary-nitrate",
+  "status": "published",
+  "types": [
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "l-citrulline"
+  ],
+  "external_ids": {
+    "pubchem_nitrate_cid": "943",
+    "pubchem_sodium_nitrate_cid": "24268",
+    "pubchem_potassium_nitrate_cid": "24434"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg"
+    ],
+    "basis": {
+      "kind": "active_ingredient",
+      "target": "Standardized inorganic nitrate ion (NO3-)",
+      "note": "Track standardized inorganic nitrate ion (NO3-: 1 mmol = 62.005 mg), NOT raw beetroot powder or juice product weight. Non-standardized beetroot juices show ~50-fold inter-product NO3- variation and ~30% lot-to-lot variability, and many commercial beetroot capsules deliver little measurable nitrate."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral dietary nitrate and beetroot preparations are not named on the 2026 WADA Prohibited List or Monitoring Program; athletes remain strictly liable for prohibited contaminants in commercial multi-ingredient pre-workout products.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Dietary nitrate is not prohibited under the GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain responsible for contamination-free products.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-efsa-nitrate-adi",
+      "domain": "law",
+      "authority": "European Food Safety Authority (EFSA)",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "EFSA (2008; reaffirmed 2017 for additives E 251/E 252) established an Acceptable Daily Intake (ADI) of 3.7 mg/kg body weight/day expressed as nitrate ion (~259 mg/day for a 70 kg adult). Acute studied sports protocols (6–16 mmol = ~372–992 mg NO3-) exceed the chronic ADI, and additive nitrates E 251/E 252 are subject to EU food-additive conditions.",
+      "effective_date": "2017-06-15",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2008-nitrate-adi",
+        "efsa-2017-nitrate-reeval"
+      ]
+    }
+  ]
+}

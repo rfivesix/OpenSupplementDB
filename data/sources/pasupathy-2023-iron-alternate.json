@@ -1,0 +1,22 @@
+{
+  "id": "pasupathy-2023-iron-alternate",
+  "type": "randomized_trial",
+  "title": "Alternate day versus daily oral iron for treatment of iron deficiency anemia: a randomized controlled trial",
+  "authors": [
+    "Elamparithi Pasupathy",
+    "Ravichandran Kandasamy",
+    "Kurien Thomas",
+    "Aneesh Basheer"
+  ],
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9892593/",
+  "access_status": "open",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.1038/s41598-023-29034-9",
+  "journal": "Scientific Reports",
+  "pmid": "36725875",
+  "related_source_ids": [
+    "pasupathy-2023-correction"
+  ]
+}

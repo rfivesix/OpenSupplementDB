@@ -1,0 +1,28 @@
+{
+  "id": "khan-2021-omega3-cv-meta",
+  "type": "meta_analysis",
+  "title": "Effect of omega-3 fatty acids on cardiovascular outcomes: A systematic review and meta-analysis",
+  "authors": [
+    "Safi U. Khan",
+    "Ahmad N. Lone",
+    "Muhammad Shahzeb Khan",
+    "Salim S. Virani",
+    "Roger S. Blumenthal",
+    "Khurram Nasir",
+    "Michael Miller",
+    "Erin D. Michos",
+    "Christie M. Ballantyne",
+    "William E. Boden",
+    "Deepak L. Bhatt"
+  ],
+  "year": 2021,
+  "journal": "eClinicalMedicine",
+  "doi": "10.1016/j.eclinm.2021.100997",
+  "url": "https://doi.org/10.1016/j.eclinm.2021.100997",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "34505026",
+  "funding": "No external funding.",
+  "conflicts_of_interest": "Bhatt (REDUCE-IT PI), Miller, and Ballantyne disclosed consulting/research relationships with Amarin and other pharmaceutical firms."
+}

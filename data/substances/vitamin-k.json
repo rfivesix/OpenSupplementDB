@@ -1,0 +1,77 @@
+{
+  "id": "vitamin-k",
+  "status": "published",
+  "types": [
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [
+    "vitamin"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "vitamin-k1",
+    "vitamin-k2",
+    "vitamin-d"
+  ],
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mcg"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "Vitamin K (phylloquinone K1 or menaquinones K2)",
+      "note": "Log active vitamin K mass in mcg, while accounting separately for vitamer identity (K1 vs MK-4 vs MK-7), since bioavailability, half-life, and studied doses differ orders of magnitude across forms (e.g., mcg-scale K1/MK-7 vs mg-scale MK-4 trials). CRITICAL: ALL vitamin K forms antagonize coumarin anticoagulants (warfarin, phenprocoumon, acenocoumarol)."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral vitamin K (K1 and K2 menaquinones) is not named on the 2026 WADA Prohibited List or Monitoring Program; athletes remain strictly liable for commercial supplement contaminants.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral vitamin K is not prohibited under the GNBF 2026 rules incorporating the current WADA/NADA Prohibited List; athletes remain responsible for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-432-2012-vitk",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "EU Regulation 432/2012 authorizes two claims under the umbrella 'Vitamin K' (normal blood clotting and maintenance of normal bones) when food conditions are met (>=15% of 75 mcg NRV). Arterial stiffness and vascular calcification claims are NOT authorized. EFSA 2017 set an AI for phylloquinone (70 mcg/day in adults) and concluded evidence was insufficient for separate menaquinone DRVs.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-432-2012-food-claims",
+        "eu-1169-2011-food-info",
+        "efsa-2009-vitk-claims",
+        "efsa-2017-vitk-drv"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "banach-2015-coq10-statin-null",
+  "type": "meta_analysis",
+  "title": "Effects of Coenzyme Q10 on Statin-Induced Myopathy",
+  "authors": [
+    "Maciej Banach",
+    "Corina Serban",
+    "Amirhossein Sahebkar",
+    "Sorin Ursoniu",
+    "Jacek Rysz",
+    "Paul Muntner",
+    "Peter P. Toth",
+    "Steven R. Jones",
+    "Manfredi Rizzo",
+    "Stephen P. Glasser",
+    "Gregory Y.H. Lip",
+    "Simona Dragan",
+    "Dimitri P. Mikhailidis"
+  ],
+  "year": 2015,
+  "url": "https://doi.org/10.1016/j.mayocp.2014.08.021",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1016/j.mayocp.2014.08.021",
+  "journal": "Mayo Clinic Proceedings",
+  "pmid": "25440725"
+}

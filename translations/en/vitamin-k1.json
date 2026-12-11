@@ -1,0 +1,80 @@
+{
+  "substance_id": "vitamin-k1",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin K1 (Phylloquinone)",
+  "short_description": "The primary dietary plant form of vitamin K with rapid hepatic uptake and short plasma half-life, carrying a direct INR-lowering interaction with warfarin and other coumarin anticoagulants.",
+  "aliases": [
+    "Phylloquinone",
+    "Phytomenadione",
+    "Phytonadione"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Dietary phylloquinone identity and pharmacokinetics",
+      "text": "Vitamin K1 (phylloquinone, PubChem CID 5284607; C31H46O2, MW 450.7 g/mol) is synthesized in photosynthetic plants (notably dark leafy greens and vegetable oils) and accounts for the vast majority of dietary vitamin K intake. {ref:pubchem-phylloquinone} {ref:efsa-2017-vitk-drv} Compared with long-chain menaquinone-7 (MK-7), oral phylloquinone clears rapidly from plasma (half-life ~1–2 hours) and is preferentially concentrated in the liver to support coagulation-factor gamma-carboxylation. {ref:schurgers-2007-k1-vs-mk7}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Coagulation sufficiency vs. null bone-density RCTs",
+      "text": "Phylloquinone rapidly corrects dietary vitamin K deficiency and lowers circulating undercarboxylated osteocalcin (%ucOC). {ref:efsa-2017-vitk-drv} {ref:booth-2008-k1-bmd} However, well-powered randomized trials in non-deficient adults show NO BMD advantage: 500 mcg/day K1 added to calcium + vitamin D for 3 years in older adults (n = 452) left femoral-neck, spine, and total-body BMD unchanged, and the 2–4 year ECKO RCT (5 mg/day K1 in 440 osteopenic postmenopausal women) likewise found null lumbar-spine and total-hip BMD effects (noting fewer clinical fractures in an underpowered secondary analysis). {ref:booth-2008-k1-bmd} {ref:cheung-2008-ecko-k1}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Reference intakes vs. trial doses",
+      "text": "EFSA's adult Adequate Intake of 70 mcg/day (1 mcg/kg body weight) and US IOM AIs of 120 mcg/day (men) and 90 mcg/day (women) are defined explicitly in phylloquinone equivalents. {ref:efsa-2017-vitk-drv} {ref:iom-2001-micronutrients-dri} Trial doses for bone (500–5,000 mcg/day) did not improve BMD, and automatic dosage suggestions remain inactive pending clinical/legal review. {ref:booth-2008-k1-bmd}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "General oral tolerability",
+      "text": "No Tolerable Upper Intake Level has been established for oral phylloquinone by EFSA or US IOM because adverse toxicity has not been observed from oral intakes in healthy non-anticoagulated people. {ref:efsa-2017-vitk-drv} {ref:iom-2001-micronutrients-dri}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "CRITICAL: Warfarin / coumarin antagonism and diet consistency",
+      "text": "Phylloquinone directly reverses coumarin vitamin K antagonists (warfarin, phenprocoumon, acenocoumarol), lowering INR and risking thrombosis. {ref:ufer-2005-vka-pk} {ref:schurgers-2007-k1-vs-mk7} Rather than eliminating vitamin-K-rich vegetables, systematic review evidence recommends keeping daily dietary K1 intake consistent while avoiding unsupervised OTC vitamin K1 supplements unless prescribed and monitored by an anticoagulation clinic (a Cochrane review found insufficient evidence for routine fixed low-dose 150–175 mcg/day K1 supplementation). {ref:violi-2016-diet-vka} {ref:mahtani-2014-cochrane-vka}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence limitations",
+      "text": "Clinical fracture endpoints in ECKO were underpowered secondary findings without BMD confirmation, and Booth 2008 and Mahtani 2014 full texts were restricted in publisher/PMC access and verified via PubMed abstracts. {ref:cheung-2008-ecko-k1} {ref:booth-2008-k1-bmd} {ref:mahtani-2014-cochrane-vka}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU claims and sporting rules",
+      "text": "Phylloquinone is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} EU Regulation 432/2012 authorizes normal blood-clotting and normal-bone claims for vitamin K based on EFSA's phylloquinone intake values. {ref:eu-432-2012-food-claims} {ref:efsa-2017-vitk-drv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "l-citrulline",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "citrulline-malate",
+    "l-arginine"
+  ],
+  "external_ids": {
+    "pubchem_cid": "9750"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "L-Citrulline",
+      "note": "Log pure free-form L-citrulline mass. If taking citrulline malate instead, track under Citrulline Malate because commercial 2:1 and 1:1 products contain less L-citrulline per gram of powder."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "L-Citrulline is not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, commercial supplements can contain prohibited contaminants, and athletes remain strictly liable under anti-doping rules.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "L-Citrulline is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes are responsible for using products free of prohibited contaminants and declaring compliant status.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    }
+  ]
+}

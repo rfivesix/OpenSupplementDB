@@ -1,0 +1,114 @@
+{
+  "id": "beta-alanine",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "sodium-bicarbonate"
+  ],
+  "external_ids": {
+    "pubchem_cid": "239"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "Beta-alanine",
+      "note": "Track total beta-alanine intake in grams or milligrams; sustained-release tablets slow absorption to blunt paresthesia without changing the active molecule."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Beta-alanine is not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, commercial supplements can contain prohibited contaminants, and athletes remain strictly liable under anti-doping rules.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Beta-alanine is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes are responsible for using products free of prohibited contaminants and declaring compliant status.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claim-refusal-2016-371",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Following EFSA NDA opinions in 2010 and 2014, health claims for beta-alanine and short-duration high-intensity performance, time to exhaustion, or carnosine-linked claims were formally refused authorization in the EU under Regulation (EU) 2016/371. This governs food health claims rather than food-supplement sale legality.",
+      "effective_date": "2016-04-05",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2010-beta-alanine-claims",
+        "efsa-2014-beta-alanine-claim",
+        "eu-2016-371-beta-alanine-refusal"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "studied-maintenance-beta-alanine",
+      "version": 1,
+      "population": "Healthy adults performing high-intensity exercise lasting 0.5 to 10 minutes",
+      "purpose": "Muscle carnosine loading to support high-intensity exercise capacity (typically split doses or sustained-release to reduce paresthesia)",
+      "method": "fixed",
+      "amount": 3.2,
+      "unit": "g",
+      "frequency": "daily",
+      "basis": "substance",
+      "schedule": {
+        "kind": "daily"
+      },
+      "applicability": {
+        "adult_only": true,
+        "requires_body_weight": false,
+        "requires_individual_assessment": true
+      },
+      "jurisdictions": [],
+      "conditions": "Draft only. Unreviewed template; studied regimens typically divide 3.2 to 6.4 g/day across <=0.8–1.6 g portions or use sustained-release formulations for >=4 weeks. Clinical and legal reviews and individual tolerance assessment are required before enabling.",
+      "source_ids": [
+        "saunders-2017-beta-alanine-bjsm",
+        "trexler-2015-issn-beta-alanine",
+        "dolan-2019-beta-alanine-risk"
+      ],
+      "clinical_review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "legal_review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewed_at": null
+      }
+    }
+  ]
+}

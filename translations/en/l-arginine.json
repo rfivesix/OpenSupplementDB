@@ -1,0 +1,80 @@
+{
+  "substance_id": "l-arginine",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "L-Arginine",
+  "short_description": "Semi-essential nitric-oxide precursor subject to high presystemic arginase extraction compared with L-citrulline, dose-limiting GI diarrhea (>=9 g), and a post-MI mortality warning.",
+  "aliases": [
+    "Arginine",
+    "L-Arg",
+    "L-Arginine HCl"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Form mass vs. L-arginine HCl and relationship to L-citrulline",
+      "text": "L-Arginine (PubChem CID 6322; MW 174.20 g/mol) is the direct substrate for endothelial nitric oxide synthase (eNOS), whereas commercial L-arginine hydrochloride (CID 66250; MW 210.66 g/mol) supplies ~82.7% free-base L-arginine by weight. {ref:pubchem-l-arginine} {ref:pubchem-l-arginine-hcl} Crucially, oral L-arginine is much less efficient at raising circulating L-arginine than oral L-citrulline (in the existing L-Citrulline entry): stable-isotope tracer studies show ~31–38% presystemic splanchnic/intestinal/hepatic arginase extraction of dietary L-arginine, whereas L-citrulline bypasses arginase and liver uptake to convert into L-arginine in the kidneys; in a head-to-head human crossover trial (n = 20), oral L-citrulline produced significantly higher plasma L-arginine AUC and Cmax than equimolar oral L-arginine. {ref:castillo-1993-arginine-splanchnic} {ref:schwedhelm-2008-citrulline-vs-arginine-pk} {ref:bahadoran-2021-citrulline-preferred-arginine}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Athletic performance limits vs. blood-pressure meta-analyses",
+      "text": "Controlled acute and chronic trials in healthy trained athletes (e.g., 4 weeks of 6 g/day, 8 days of 8 g/day, pre-workout resistance trials) consistently find little or no increase in plasma nitrite/nitrate or athletic performance—and one trial found pre-resistance L-arginine blunted exercise-induced growth hormone response vs. placebo. {ref:alvares-2011-arginine-review} {ref:alvares-2014-arginine-4wk-null} {ref:forbes-2014-arginine-gh} {ref:esen-2022-arginine-citrulline-swim} Although a 2020 Nutrients meta-analysis reported large pooled aerobic gains (SMD 0.84, I^2 = 89%), a 2025 peer-reviewed critique demonstrated severe statistical errors—treating standard errors as standard deviations, producing artifactual outliers (d = 3.25–5.23), and comparing against non-placebo arms—errors explicitly acknowledged in the original authors' 2025 reply. {ref:viribay-2020-arginine-meta} {ref:trexler-2025-viribay-critique} {ref:viribay-2025-reply} Beyond healthy sport, meta-analyses report modest resting blood-pressure reductions (~5.4/2.7 mmHg) primarily in hypertensive or older adults. {ref:khalaf-2019-arginine-citrulline-bp}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied intakes and why automatic dosing is omitted",
+      "text": "Studies have tested ~3–9 g/day orally in divided doses, limited acutely above ~9–10 g by GI diarrhea and presystemic breakdown. {ref:grimble-2007-arginine-gi} {ref:schwedhelm-2008-citrulline-vs-arginine-pk} Because oral L-arginine lacks robust ergogenic efficacy in healthy athletes, triggers GI intolerance at high boluses, carries a post-MI mortality warning, and has not undergone clinical/legal review, automatic dosage suggestions are inactive.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "GI diarrhea threshold, HSV note, and CRITICAL post-MI mortality caution",
+      "text": "Low-capacity intestinal y+ transport plus NO-stimulated mucosal water secretion cause frequent nausea, cramps, and osmotic diarrhea when single oral doses reach >=9–10 g. {ref:grimble-2007-arginine-gi} Most seriously, the NHLBI-funded VINTAGE MI double-blind RCT (n = 153 patients with first ST-elevation myocardial infarction randomized to 9 g/day L-arginine vs. placebo) was stopped early by the safety monitoring board due to EXCESS MORTALITY in the L-arginine group (6 deaths [8.6%] vs. 0 deaths [0%], p = 0.01) without improving LVEF or vascular stiffness; although a small 2-trial meta-analysis did not confirm overall excess deaths, oral L-arginine should be avoided after recent myocardial infarction. {ref:schulman-2006-vintage-mi} {ref:sun-2009-arginine-ami-meta} Mechanistically, in vitro HSV replication uses cellular arginine (antagonized by arginine depletion/lysine), making frequent recurrent herpes simplex a precautionary clinical consideration rather than proven dietary causality. {ref:chang-2023-hsv-arginine}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Vasodilator, antihypertensive, and potassium-sparing drug cautions",
+      "text": "Additive vasodilation can lower blood pressure excessively when L-arginine is combined with organic nitrates, PDE5 inhibitors (sildenafil, tadalafil), or antihypertensive medications; caution is also advised alongside anticoagulants/antiplatelets and potassium-sparing diuretics. {ref:khalaf-2019-arginine-citrulline-bp}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Methodological errors and paywalled texts",
+      "text": "The primary ergogenic meta-analysis distortion was exposed by Trexler 2025 (acknowledged by Viribay et al. 2025), and several older primary trials (Castillo 1993, Álvares 2011/2014, Forbes 2014, Schulman 2006) were behind paywalls and evaluated from verified PubMed abstracts and CrossRef records. {ref:trexler-2025-viribay-critique} {ref:viribay-2025-reply} {ref:schulman-2006-vintage-mi}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim refusals and sporting rules",
+      "text": "Oral L-arginine is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules; IV infusions >100 mL per 12 hours are governed by WADA Method M2.2. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the EU, EFSA's 2011 opinion rejected all 11 submitted claims (NO synthesis, vasodilation, muscle growth/recovery, athletic performance, ammonia clearance), leaving L-arginine claims non-authorised under Regulation (EC) No 1924/2006. {ref:efsa-2011-arginine-claims} {ref:eu-1924-2006-health-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

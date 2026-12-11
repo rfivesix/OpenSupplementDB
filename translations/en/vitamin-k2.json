@@ -1,0 +1,82 @@
+{
+  "substance_id": "vitamin-k2",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin K2 (Menaquinones)",
+  "short_description": "Menaquinone forms MK-4 (typically studied at mg doses) and long-half-life MK-7 (mcg doses); compromised by retracted MK-4 trials, conflicting vascular RCTs, and extreme sensitivity for warfarin/VKA INR drops.",
+  "aliases": [
+    "Menaquinones",
+    "MK-7",
+    "Menaquinone-7",
+    "MK-4",
+    "Menatetrenone"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "MK-4 vs. MK-7 pharmacokinetics and non-interchangeable dosing",
+      "text": "Vitamin K2 refers to bacterial or tissue-synthesized menaquinones, dominated in supplements by short-chain MK-4 (menatetrenone, PubChem CID 5282367; MW 444.6 g/mol, also formed endogenously from K1 via UBIAD1) and long-chain MK-7 (PubChem CID 5287554; MW 649.0 g/mol, found in fermented natto). {ref:pubchem-menaquinone-4} {ref:pubchem-menaquinone-7} MK-4 clears quickly and has been studied clinically mainly at pharmacological milligram doses (45 mg/day = 45,000 mcg), whereas lipophilic MK-7 binds LDL/VLDL with a ~3-day half-life, accumulates 7- to 8-fold in blood, and achieves extrahepatic osteocalcin and matrix Gla protein (MGP) carboxylation at microgram doses (90–360 mcg/day). {ref:schurgers-2007-k1-vs-mk7}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Bone outcomes after retractions and divergent MK-7 vascular trials",
+      "text": "Early enthusiastic MK-4 bone fracture meta-analyses relied heavily on fabricated RCTs by Y. Sato that were retracted in 2018 (leading to a 2018 Expression of Concern on Cockayne 2006). {ref:sato-2005-mk4-retracted} {ref:sato-2018-mk4-retraction} {ref:cockayne-2018-eoc} The large non-retracted Japanese phase IV OF Study (n = 4,378) found 45 mg/day MK-4 did NOT reduce new vertebral fractures overall, Knapen 2007 found null DXA-BMD, and updated systematic reviews removing Sato/YOPS data showed non-significant clinical and vertebral fracture odds in low-risk-of-bias trials, while newer pools note modest lumbar-spine BMD signals requiring cautious RoB interpretation. {ref:inoue-2009-of-study-mk4} {ref:knapen-2007-mk4} {ref:mott-2019-vitk-bone-meta} {ref:ma-2022-vk2-bone-meta} {ref:xie-2024-vitk-bmd-meta} On cardiovascular calcification, MK-7 consistently lowers dp-ucMGP by ~40–50%, yet imaging and arterial stiffness outcomes diverge: industry-funded/supplied trials in postmenopausal women (180 mcg/day) and CAD (360 mcg/day VitaK-CAC) reported slower stiffness or CAC progression, whereas independent/clinical trials in T2D/CVD, hemodialysis (Valkyrie, 2,000 mcg 3x/wk), and CKD stage 3b–4 (K4Kidneys, 400 mcg/day) were null on primary PWV or CT calcification endpoints. {ref:knapen-2015-mk7-stiffness} {ref:de-vries-2025-mk7-stiffness} {ref:vossen-2026-vitak-cac} {ref:zwakenberg-2019-mk7-t2d} {ref:de-vriese-2020-valkyrie} {ref:witham-2020-k4kidneys} {ref:geng-2023-ckd-vc-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied intakes and absence of separate regulatory DRVs",
+      "text": "Trials have tested 90–400 mcg/day MK-7 (plus intermittent 2,000 mcg in dialysis) versus 45 mg/day (45,000 mcg/day) MK-4. {ref:schurgers-2007-k1-vs-mk7} {ref:inoue-2009-of-study-mk4} EFSA concluded evidence was insufficient to set separate DRVs for menaquinones, and automatic recommendations stay disabled due to form divergence, inconclusive efficacy, and severe VKA sensitivity. {ref:efsa-2017-vitk-drv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "General tolerability vs. pharmacological MK-4 adverse events",
+      "text": "Microgram MK-7 doses are well tolerated in non-anticoagulated trial cohorts, whereas the large phase IV 45 mg/day MK-4 study observed higher overall adverse events than calcium alone. {ref:witham-2020-k4kidneys} {ref:inoue-2009-of-study-mk4} Because of its long ~3-day half-life, steady-state MK-7 accumulates over weeks, amplifying anticoagulation interference. {ref:schurgers-2007-k1-vs-mk7}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "CRITICAL: Low-dose MK-7 (10–45 mcg/day) disrupts coumarin INR",
+      "text": "In anticoagulated volunteers stabilized on acenocoumarol, daily MK-7 as low as 10 mcg/day caused clinically relevant INR reductions in >=40% of subjects, and 45 mcg/day cut mean INR and prothrombin activity markers by ~40%; Schurgers et al. explicitly cautioned against >=50 mcg/day MK-7 with oral anticoagulants. {ref:theuwissen-2013-mk7-vka} {ref:schurgers-2007-k1-vs-mk7} Co-enzyme Q10 also shares structural polyisoprenoid quinone homology with MK-4. {ref:spigset-1994-warfarin-coq10} Avoid ALL unsupervised K2 supplements alongside warfarin, phenprocoumon, or acenocoumarol. {ref:ufer-2005-vka-pk}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Retractions, sponsorship ties, and inaccessible full texts",
+      "text": "The vitamin K2 literature carries severe publication-integrity history (Sato MK-4 retractions and YOPS 2020 correction) plus commercial funding/author equity ties in key MK-7 trials (VitaK/NattoPharma, Gnosis by Lesaffre); several key trials (Knapen 2013/2015, Theuwissen 2013, Valkyrie, K4Kidneys, Vossen 2026) were paywalled or empty in PMC XML and verified via abstracts/CrossRef. {ref:sato-2018-mk4-retraction} {ref:mott-2020-yops-correction} {ref:de-vries-2025-mk7-stiffness} {ref:vossen-2026-vitak-cac}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim exclusions and sporting rules",
+      "text": "Vitamin K2 menaquinones are not listed on the WADA 2026 Prohibited List or Monitoring Program and are permitted under GNBF 2026 rules. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} In the EU, menaquinones fall under Regulation 432/2012 umbrella vitamin K claims (normal blood clotting and normal bones), with ZERO authorized health claims for arterial stiffness or vascular calcification. {ref:eu-432-2012-food-claims} {ref:efsa-2009-vitk-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Citrulline and citrulline malate: evidence research record
+
+**Search date:** 2026-12-11. **Author:** AI assistant (Antigravity); no human scientific or clinical review has been performed. This is a targeted, independently drafted evidence summary, not a PRISMA systematic review.
+
+**Question and scope:** Oral L-citrulline and citrulline malate versus placebo in humans: pharmacokinetics and nitric oxide signaling, acute/chronic strength, repetition-to-failure, aerobic/endurance exercise outcomes, resting and post-exercise blood pressure, product stoichiometry (`2:1` vs `1:1`) and commercial assay integrity, medication interactions, EFSA/EU health claims, and WADA/GNBF 2026 status.
+
+**Search approach and selection decisions:** Queries on 2026-12-11 used PubChem PUG REST (L-citrulline CID `9750`, 1:1 citrulline malate CID `162762`, DL-malic acid CID `525`), PubMed/PMC E-utilities (`("citrulline"[Title/Abstract] OR "citrulline malate"[Title/Abstract]) AND (meta-analysis[Publication Type] OR systematic review[Publication Type])` -> 52 results; assay/stoichiometry search -> 41; blood pressure/safety -> 48), CrossRef REST, OpenAlex, EUR-Lex, and WADA/GNBF 2026 sources. Selected `chappell-2018-cm-gvt-nmr`, `trexler-2019-citrulline-strength`, `gonzalez-2020-citrulline-review`, `varvik-2021-cm-reps`, `gough-2021-cm-critical-review`, `aguiar-2022-cm-strength`, `viribay-2022-citrulline-aerobic` (with open MDPI peer review), `harnden-2023-citrulline-endurance`, `luo-2025-citrulline-bp-older`, `wang-2026-cm-three-level`, `xiao-2026-citrulline-peh`, `grannes-2026-cm-fmd-pd`, `boroujeny-2026-citrulline-htn` + `boroujeny-2026-correction`, and `chowaniec-2026-rhabdomyolysis-case`.
+
+## Modeling decision: `l-citrulline` vs. `citrulline-malate`
+
+- **Separate parent/child records (`l-citrulline` parent, `citrulline-malate` child via `parent_id`), NO automatic nutrient conversion factor, NO automatic recommendation template:**
+  - Pure L-citrulline (`MW 175.19`) differs materially in active citrulline density from citrulline malate (`1:1` molar salt `MW 309.27` = `56.64%` L-citrulline; `1:1` w/w = `50.0%`; `2:1` w/w = `66.67%`).
+  - Furthermore, `1H`-NMR testing of five UK commercial products labeled **"2:1"** (`chappell-2018-cm-gvt-nmr`) measured molar ratios spanning `1.11:1` to `1.92:1`—four of five fell below a 2:1 molar ratio. Assuming a fixed conversion factor on unverified commercial labels would misstate L-citrulline intake, and `wang-2026-cm-three-level` emphasizes that citrulline-matched head-to-head trials comparing pure L-citrulline vs CM are absent.
+  - Because performance effects have low GRADE certainty and wide prediction intervals crossing zero, and because L-citrulline exerts clinically relevant blood-pressure lowering and antihypertensive/nitrate/PDE5-inhibitor interaction risks, both entries intentionally omit automatic dosage templates (`recommendations`).
+
+## Evidence summary, contrary findings, and safety
+
+- **Kinetics & FMD ceiling:** Oral L-citrulline avoids extensive presystemic arginase extraction, raising plasma L-arginine (`gonzalez-2020-citrulline-review`). However, in healthy young men (`n = 12`, `grannes-2026-cm-fmd-pd`), 6 g and 12 g CM elevated serum citrulline, arginine, and Arg/ADMA dose-dependently without altering brachial artery FMD (`p = 0.315`).
+- **Exercise outcomes:** Small effects appear in isolated repetition-to-failure and acute pooling (`trexler-2019-citrulline-strength` `g = 0.20`; `varvik-2021-cm-reps` `+3 ± 5` reps; `wang-2026-cm-three-level` overall `g = 0.16`, low GRADE certainty, statistical power `8%`, prediction interval `-0.37 to 0.69`), while maximal strength/power (`g = 0.10`, `p = 0.28`; `aguiar-2022-cm-strength` `SMD 0.13`), aerobic performance (`viribay-2022-citrulline-aerobic`), endurance TTE/TTC (`harnden-2023-citrulline-endurance`), and `8 g` GVT reps (`chappell-2018-cm-gvt-nmr`) were null.
+- **Blood pressure & drug cautions:** In middle-aged/older adults (`luo-2025-citrulline-bp-older`, 15 RCTs) and hypertensive exercise cohorts (`xiao-2026-citrulline-peh`, 6 acute RCTs), L-citrulline/CM reduced resting SBP/DBP and augmented post-exercise hypotension (`-9.02 mmHg` SBP 0–60 min), necessitating caution against additive hypotension with antihypertensives, organic nitrates, or PDE5 inhibitors.
+
+## Corrections, conflicts, regulatory status, and access limits
+
+- **Correction detected:** `boroujeny-2026-citrulline-htn` carries a published November 2026 Correction (`boroujeny-2026-correction`, linked via `related_source_ids`). No retractions were found.
+- **COI / Peer review:** `grannes-2026-cm-fmd-pd` disclosed co-author employment as Chief Scientific Officer of SHIFTED LLC; `viribay-2022-citrulline-aerobic` public MDPI peer-review reports were accessible and linked (`viribay-2022-peer-review`), while MDPI review reports for `wang-2026-cm-three-level` returned 404.
+- **Regulatory (checked 2026-12-11):** WADA 2026 and GNBF 2026: `not_listed` (contamination liability remains). EU: EFSA NDA rejected Biocodex citrulline-malate muscle-fatigue recovery claims in `2012` and `2014`, formally refused under Commission Regulation (EU) `2015/1041`.
+- **Inaccessible full texts:** `trexler-2019-citrulline-strength`, `gonzalez-2020-citrulline-review`, `aguiar-2022-cm-strength`, `luo-2025-citrulline-bp-older`, and the original paywalled article of `boroujeny-2026-citrulline-htn` (`access_status: restricted`) were verified via PubMed abstracts and CrossRef metadata rather than publisher full texts.

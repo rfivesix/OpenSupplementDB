@@ -1,0 +1,32 @@
+{
+  "id": "witham-2020-bicarb-ckd",
+  "type": "randomized_trial",
+  "title": "Sodium bicarbonate to improve physical function in patients over 60 years with advanced chronic kidney disease: the BiCARB RCT",
+  "authors": [
+    "Miles D Witham",
+    "Margaret Band",
+    "Huey Chong",
+    "Peter T Donnan",
+    "Geeta Hampson",
+    "May Khei Hu",
+    "Roberta Littleford",
+    "Edmund Lamb",
+    "Philip A Kalra",
+    "Gwen Kennedy",
+    "Paul McNamee",
+    "Deirdre Plews",
+    "Petra Rauchhaus",
+    "Roy L Soiza",
+    "Deepa Sumukadas",
+    "Graham Warwick",
+    "Alison Avenell"
+  ],
+  "year": 2020,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7336221/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.3310/hta24270",
+  "journal": "Health Technology Assessment",
+  "pmid": "32568065"
+}

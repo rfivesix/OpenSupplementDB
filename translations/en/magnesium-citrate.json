@@ -1,0 +1,62 @@
+{
+  "substance_id": "magnesium-citrate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Magnesium Citrate",
+  "short_description": "A soluble organic magnesium salt (typically ~11–16% elemental magnesium depending on hydration/stoichiometry) with relatively high bioavailability compared with magnesium oxide.",
+  "aliases": [
+    "Trimagnesium dicitrate",
+    "Magnesium hydrogen citrate",
+    "Magnesium citrate dibasic"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Chemical forms and elemental magnesium fraction",
+      "text": "'Magnesium citrate' commercially refers either to anhydrous trimagnesium dicitrate (C12H10Mg3O14; MW 451.12; ~16.16% elemental Mg), hydrated trimagnesium dicitrate (such as nonahydrate, ~11.9% elemental Mg), or dibasic magnesium hydrogen citrate (C6H6MgO7; MW 214.41; ~11.34% elemental Mg). {ref:pubchem-magnesium-citrate} {ref:pubchem-magnesium-citrate-dibasic} Track elemental magnesium rather than compound mass: 1,000 mg of anhydrous trimagnesium dicitrate supplies ~162 mg elemental Mg, whereas 1,000 mg of hydrated/dibasic citrate supplies closer to ~113–120 mg. See parent Magnesium entry for full outcome evidence. {ref:nih-ods-magnesium} {ref:pardo-2021-magnesium-systematic}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Solubility and absorption vs. inorganic salts",
+      "text": "Unlike magnesium oxide (virtually insoluble in pure water and 43% soluble in simulated gastric acid), magnesium citrate achieved 55% solubility in pure water and high solubility across all tested pH conditions, yielding substantially greater post-load urinary magnesium excretion in healthy volunteers (p < 0.05). {ref:lindberg-1990-magnesium-solubility} In a 60-day double-blind RCT (n = 46, 300 mg/day elemental Mg), magnesium citrate produced higher 60-day serum (p = 0.006), salivary (p = 0.027), and urinary magnesium than magnesium oxide or placebo. {ref:walker-2003-magnesium-bioavailability}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Studied effects",
+      "text": "Systemic magnesium outcomes (cardiometabolic blood-pressure lowering in hypertensive/hypomagnesemic adults, and largely null results for nocturnal muscle cramps and chronic insomnia) depend on absorbed elemental magnesium; specific RCTs rarely compare citrate against bisglycinate on clinical symptom endpoints. {ref:argeros-2025-magnesium-bp} {ref:garrison-2020-cochrane-cramps} {ref:lopresti-2026-magnesium-sleep}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Osmotic laxative effect and drug interactions",
+      "text": "Because citrate draws water into the intestinal lumen at high single boluses, high doses act as an osmotic laxative and can trigger diarrhea—contributing to the 250 mg/day EU supplemental UL (recommending split servings) and 350 mg/day US IOM supplemental UL. {ref:scf-2001-magnesium-ul} {ref:iom-1997-mg-dri} Renal impairment hypermagnesemia risks and spacing requirements with bisphosphonates, tetracyclines, and fluoroquinolones apply equally across soluble magnesium salts. {ref:nih-ods-magnesium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules",
+      "text": "Oral magnesium citrate is not listed on the WADA 2026 Prohibited List or prohibited by GNBF 2026 rules; standard supplement cross-contamination precautions apply. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

@@ -142,6 +142,19 @@ def validate_links(items):
                     and recommendation["legal_review"]["status"] == "approved"
                     and not recommendation["jurisdictions"]):
                 raise CatalogError(f"{identifier}/{recommendation['id']}: approved recommendation requires jurisdictions")
+            schedule = recommendation.get("schedule")
+            if schedule and schedule["kind"] == "interval" and schedule.get("interval_days", 0) < 2:
+                raise CatalogError(
+                    f"{identifier}/{recommendation['id']}: interval schedule requires interval_days >= 2"
+                )
+            applicability = recommendation.get("applicability")
+            if applicability:
+                min_w = applicability.get("min_weight_kg")
+                max_w = applicability.get("max_weight_kg")
+                if min_w is not None and max_w is not None and min_w > max_w:
+                    raise CatalogError(
+                        f"{identifier}/{recommendation['id']}: min_weight_kg exceeds max_weight_kg"
+                    )
         for mapping in substance.get("nutrient_mappings", []):
             check_sources(mapping["source_ids"], f"{identifier}/nutrient mapping")
         english = translations.get((identifier, "en"))

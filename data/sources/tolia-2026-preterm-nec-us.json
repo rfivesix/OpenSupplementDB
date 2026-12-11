@@ -1,0 +1,26 @@
+{
+  "id": "tolia-2026-preterm-nec-us",
+  "type": "observational_study",
+  "title": "Probiotics and necrotizing enterocolitis in preterm infants after the food and drug administration warning actions",
+  "authors": [
+    "Veeral N. Tolia",
+    "Monica M. Bennett",
+    "Darren Handler",
+    "Jennifer Canvasser",
+    "Rachel G. Greenberg",
+    "Robert Ursprung",
+    "Kaashif A. Ahmad",
+    "Ravi M. Patel"
+  ],
+  "year": 2026,
+  "url": "https://doi.org/10.1038/s41372-026-02712-y",
+  "access_status": "restricted",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.1038/s41372-026-02712-y",
+  "journal": "Journal of Perinatology",
+  "pmid": "42225922",
+  "related_source_ids": [
+    "tolia-2026-correction"
+  ]
+}

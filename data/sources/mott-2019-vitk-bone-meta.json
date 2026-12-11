@@ -1,0 +1,26 @@
+{
+  "id": "mott-2019-vitk-bone-meta",
+  "type": "meta_analysis",
+  "title": "Effect of vitamin K on bone mineral density and fractures in adults: an updated systematic review and meta-analysis of randomised controlled trials",
+  "authors": [
+    "A. Mott",
+    "T. Bradley",
+    "K. Wright",
+    "E. S. Cockayne",
+    "M. J. Shearer",
+    "J. Adamson",
+    "S. A. Lanham-New",
+    "D. J. Torgerson"
+  ],
+  "year": 2019,
+  "url": "https://doi.org/10.1007/s00198-019-04949-0",
+  "access_status": "restricted",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.1007/s00198-019-04949-0",
+  "journal": "Osteoporosis International",
+  "pmid": "31076817",
+  "related_source_ids": [
+    "mott-2020-yops-correction"
+  ]
+}

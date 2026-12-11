@@ -1,0 +1,88 @@
+{
+  "substance_id": "magnesium",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Magnesium",
+  "short_description": "An essential mineral cofactor for >300 enzymes tracked by elemental magnesium weight, across inorganic and organic salt forms with differing solubility and GI tolerance.",
+  "aliases": [
+    "Elemental magnesium",
+    "Mg"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Physiological role and elemental vs. compound weight",
+      "text": "Magnesium (atomic number 12; atomic weight 24.305) is an essential intracellular cation required as a cofactor for over 300 enzymatic reactions, including Mg-ATP hydrolysis, neuromuscular excitability, DNA/protein synthesis, and bone homeostasis. {ref:pubchem-magnesium} {ref:nih-ods-magnesium} In supplements, magnesium is bound to inorganic anions (such as oxide) or organic ligands (such as citrate or bisglycinate); labels must distinguish total compound weight from active elemental magnesium (for example, ~60.3% in anhydrous magnesium oxide vs ~10–16% in common citrate or bisglycinate forms). {ref:pubchem-magnesium-oxide} {ref:pubchem-magnesium-citrate} {ref:pubchem-magnesium-bisglycinate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "form-bioavailability",
+      "kind": "mechanism",
+      "heading": "Absorption and salt-form differences",
+      "text": "Intestinal magnesium absorption occurs via saturable TRPM6/7 transcellular and passive paracellular pathways, with fractional absorption declining as single-bolus load rises. {ref:pardo-2021-magnesium-systematic} In vitro and clinical studies consistently show organic magnesium salts dissolve more readily and yield higher urinary or serum recovery than poorly soluble inorganic magnesium oxide: in a 60-day RCT (n = 46, 300 mg/d elemental Mg), citrate and amino-acid chelate exceeded placebo and oxide in urinary excretion while oxide did not differ from placebo. {ref:lindberg-1990-magnesium-solubility} {ref:walker-2003-magnesium-bioavailability} Product dissolution varies substantially even within similar salt classes (one 2019 commercial evaluation funded by Oystershell Laboratories found wide serum AUC spreads across 15 products), and a systematic review of 14 bioavailability studies concluded organic forms generally show higher bioavailability, though replete healthy adults maintain baseline levels across forms. {ref:blancquaert-2019-magnesium-bioavailability} {ref:pardo-2021-magnesium-systematic}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-cramps-bp-sleep",
+      "kind": "effects",
+      "heading": "Evidence for cramps, blood pressure, sleep and exercise",
+      "text": "Clinical effects depend sharply on outcome and baseline deficiency. A 2020 Cochrane review (11 RCTs, n = 735) found moderate-to-high-certainty evidence that magnesium provides no clinically meaningful benefit over placebo for idiopathic/nocturnal skeletal muscle cramps in older adults (cramps/week MD -0.18, 95% CI -0.84 to 0.49), conflicting pregnancy evidence, and zero eligible RCTs for exercise-associated cramps. {ref:garrison-2020-cochrane-cramps} For blood pressure, a 2025 meta-analysis of 38 RCTs (n = 2,709; median 365 mg/d for 12 weeks) reported overall reductions of -2.81 mmHg SBP and -2.05 mmHg DBP (extending an earlier 2016 synthesis), but subgroup benefits were concentrated in treated hypertensives and hypomagnesemic cohorts and non-significant in normotensive adults. {ref:argeros-2025-magnesium-bp} {ref:zhang-2016-magnesium-bp} For sleep/insomnia, older-adult RCT pooling (3 trials, n = 151; corrected 2024 PRISMA counts) and a 2026 systematic review of 15 RCTs both rated GRADE certainty low to very low with inconsistent outcomes, concluding evidence does not support routine insomnia use. {ref:mah-pitre-2021-magnesium-sleep} {ref:mah-pitre-2024-sleep-erratum} {ref:lopresti-2026-magnesium-sleep} For physical activity, gains appear largely restricted to correcting baseline inadequacy, while a 2024 review of muscle soreness found only 4 eligible standalone trials. {ref:zhang-2017-magnesium-exercise} {ref:tarsitano-2024-magnesium-soreness}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "diet-vs-supplement-amounts",
+      "kind": "studied_amounts",
+      "heading": "Dietary reference values vs. supplemental upper limits",
+      "text": "Because kidneys rapidly excrete excess absorbed magnesium in healthy adults, Tolerable Upper Intake Levels apply exclusively to supplemental/pharmacologic magnesium—not natural food or water intake. {ref:nih-ods-magnesium} {ref:scf-2001-magnesium-ul} Recommended daily intakes from all sources are 400–420 mg/day for adult men and 310–320 mg/day for adult women in North America (US IOM RDA), and 350 mg/day (men) / 300 mg/day (women) as EFSA Adequate Intakes. {ref:iom-1997-mg-dri} {ref:efsa-2015-magnesium-drv} By contrast, the supplemental UL for adults is 250 mg/day of easily dissociable supplemental magnesium in the EU (EFSA/SCF, recommending split dosing across >=2 servings) and 350 mg/day supplemental magnesium in North America (IOM), both grounded in mild osmotic diarrhea as the critical endpoint. {ref:scf-2001-magnesium-ul} {ref:iom-1997-mg-dri}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Gastrointestinal intolerance and renal hypermagnesemia",
+      "text": "The most frequent adverse effect of oral magnesium supplements is dose-dependent osmotic diarrhea (occurring in 11%–37% of treated vs 10%–14% of control participants across cramp trials), nausea, and abdominal cramping—most pronounced with unabsorbed inorganic salts such as magnesium oxide and large single boluses. {ref:garrison-2020-cochrane-cramps} {ref:scf-2001-magnesium-ul} Severe hypermagnesemia (causing hypotension, lethargy, muscle weakness, respiratory depression, or cardiac conduction abnormalities) is rare with normal kidney function but a serious hazard in chronic kidney disease or impaired renal excretion. {ref:nih-ods-magnesium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Clinically important drug interactions",
+      "text": "Oral magnesium chelates or impairs intestinal absorption of oral bisphosphonates, tetracyclines, and fluoroquinolone antibiotics; standard guidance advises separating administration (e.g., >=2 hours before or 4–6 hours after magnesium). {ref:nih-ods-magnesium} Loop and thiazide diuretics increase renal magnesium wasting, whereas potassium-sparing diuretics reduce excretion, and chronic proton-pump inhibitor (PPI) therapy (>1 year) can cause hypomagnesemia poorly corrected without medical review. {ref:nih-ods-magnesium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Biomarker, funding and access limitations",
+      "text": "Because <1% of total body magnesium circulates in serum, normal serum magnesium poorly excludes intracellular depletion, and heterogeneous background dietary/water intake confounds clinical trials. {ref:argeros-2025-magnesium-bp} {ref:zhang-2017-magnesium-exercise} Industry funding and investigator ties are present in key bioavailability and BP papers (Oystershell Laboratories funded Blancquaert 2019; Argeros 2025 co-author disclosed pharma/BP-device ties), and Mah & Pitre 2021 required a 2024 erratum for PRISMA record counts. {ref:blancquaert-2019-magnesium-bioavailability} {ref:blancquaert-2019-peer-review} {ref:argeros-2025-magnesium-bp} {ref:mah-pitre-2024-sleep-erratum} Paywalled full texts for Walker 2003, Lindberg 1990, Pardo 2021, Zhang 2016, and Cochrane full PDF (Garrison 2020) limited inspection beyond verified abstracts/PMC summaries. {ref:walker-2003-magnesium-bioavailability} {ref:pardo-2021-magnesium-systematic} {ref:garrison-2020-cochrane-cramps}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU claims and anti-doping status",
+      "text": "As checked on 11 December 2026, oral magnesium is not prohibited under the WADA 2026 Prohibited List or GNBF 2026 Anti-Doping Rules (noting intravenous infusions exceeding WADA Method M2 volume/interval thresholds require medical exemption, and strict liability applies for contaminated supplements). {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} In the EU, Commission Regulation (EU) 432/2012 authorizes nutrient claims for normal muscle function, electrolyte balance, energy metabolism, protein synthesis, nervous/psychological function, bones/teeth, and reduction of tiredness/fatigue, whereas disease-treatment claims (cramps, insomnia) are not authorized. {ref:eu-432-2012-food-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

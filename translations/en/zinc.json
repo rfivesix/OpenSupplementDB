@@ -1,0 +1,79 @@
+{
+  "substance_id": "zinc",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Zinc",
+  "short_description": "An essential trace mineral tracked strictly by elemental zinc weight across salts differing 5- to 6-fold in density, with narrow safety margins above 25–40 mg/day due to copper depletion.",
+  "aliases": [
+    "Elemental zinc",
+    "Zn"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Elemental zinc vs. salt mass and comparative salt absorption",
+      "text": "Zinc (atomic number 30; PubChem CID 23994; atomic weight 65.4 g/mol) is an essential catalytic, structural, and regulatory micronutrient required for hundreds of enzymes, immune function, DNA/protein synthesis, and endocrine homeostasis. {ref:pubchem-zinc} {ref:nih-ods-zinc} {ref:efsa-2014-zinc-drv} Supplements supply zinc bound to salts or amino-acid chelates with vastly different elemental zinc fractions: anhydrous zinc oxide (~80.3% elemental Zn), citrate (~31–34%), bisglycinate (~20–30.6%), picolinate (~21.1%), and gluconate (~12.8–14.4%). {ref:pubchem-zinc-oxide} {ref:pubchem-zinc-citrate} {ref:pubchem-zinc-bisglycinate} {ref:pubchem-zinc-picolinate} {ref:pubchem-zinc-gluconate} Tracking must ALWAYS record elemental zinc (mg) rather than compound weight. {ref:nih-ods-zinc} In gold-standard double-isotope human absorption testing (10 mg without food, n = 15), median fractional absorption from zinc citrate (61.3%) and gluconate (60.9%) exceeded water-insoluble zinc oxide (49.9%, p < 0.01; 3/15 absorbed little/no ZnO), while smaller pharmacokinetic or tissue-surrogate trials suggested higher serum AUC for bisglycinate vs. gluconate and higher hair/urine zinc for picolinate without definitive isotopic superiority. {ref:wegmuller-2014-zinc-absorption} {ref:gandia-2007-zinc-bisglycinate} {ref:barrie-1987-zinc-picolinate}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Testosterone claims, training, and common-cold immunity",
+      "text": "Zinc marketing frequently exaggerates testosterone-boosting effects. True deficiency impairs gonadal steroidogenesis: in a classic depletion/repletion study, dietary restriction in healthy young men (n = 4) sharply lowered testosterone (39.9 -> 10.6 nmol/L) while repletion in marginally deficient elderly men (n = 9) restored testosterone (8.3 -> 16.0 nmol/L), and a 2023 systematic review (8 clinical + 30 animal studies) confirmed baseline correlation and deficiency-correction responsiveness. {ref:prasad-1996-zinc-testosterone} {ref:te-2023-zinc-testosterone} Crucially, in zinc-replete exercising men, high-dose ZMA failed to elevate total or free serum testosterone (n = 14) and an 8-week trial of ZMA in resistance-trained men (n = 42, even though manufacturer-funded) showed ZERO gains in total/free testosterone, IGF-1, body composition, 1-RM strength, or anaerobic power vs. placebo. {ref:koehler-2009-zma-testosterone} {ref:wilborn-2004-zma-training} For upper respiratory infections, a 2024 Cochrane review (34 RCTs, n = 8,526) found little or no prevention of common colds (RR 0.93, 95% CI 0.85–1.01; low certainty) and modest potential shortening of ongoing cold duration (MD -2.37 days; I^2 = 97%, low certainty) at the cost of significantly higher non-serious adverse events (RR 1.34, taste disturbance and nausea). {ref:nault-2024-cochrane-zinc-cold}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Dietary reference intakes, upper limits, and why automatic dosing is omitted",
+      "text": "Adult daily requirements from food plus supplements are 11 mg/day (men) and 8 mg/day (women) in North America (IOM RDA), and 7.5–16.3 mg/day in the EU depending on dietary phytate intake (300–1,200 mg/day; EFSA PRI). {ref:nih-ods-zinc} {ref:iom-2001-zinc-dri} {ref:efsa-2014-zinc-drv} Crucially, chronic Tolerable Upper Intake Levels from ALL sources diverge by jurisdiction—only 25 mg/day elemental zinc in the EU (EC SCF/EFSA) versus 40 mg/day in North America (IOM)—meaning common 25–50 mg gym supplements easily reach or exceed total safe chronic intake once food (~10–14 mg/day) is counted. {ref:scf-2003-zinc-ul} {ref:iom-2001-zinc-dri} {ref:nih-ods-zinc} Because baseline diet varies and over-supplementation risks copper depletion, automatic dosage suggestions are omitted. {ref:nih-ods-zinc}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Zinc-induced copper deficiency, myeloneuropathy, and GI intolerance",
+      "text": "Acute doses (especially lozenges or on an empty stomach) frequently cause nausea, metallic taste/dysgeusia, epigastric pain, and vomiting (RR 1.34 for non-serious AEs in Cochrane pooling). {ref:nault-2024-cochrane-zinc-cold} {ref:nih-ods-zinc} The most serious chronic hazard of excess supplemental zinc (>=40–50 mg/day chronically) is iatrogenic copper deficiency: excess zinc upregulates intestinal metallothionein, which binds and blocks dietary copper absorption, leading to sideroblastic/microcytic anemia, neutropenia, and potentially irreversible myeloneuropathy (gait ataxia, paresthesias). {ref:nih-ods-zinc} {ref:duncan-2015-zinc-copper} Clinical pathology audits identified high rates of unmonitored zinc prescribing causing anemia (9%) and neurologic morbidity (7%) as well as 14 confirmed copper-deficiency cases (half previously missed). {ref:duncan-2015-zinc-copper} {ref:duncan-2023-zinc-copper} Long-term excess intake can also alter HDL cholesterol and iron status. {ref:nih-ods-zinc}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Chelation and medication interactions",
+      "text": "Oral zinc binds in the GI tract and reduces absorption of quinolone antibiotics (e.g., ciprofloxacin, levofloxacin) and tetracycline antibiotics (doxycycline, minocycline)—separate antibiotics by at least 2 hours before or 4–6 hours after zinc—and impairs penicillamine absorption (separate by >=1 hour). {ref:nih-ods-zinc} Thiazide diuretics increase urinary zinc excretion over time, while high dietary phytates (unfermented whole grains/legumes) and iron supplements taken simultaneously reduce fractional zinc uptake. {ref:nih-ods-zinc} {ref:efsa-2014-zinc-drv}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence limitations and inaccessible full texts",
+      "text": "Human testosterone and zinc evidence is confounded by extrapolating small deficiency-repletion studies (n = 4 and n = 9) or animal data (30/38 studies in Te 2023) to healthy, zinc-replete athletes, while cold-treatment trials in Nault 2024 exhibit 97% heterogeneity across lozenge salts and dosing schedules. {ref:prasad-1996-zinc-testosterone} {ref:te-2023-zinc-testosterone} {ref:nault-2024-cochrane-zinc-cold} Note that Wilborn 2004 was funded by Cytodyne yet still yielded strictly null ZMA outcomes. {ref:wilborn-2004-zma-training} Several older/paywalled articles (Te 2023, Prasad 1996, Koehler 2009, Gandia 2007, Barrie 1987, Duncan 2015, IOM 2001) and NIH ODS automated HTTP requests were evaluated via verified PubMed abstracts, CrossRef metadata, or search summaries.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health claims, ULs, and sporting rules",
+      "text": "Zinc is not listed on the 2026 WADA Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules (with strict liability for multi-ingredient supplement contamination). {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In EU food law, Regulation (EU) 432/2012 authorizes nutrient claims for zinc contributing to the maintenance of normal blood testosterone levels, normal protein synthesis, normal immune function, and oxidative-stress protection (not supraphysiological enhancement), while EC SCF/EFSA maintain an adult EU UL of 25 mg/day elemental zinc vs. 40 mg/day in the US. {ref:eu-432-2012-food-claims} {ref:scf-2003-zinc-ul} {ref:iom-2001-zinc-dri}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

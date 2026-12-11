@@ -1,0 +1,77 @@
+{
+  "id": "taurine",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "caffeine"
+  ],
+  "external_ids": {
+    "pubchem_cid": "1123"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg",
+      "g"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "Isolated taurine (2-aminoethanesulfonic acid)",
+      "note": "Track isolated taurine mass (mg or g) separately from energy-drink or pre-workout total liquid/scoop volume, and do not conflate energy-drink effects (often driven by caffeine and carbohydrate) with taurine alone."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Taurine is not named on the 2026 WADA Prohibited List or Monitoring Program; athletes remain strictly liable for commercial supplement or energy-drink contamination.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Taurine is not prohibited under the GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain responsible for contamination-free product sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-1924-2006-taurine",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Following EFSA NDA opinions in 2009 and 2011 concluding no cause-and-effect relationship was established, Article 13(1) health claims for taurine (delay of physical fatigue, energy metabolism, cognition, cardiac/muscle function, immunity, oxidative protection) are non-authorised under Regulation (EC) No 1924/2006 and omitted from Regulation (EU) 432/2012. Sale as a food/energy-drink/supplement ingredient remains permitted.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2009-taurine-claims",
+        "efsa-2011-taurine-claims",
+        "efsa-2009-taurine-safety",
+        "eu-1924-2006-health-claims"
+      ]
+    }
+  ]
+}

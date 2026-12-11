@@ -1,0 +1,62 @@
+{
+  "substance_id": "fish-oil",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Fish Oil",
+  "short_description": "Marine oil carrier product whose total oil weight (e.g., 1,000 mg fish oil) is NOT equivalent to active EPA + DHA content (~300 mg in standard non-concentrated oils).",
+  "aliases": [
+    "Fish oil softgels",
+    "Liquid fish oil",
+    "Marine fish oil concentrate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Product mass vs. active EPA and DHA",
+      "text": "Fish oil is a mixed marine lipid matrix—typically triacylglycerols (TG) in unrefined oil, or ethyl esters (EE) / re-esterified triacylglycerols (rTG) in concentrates—rather than pure omega-3 fatty acids. {ref:nih-ods-omega3} {ref:alijani-2025-omega3-bioavailability} A non-concentrated 1,000 mg fish oil capsule classically provides only ~300 mg combined EPA + DHA (~180 mg EPA and ~120 mg DHA), whereas molecularly distilled concentrates deliver 500 to 850+ mg EPA + DHA per 1,000 mg oil. {ref:nih-ods-omega3} Logging 1,000 mg of fish oil as 1,000 mg of omega-3s therefore overestimates active EPA+DHA intake by up to threefold; prefer tracking active EPA + DHA under the parent Omega-3 Fatty Acids entry. {ref:nih-ods-omega3} {ref:pubchem-epa} {ref:pubchem-dha}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Formulations, absorption and oxidative stability",
+      "text": "Natural fish oil is predominantly in TG form, concentrated fish oils are commonly EE or rTG, and absorption is substantially higher when consumed with a fat-containing meal (especially for EE forms). {ref:dyerberg-2010-omega3-bioavailability} {ref:alijani-2025-omega3-bioavailability} Because polyunsaturated EPA and DHA oxidize readily, commercial fish oil supplements vary widely in peroxide, anisidine, and total oxidation (TOTOX) values: market studies found GOED limit exceedances in 13% of unflavored and up to 68% of flavored U.S. oils (noting flavorings can interfere with p-AV assays) and variable oxidative compliance in UAE and Polish retail samples, whereas 20 unflavored French products complied. {ref:hands-2024-omega3-rancidity} {ref:pasini-2022-french-omega3} {ref:jairoun-2020-uae-fishoil} {ref:piasecka-lenartowicz-2026-polish-omega3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Evidence summary in general and athletic populations",
+      "text": "Health and performance outcomes depend on actual absorbed EPA and DHA dose rather than total oil weight. In the UK Biobank cohort (n = 415,737), habitual fish oil supplement use—lacking product composition or dose data—was associated with higher risk of new atrial fibrillation and stroke among CVD-free adults, but lower adverse progression among adults with established CVD. {ref:chen-2024-ukbiobank-fishoil} For detailed RCT syntheses across cardiovascular endpoints, exercise recovery/DOMS, and older-adult lower-body strength vs null lean-mass findings, see the parent Omega-3 Fatty Acids entry. {ref:abdelhamid-2020-cochrane-omega3} {ref:jager-2025-issn-omega3} {ref:cornish-2022-omega3-older-muscle}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Side effects, allergies and high-dose cautions",
+      "text": "Common mild side effects include fishy aftertaste, eructation, nausea, and loose stools; fish-allergic individuals should exercise caution. {ref:nih-ods-omega3} At higher active EPA+DHA intakes (>1–4 g/day), RCT meta-analyses demonstrate a dose-dependent increase in atrial fibrillation risk, and high-dose purified EPA raises relative bleeding risk alongside caution with anticoagulants/antiplatelets. {ref:gencer-2021-afib-meta} {ref:javaid-2024-omega3-bleeding} {ref:nih-ods-omega3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Legal caps and sporting rules",
+      "text": "Under US 21 CFR 184.1472, menhaden fish oil food fortification is GRAS only up to 3.0 g/person/day combined EPA + DHA; EFSA considers supplemental combined EPA + DHA up to 5 g/day not to raise adult safety concerns. {ref:us-fda-21cfr184-1472} {ref:efsa-2012-omega3-ul} Fish oil is not listed on the WADA 2026 Prohibited List or prohibited by GNBF 2026 rules, though athletes remain responsible for batch contamination risks. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "sodium-bicarbonate",
+  "status": "published",
+  "types": [
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "beta-alanine"
+  ],
+  "external_ids": {
+    "pubchem_cid": "516892"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ],
+    "basis": {
+      "kind": "substance",
+      "target": "Sodium bicarbonate (NaHCO3)",
+      "note": "Track total NaHCO3 salt mass (g or mg), while accounting for its ~27.37% elemental sodium content (~5.75 g sodium in a 21 g / 0.3 g/kg dose for a 70 kg adult) and large GI-tolerability differences across uncoated powder/capsules, enteric-coated capsules, and carbohydrate-hydrogel mini-tablets."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral sodium bicarbonate is not prohibited on the 2026 WADA Prohibited List or Monitoring Program. Note that WADA Method M2 restricts intravenous infusions/injections exceeding 100 mL per 12-hour period unless medically justified, and athletes remain strictly liable for commercial supplement contamination.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral sodium bicarbonate is not prohibited under the GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain responsible for contamination-free product sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    }
+  ]
+}

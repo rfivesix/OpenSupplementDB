@@ -1,0 +1,21 @@
+{
+  "id": "woessner-2016-mouthwash-strength",
+  "type": "randomized_trial",
+  "title": "A stepwise reduction in plasma and salivary nitrite with increasing strengths of mouthwash following a dietary nitrate load",
+  "authors": [
+    "Mary Woessner",
+    "James M. Smoliga",
+    "Brendan Tarzia",
+    "Thomas Stabler",
+    "Mitch Van Bruggen",
+    "Jason D. Allen"
+  ],
+  "year": 2016,
+  "url": "https://doi.org/10.1016/j.niox.2016.01.002",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1016/j.niox.2016.01.002",
+  "journal": "Nitric Oxide",
+  "pmid": "26778277"
+}

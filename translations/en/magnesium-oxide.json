@@ -1,0 +1,61 @@
+{
+  "substance_id": "magnesium-oxide",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Magnesium Oxide",
+  "short_description": "An inorganic magnesium salt with high elemental density (~60.3% Mg) but poor solubility, lower fractional absorption, and stronger osmotic laxative effects.",
+  "aliases": [
+    "Magnesia",
+    "MgO"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "High elemental density vs. low solubility",
+      "text": "Magnesium oxide (MgO; MW 40.305) contains ~60.30% elemental magnesium by mass—roughly four to five times more elemental Mg per gram of compound than citrate or bisglycinate—allowing small tablet sizes. {ref:pubchem-magnesium-oxide} {ref:pubchem-magnesium} However, MgO is virtually insoluble in pure water and only ~43% soluble in simulated peak gastric acid, creating major discrepancies between capsule elemental content and absorbed magnesium. See parent Magnesium entry for full systemic evidence. {ref:lindberg-1990-magnesium-solubility} {ref:nih-ods-magnesium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Limited absorption and acid dependence",
+      "text": "In direct human testing following a 25 mmol load, urinary magnesium increment with magnesium oxide was drastically lower than with magnesium citrate (0–4 h: 0.006 vs 0.22 mg/mg creatinine, p < 0.05). {ref:lindberg-1990-magnesium-solubility} In a 60-day RCT (300 mg/day elemental Mg), magnesium oxide did not significantly increase urinary, serum, or salivary magnesium compared with placebo, and a 2021 systematic review confirmed lower bioavailability of inorganic magnesium oxide relative to organic salts (especially in low stomach acid or older/deficient populations). {ref:walker-2003-magnesium-bioavailability} {ref:pardo-2021-magnesium-systematic}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Studied effects and clinical uses",
+      "text": "Because poorly absorbed MgO retains water intraluminally, it is frequently used clinically as an antacid or short-term osmotic laxative rather than preferred for rapid tissue magnesium repletion. {ref:nih-ods-magnesium} While systemic meta-analyses of blood pressure and cramps include MgO arms alongside organic salts, Cochrane pooling showed no overall benefit for idiopathic muscle cramps. {ref:argeros-2025-magnesium-bp} {ref:garrison-2020-cochrane-cramps}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Gastrointestinal intolerance and systemic limits",
+      "text": "High unabsorbed intraluminal Mg2+ causes osmotic diarrhea, bloating, and abdominal cramping more frequently per absorbed milligram than chelated or citrate salts; EFSA/SCF (250 mg/day) and US IOM (350 mg/day) supplemental ULs apply equally to MgO. {ref:scf-2001-magnesium-ul} {ref:iom-1997-mg-dri} Avoid unsupervised use in moderate-to-severe renal impairment due to hypermagnesemia risk, and space from bisphosphonates, tetracyclines, and fluoroquinolones. {ref:nih-ods-magnesium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules",
+      "text": "Oral magnesium oxide is not listed on the WADA 2026 Prohibited List or prohibited by GNBF 2026 rules; standard contamination caution applies. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

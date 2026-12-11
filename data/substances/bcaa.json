@@ -1,0 +1,78 @@
+{
+  "id": "bcaa",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "related_ids": [
+    "eaa"
+  ],
+  "external_ids": {
+    "pubchem_l_leucine_cid": "6106",
+    "pubchem_l_isoleucine_cid": "6306",
+    "pubchem_l_valine_cid": "6287"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ],
+    "basis": {
+      "kind": "compound_with_ratio",
+      "target": "Total active BCAAs (L-leucine + L-isoleucine + L-valine)",
+      "note": "Log active BCAA weight (g or mg), not total flavored scoop mass. Commercial blends vary by L-leucine:L-isoleucine:L-valine ratio (2:1:1 is 50%/25%/25%; 4:1:1 is 66.7%/16.7%/16.7%; 8:1:1 is 80%/10%/10%) and often contain sweeteners, acidulants, electrolytes, or non-BCAA amino acids; evaluate BCAA use alongside total daily protein intake."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Branched-chain amino acids (L-leucine, L-isoleucine, L-valine) are not named on the 2026 WADA Prohibited List or Monitoring Program; athletes remain strictly liable for prohibited contaminants in commercial products.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Branched-chain amino acids are not prohibited under the GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain responsible for contamination-free product sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-1924-2006-bcaa",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Following EFSA's 2010 Article 13(1) opinion (concluding no cause-and-effect relationship was established), EU health claims for BCAAs covering muscle growth/maintenance, post-exercise recovery, perceived exertion, cognition, or immune health are non-authorised under Regulation (EC) No 1924/2006 and omitted from Regulation (EU) 432/2012. Sale as a food supplement remains permitted.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2010-bcaa-claims",
+        "eu-432-2012-food-claims",
+        "eu-1924-2006-health-claims"
+      ]
+    }
+  ]
+}

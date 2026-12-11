@@ -1,0 +1,24 @@
+{
+  "id": "chung-2016-calcium-cvd",
+  "type": "meta_analysis",
+  "title": "Calcium Intake and Cardiovascular Disease Risk",
+  "authors": [
+    "Mei Chung",
+    "Alice M. Tang",
+    "Zhuxuan Fu",
+    "Ding Ding Wang",
+    "Sydne Jennifer Newberry"
+  ],
+  "year": 2016,
+  "url": "https://doi.org/10.7326/M16-1165",
+  "access_status": "restricted",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.7326/M16-1165",
+  "journal": "Annals of Internal Medicine",
+  "pmid": "27776363",
+  "related_source_ids": [
+    "chung-2017-correction"
+  ],
+  "funding": "National Osteoporosis Foundation."
+}

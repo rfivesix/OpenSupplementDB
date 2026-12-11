@@ -123,6 +123,34 @@
               "unit"
             ]
           }
+        },
+        "basis": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "target",
+            "note"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "substance",
+                "active_ingredient",
+                "elemental",
+                "product_mass",
+                "compound_with_ratio"
+              ]
+            },
+            "target": {
+              "type": "string",
+              "minLength": 1
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
         }
       }
     },
@@ -290,6 +318,103 @@
             "enum": [
               "daily"
             ]
+          },
+          "basis": {
+            "enum": [
+              "substance",
+              "active_ingredient",
+              "elemental"
+            ]
+          },
+          "schedule": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "daily",
+                  "weekdays",
+                  "interval",
+                  "as_needed"
+                ]
+              },
+              "interval_days": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "weekdays": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 7
+                }
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "weekdays"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "weekdays"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "interval"
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "interval_days"
+                  ]
+                }
+              }
+            ]
+          },
+          "applicability": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "adult_only": {
+                "type": "boolean"
+              },
+              "requires_body_weight": {
+                "type": "boolean"
+              },
+              "min_weight_kg": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "max_weight_kg": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "requires_individual_assessment": {
+                "type": "boolean"
+              }
+            }
           },
           "jurisdictions": {
             "type": "array",

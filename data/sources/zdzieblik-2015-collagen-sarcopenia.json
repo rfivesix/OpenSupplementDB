@@ -1,0 +1,25 @@
+{
+  "id": "zdzieblik-2015-collagen-sarcopenia",
+  "type": "randomized_trial",
+  "title": "Collagen peptide supplementation in combination with resistance training improves body composition and increases muscle strength in elderly sarcopenic men: a randomised controlled trial",
+  "authors": [
+    "Denise Zdzieblik",
+    "Steffen Oesser",
+    "Manfred W. Baumstark",
+    "Albert Gollhofer",
+    "Daniel König"
+  ],
+  "year": 2015,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594048/",
+  "access_status": "open",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.1017/S0007114515002810",
+  "journal": "British Journal of Nutrition",
+  "pmid": "26353786",
+  "related_source_ids": [
+    "zdzieblik-2025-corrigendum",
+    "phillips-2016-zdzieblik-critique"
+  ],
+  "conflicts_of_interest": "2025 Corrigendum added Gelita AG sample/compensation support and S. Oesser patent disclosure."
+}

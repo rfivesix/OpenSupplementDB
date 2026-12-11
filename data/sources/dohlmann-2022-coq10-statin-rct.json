@@ -1,0 +1,27 @@
+{
+  "id": "dohlmann-2022-coq10-statin-rct",
+  "type": "randomized_trial",
+  "title": "Coenzyme Q10 Supplementation in Statin Treated Patients: A Double-Blinded Randomized Placebo-Controlled Trial",
+  "authors": [
+    "Tine L. Dohlmann",
+    "Anja B. Kuhlman",
+    "Thomas Morville",
+    "Maria Dahl",
+    "Magnus Asping",
+    "Patrick Orlando",
+    "Sonia Silvestri",
+    "Luca Tiano",
+    "Jørn W. Helge",
+    "Flemming Dela",
+    "Steen Larsen"
+  ],
+  "year": 2022,
+  "url": "https://doi.org/10.3390/antiox11091698",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.3390/antiox11091698",
+  "journal": "Antioxidants",
+  "pmid": "36139772",
+  "conflicts_of_interest": "Pharma Nord supplied capsules."
+}

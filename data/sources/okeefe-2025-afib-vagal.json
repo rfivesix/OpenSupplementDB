@@ -1,0 +1,25 @@
+{
+  "id": "okeefe-2025-afib-vagal",
+  "type": "meta_analysis",
+  "title": "Omega-3 and Risk of atrial fibrillation: Vagally-mediated double-edged sword",
+  "authors": [
+    "Evan L. O'Keefe",
+    "James H. O'Keefe",
+    "Hussam Abuissa",
+    "Mark Metzinger",
+    "Ellen Murray",
+    "Grant Franco",
+    "Carl J. Lavie",
+    "William S. Harris"
+  ],
+  "year": 2025,
+  "journal": "Progress in Cardiovascular Diseases",
+  "doi": "10.1016/j.pcad.2024.11.003",
+  "url": "https://doi.org/10.1016/j.pcad.2024.11.003",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "39617283",
+  "funding": "NHLBI/NIH.",
+  "conflicts_of_interest": "W.S. Harris holds stock in OmegaQuant Analytics (reported in broader disclosures)."
+}

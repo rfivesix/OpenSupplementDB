@@ -1,0 +1,81 @@
+{
+  "substance_id": "calcium",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Calcium",
+  "short_description": "Essential structural mineral tracked strictly as elemental calcium (mg Ca), distinguishing acid-dependent carbonate (~40%) from acid-independent citrate (~21%), with bone-targeted vs. community null fracture limits and stone/CVD caveats.",
+  "aliases": [
+    "Elemental calcium",
+    "Ca",
+    "Calcium carbonate",
+    "Calcium citrate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Elemental calcium density, salt forms, and divided dosing",
+      "text": "Calcium (PubChem CID 5460341; atomic weight 40.08 g/mol) forms skeletal hydroxyapatite and mediates neuromuscular excitation, vascular tone, and intracellular signaling. {ref:pubchem-calcium} {ref:nih-ods-calcium} Supplements provide vastly different elemental Ca mass fractions: calcium carbonate is ~40.0% elemental Ca (practically insoluble without gastric acid and best taken WITH meals), whereas commercial calcium citrate tetrahydrate is ~21.1% elemental Ca (dissolves independently of stomach acid). {ref:pubchem-calcium-carbonate} {ref:pubchem-calcium-citrate-tetrahydrate} {ref:recker-1985-calcium-achlorhydria} Meta-analysis of 15 bioavailability trials (n = 184) found ~20–27% higher absorption from citrate than carbonate, and clinical trials confirm citrate's advantage in achlorhydria, older adults, chronic fasting PPI users, and bariatric surgery patients (note meal-fed dietary Ca absorption remained intact in short-term PPI users). {ref:sakhaee-1999-citrate-carbonate-meta} {ref:oconnell-2005-ppi-calcium} {ref:hansen-2010-ppi-calcium} {ref:hany-2025-bariatric-calcium} Active intestinal transport saturates quickly, so divided supplemental doses of <=500 mg elemental Ca absorb better than 1,000 mg single boluses. {ref:nih-ods-calcium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Institutionalized/athletic stress-fracture context vs. community-dwelling null fracture data",
+      "text": "Calcium + vitamin D substantially lowered hip (-43%) and nonvertebral (-32%) fractures in frail, institutionalized French elderly women (n = 3,270) with severe baseline deficiency. {ref:chapuy-1992-elderly-hip-fracture} In physically active populations at high bone-stress risk, 2,000 mg/day elemental Ca + 800 IU D3 cut stress-fracture incidence by 20–21% in female U.S. Navy recruits (n = 5,201), and ensuring adequate calcium (~1,000–1,500 mg/day total) is a supportive pillar in REDs/low-energy-availability bone-stress injury care alongside restoring energy balance. {ref:lappe-2008-navy-stress-fractures} {ref:mountjoy-2023-ioc-reds} Conversely, in general community-dwelling older adults without osteoporosis or deficiency, routine supplementation yields only ~0.6–1.8% non-progressive BMD increases and NO consistent fracture protection: the 36,282-woman WHI trial showed null ITT hip fracture reduction, low-RoB trial pooling and a 33-trial community meta-analysis (n = 51,145) found no fracture benefit, and USPSTF recommends AGAINST routine primary-prevention supplementation in community-dwelling older women (while noting Yao 2019 positive pooling relied heavily on institutionalized cohorts). {ref:jackson-2006-whi-cad} {ref:tai-2015-calcium-bmd-meta} {ref:bolland-2015-calcium-fracture-sr} {ref:zhao-2017-community-fracture-meta} {ref:uspstf-2018-fracture-statement} {ref:yao-2019-vitd-calcium-fracture}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Dietary reference intakes, upper limits, and diet-first tracking",
+      "text": "US IOM sets adult RDAs at 1,000 mg/day (men 19–70 y and women 19–50 y) and 1,200 mg/day (women 51+ y and men 71+ y) with ULs from ALL diet + supplement sources of 2,500 mg/day (19–50 y) and 2,000 mg/day (51+ y); EFSA sets PRIs of 1,000 mg/day (18–24 y) and 950 mg/day (>=25 y) with an adult UL of 2,500 mg/day. {ref:iom-2011-calcium-vitd-dri} {ref:efsa-2015-calcium-drv} {ref:efsa-2012-calcium-ul} Because supplements only make sense to fill a verified dietary shortfall and carry stone/interaction risks when overshooting requirements, automatic dosage suggestions remain inactive. {ref:nih-ods-calcium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Kidney stones (dietary protective vs. supplemental hazard) and cardiovascular debate",
+      "text": "High DIETARY calcium protects against calcium oxalate kidney stones by binding dietary oxalate in the gut (HPFS/NHS RR 0.65–0.66), whereas bolus SUPPLEMENTAL calcium taken apart from meals INCREASES stone risk (NHS I RR 1.20; WHI HR 1.17). {ref:curhan-1993-diet-calcium-stones} {ref:curhan-1997-supp-calcium-stones} {ref:taylor-curhan-2013-stones} {ref:jackson-2006-whi-cad} A long-running scientific controversy also surrounds supplemental calcium and cardiovascular risk: reanalyses by Bolland et al. (2010–2011) and Myung et al. (2021, RR 1.15) reported higher myocardial infarction/CVD signals with calcium pills (potentially linked to post-bolus ionized calcium spikes), whereas NOF/ASPC reviews (Chung 2016 + 2017 correction clarifying WHI calcium-naive vs. user subgroups) and a 2023 meta-analysis of 12 RCTs (Sim 2023) found NO statistically significant MI, stroke, or mortality increase within established ULs. {ref:bolland-2010-calcium-mi} {ref:bolland-2011-whi-cvd} {ref:myung-2021-calcium-cvd-meta} {ref:chung-2016-calcium-cvd} {ref:chung-2017-correction} {ref:kopecky-2016-nof-aspc-guideline} {ref:sim-2023-calcium-cvd-meta} Dietary calcium should therefore be prioritized over unnecessary high-dose pills, and high-dose carbonate can also cause constipation/bloating or milk-alkali syndrome in excess. {ref:nih-ods-calcium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Mineral competition and medication spacing",
+      "text": "Supplemental calcium impairs absorption of multiple essential nutrients and medicines: (1) heme and non-heme iron absorption drops 50–60% at 165–600 mg Ca (separate iron and calcium by >=2 hours); (2) calcium carbonate impairs levothyroxine absorption (separate by >=4 hours); (3) fluoroquinolone and tetracycline antibiotics form poorly absorbed chelates (separate antibiotics >=2 hours before or 4–6 hours after calcium); (4) oral bisphosphonates and dolutegravir require strict separation; (5) thiazide diuretics reduce urinary calcium excretion and raise hypercalcemia/milk-alkali risk; and (6) chronic PPIs reduce fasting calcium carbonate dissolution (favor citrate or meal-timed dosing). {ref:hallberg-1991-calcium-iron} {ref:singh-2000-calcium-levothyroxine} {ref:walden-2021-cation-antibiotics} {ref:curhan-2024-thiazide-hypercalcemia} {ref:oconnell-2005-ppi-calcium} {ref:nih-ods-calcium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Cardiovascular secondary endpoints, conflicts, and paywalls",
+      "text": "Cardiovascular events in major calcium RCTs were adjudicated secondary outcomes rather than primary trial endpoints, WHI compliance and personal supplement overlap complicated ITT interpretation, and conflicting consensus reviews carry differing funding/advisory ties (NOF funding in Chung/Kopecky; dairy/pharma disclosures noted in Bolland/Tang analyses). {ref:chung-2016-calcium-cvd} {ref:bolland-2015-calcium-fracture-sr} Several paywalled articles (IOM 2011, Chapuy 1992, WHI 2006, Lappe 2008, Chung 2016, Sim 2023) and blocked NIH ODS endpoints were verified via PubMed abstracts and search summaries. {ref:nih-ods-calcium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health claims and sporting rules",
+      "text": "Oral calcium is not listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules; IV infusions >100 mL per 12 hours fall under WADA Method M2.2, and strict liability applies to commercial supplement contamination. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} EU Regulation 432/2012 authorizes 8 Article 13(1) claims (blood clotting, energy metabolism, muscle function, neurotransmission, digestive enzymes, cell division, normal bones and teeth) plus an Article 14(1)(b) child bone-development claim alongside EFSA's 2,500 mg/day UL. {ref:eu-432-2012-food-claims} {ref:efsa-2012-calcium-ul}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

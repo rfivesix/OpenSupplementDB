@@ -1,0 +1,81 @@
+{
+  "id": "vitamin-k2",
+  "status": "published",
+  "types": [
+    "nutrient",
+    "dietary_supplement"
+  ],
+  "classification_tags": [
+    "vitamin"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "parent_id": "vitamin-k",
+  "related_ids": [
+    "vitamin-k",
+    "vitamin-k1",
+    "coenzyme-q10"
+  ],
+  "external_ids": {
+    "pubchem_mk4_cid": "5282367",
+    "pubchem_mk7_cid": "5287554"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mcg"
+    ],
+    "basis": {
+      "kind": "active_ingredient",
+      "target": "Menaquinones (Vitamin K2: MK-4 or MK-7)",
+      "note": "Always note whether your product supplies MK-4 (short half-life; studied in osteoporosis mostly at pharmacological 45,000 mcg [45 mg]/day) or MK-7 (long ~3-day half-life; studied at 90–360 mcg/day). CRITICAL: Due to prolonged serum accumulation, even 10–45 mcg/day of MK-7 significantly disrupts INR in warfarin/acenocoumarol/phenprocoumon patients."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral vitamin K2 menaquinones (MK-4 and MK-7) are not named on the 2026 WADA Prohibited List or Monitoring Program; athletes remain strictly liable for commercial supplement contaminants.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral vitamin K2 is not prohibited under GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain responsible for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-432-2012-vitk2",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "conditional",
+      "conditions": "Menaquinones share the umbrella EU Regulation 432/2012 vitamin K claims (normal blood clotting and normal bones), whereas vascular calcification or arterial stiffness claims are NOT authorized, and EFSA 2017 concluded evidence was insufficient to set separate menaquinone DRVs.",
+      "effective_date": "2012-12-14",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-432-2012-food-claims",
+        "efsa-2009-vitk-claims",
+        "efsa-2017-vitk-drv"
+      ]
+    }
+  ]
+}

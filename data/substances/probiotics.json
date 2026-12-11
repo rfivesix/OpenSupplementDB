@@ -1,0 +1,82 @@
+{
+  "id": "probiotics",
+  "status": "published",
+  "types": [
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "unit"
+    ],
+    "basis": {
+      "kind": "product_mass",
+      "target": "Strain-specific probiotic product serving (verify strain ID and CFU at expiry)",
+      "note": "CRITICAL: Probiotics are a category of distinct live microorganisms, NOT one interchangeable substance. Clinical efficacy and safety depend strictly on the exact genus, species, and strain designation (for example, Lacticaseibacillus rhamnosus GG or Saccharomyces boulardii CNCM I-745) and viable colony-forming units (CFU) guaranteed through the end of shelf life rather than at manufacture."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral probiotic microorganisms are not named on the 2026 WADA Prohibited List or Monitoring Program; athletes remain strictly liable for commercial supplement contamination.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral probiotics are not prohibited under GNBF 2026 rules incorporating the WADA/NADA Prohibited List; athletes remain strictly liable for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-probiotic-claims-and-qps",
+      "domain": "law",
+      "authority": "European Commission & EFSA",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Under Regulation (EC) No 1924/2006, using the standalone term 'probiotic' on foods or supplements is treated EU-wide as an unauthorized implied health claim unless accompanied by a specific authorized claim (currently limited to live yogurt starter cultures improving lactose digestion under Regulation (EU) No 432/2012), although select Member States maintain national flora-balance guidance. Separately, EFSA's QPS list assesses taxonomic safety only, and EMA PRAC (2017) mandated contraindications for Saccharomyces boulardii in critically ill, immunocompromised, or central-venous-catheter patients.",
+      "effective_date": "2017-03-01",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "eu-1924-2006-health-claims",
+        "eu-432-2012-food-claims",
+        "efsa-biohaz-2026-qps",
+        "eu-ema-sboulardii-prac-2017"
+      ]
+    },
+    {
+      "id": "us-fda-preterm-probiotics",
+      "domain": "medical_approval",
+      "authority": "U.S. Food and Drug Administration",
+      "jurisdiction": "United States",
+      "status": "restricted",
+      "conditions": "Lawfully sold OTC for general consumer dietary supplementation under DSHEA, but NO probiotic is FDA-approved as a drug or biologic for infants; in 2023 FDA issued an explicit safety warning and Warning Letters against administering unapproved probiotic supplements to hospitalized preterm infants following fatal infant sepsis.",
+      "effective_date": "2023-09-29",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "us-fda-2023-preterm-probiotics"
+      ]
+    }
+  ]
+}

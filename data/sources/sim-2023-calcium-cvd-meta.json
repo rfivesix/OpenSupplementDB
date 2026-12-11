@@ -1,0 +1,31 @@
+{
+  "id": "sim-2023-calcium-cvd-meta",
+  "type": "meta_analysis",
+  "title": "Association Between Calcium Supplementation and the Risk of Cardiovascular Disease and Stroke: A Systematic Review and Meta-Analysis",
+  "authors": [
+    "Ming Gin Sim",
+    "Yao Neng Teo",
+    "Yao Hao Teo",
+    "Nicholas L. Syn",
+    "Tony Y.W. Li",
+    "Leonard L.L. Yeo",
+    "William K.F. Kong",
+    "Benjamin Y.Q. Tan",
+    "James W. Yip",
+    "Raymond C.C. Wong",
+    "Kian Keong Poh",
+    "Tiong-Cheng Yeo",
+    "Vijay Kumar Sharma",
+    "Ping Chai",
+    "Mark Y. Chan",
+    "Ching-Hui Sia"
+  ],
+  "year": 2023,
+  "url": "https://doi.org/10.1016/j.hlc.2023.07.008",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1016/j.hlc.2023.07.008",
+  "journal": "Heart, Lung and Circulation",
+  "pmid": "37743221"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "blancquaert-2019-magnesium-bioavailability",
+  "type": "randomized_trial",
+  "title": "Predicting and Testing Bioavailability of Magnesium Supplements",
+  "authors": [
+    "Laura Blancquaert",
+    "Chris Vervaet",
+    "Wim Derave"
+  ],
+  "year": 2019,
+  "journal": "Nutrients",
+  "doi": "10.3390/nu11071663",
+  "url": "https://doi.org/10.3390/nu11071663",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "31330811",
+  "funding": "Funded by Oystershell Laboratories.",
+  "conflicts_of_interest": "Products supplied by funder; authors state funder had no role in analysis.",
+  "related_source_ids": [
+    "blancquaert-2019-peer-review"
+  ]
+}

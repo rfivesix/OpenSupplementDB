@@ -1,0 +1,88 @@
+{
+  "substance_id": "eaa",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "EAA (Essential Amino Acids)",
+  "short_description": "A free-form blend of all nine dietary essential amino acids—distinguished from incomplete BCAAs and excluded whole protein powders—whose added benefit depends heavily on total daily protein intake.",
+  "aliases": [
+    "Essential amino acids",
+    "Free-form EAA"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "All nine essential amino acids, variable ratios, and scoop vs. active EAA mass",
+      "text": "Free-form EAA supplements combine all nine dietary essential amino acids—L-histidine, L-isoleucine, L-leucine, L-lysine, L-methionine, L-phenylalanine, L-threonine, L-tryptophan, and L-valine—meaning the three BCAAs are a strict subset of EAAs. {ref:pubchem-l-histidine} {ref:pubchem-l-isoleucine} {ref:pubchem-l-leucine} {ref:pubchem-l-lysine} {ref:pubchem-l-methionine} {ref:pubchem-l-phenylalanine} {ref:pubchem-l-threonine} {ref:pubchem-l-tryptophan} {ref:pubchem-l-valine} Unlike whole-food protein or protein powders (explicitly excluded from this catalog), crystalline EAAs require no digestion and produce faster, higher peak peripheral amino-acid concentrations per gram. {ref:ferrando-2023-issn-eaa} {ref:church-2020-eaa-mps-compendium} Commercial formulations have NO universal stoichiometry: some mirror muscle or whey EAA proportions (~15–20% leucine), whereas leucine-enriched formulas for aging or clinical populations reach ~35–40% leucine; furthermore, commercial scoops commonly add conditionally essential/non-essential amino acids (glutamine, taurine, citrulline), electrolytes, sweeteners, or amino-acid salts, so users should track only summed active 9-EAA weight rather than total scoop or 'total amino acid' mass. {ref:ferrando-2023-issn-eaa}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Why complete EAAs outperform isolated BCAAs for muscle protein synthesis",
+      "text": "Pooled human stable-isotope tracer studies show that both peak peripheral EAA concentration (EAACmax, R^2 = 0.524) and total EAA rise directly drive postprandial muscle fractional synthetic rate and whole-body protein synthesis without needing exogenous non-essential amino acids. {ref:church-2020-eaa-mps-compendium} {ref:ferrando-2023-issn-eaa} Because all nine building blocks are present simultaneously, full EAAs avoid the substrate exhaustion seen with isolated BCAAs and triggered higher 90-minute post-exercise mTORC1/S6K1 and 4E-BP1 phosphorylation than isolated BCAAs or leucine alone in resistance-trained volunteers (n = 8). {ref:wolfe-2017-bcaa-mps} {ref:moberg-2016-leucine-bcaa-eaa} However, excessive free leucine enrichment inside an EAA mixture can still disrupt branched-chain kinetics, reducing plasma isoleucine (-16%) and intracellular KMV/KIV keto-acids in healthy older adults (n = 11). {ref:knezek-2026-leucine-eaa-older}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Evidence relative to total protein intake, energy deficit, and older adults",
+      "text": "The practical need for supplemental free-form EAAs hinges on background protein adequacy. Across 49 resistance-training RCTs (n = 1,863), supplemental protein benefits plateaued near ~1.62 g/kg/day of total daily protein; when adults already reach adequate daily protein across meals, longitudinal evidence demonstrating superior hypertrophy or performance from free-form EAA supplements in young resistance-trained athletes remains limited—a gap explicitly acknowledged by the 2023 ISSN Position Stand. {ref:morton-2018-protein-meta} {ref:ferrando-2023-issn-eaa} Specific contexts show stronger rationale: (1) severe energy deficit (-30% calories for 5 days, n = 19), where 0.3 g/kg vs. 0.1 g/kg free EAA improved whole-body net protein balance by suppressing breakdown even though mixed-MPS did not differ, and EAA-enriched whey (48 g EAA total) preserved MPS where carbohydrate did not; {ref:gwin-2021-high-vs-standard-eaa} {ref:gwin-2025-whey-eaa-underfed} and (2) older adults with anabolic resistance, whose IAAO-derived leucine requirement (78.5 mg/kg/day) more than doubles existing adult recommendations, and where 11 g/day free EAA plus resistance training over 12 weeks (n = 96 older women) improved muscle mass and senior fitness outcomes more than exercise or EAA alone. {ref:szwiega-2021-leucine-req-older} {ref:jeong-2026-re-eaa-older-women}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts and why automatic dosing is omitted",
+      "text": "Acute tracer studies stimulate MPS from ~1.5–3 g free EAA upward to an acute ~15–18 g plateau at rest, while older-adult and caloric-deficit trials have tested 5.5 g twice daily (11 g/day) up to 0.1–0.3 g/kg (~8–24 g). {ref:ferrando-2023-issn-eaa} {ref:jeong-2026-re-eaa-older-women} {ref:gwin-2021-high-vs-standard-eaa} Because EAA blends vary arbitrarily across manufacturers, lack established chronic supplementation guidelines for healthy athletes meeting ~1.6 g/kg/day total protein, and remain unreviewed clinically and legally, automatic dosage recommendations are omitted. {ref:ferrando-2023-issn-eaa} {ref:morton-2018-protein-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Metabolic contraindications (MSUD, PKU), upper-intake limits, and GI tolerance",
+      "text": "Because free-form EAAs contain L-leucine, L-isoleucine, and L-valine as well as L-phenylalanine, they are STRICTLY CONTRAINDICATED in Maple Syrup Urine Disease (MSUD) and Phenylketonuria (PKU). {ref:amaral-2022-msud-pathophysiology} {ref:xu-2020-msud-brain-bcaa} Safety of concentrated free-form EAA supplementation in impaired renal function, hepatic encephalopathy, or pregnancy/childhood has not been established. {ref:ferrando-2023-issn-eaa} In acute dose-escalation testing in young men (n = 5), blood ammonia rose above normal beyond ~500 mg/kg/day L-leucine (~35 g/day leucine), high-dose oral free amino-acid trials report gastrointestinal upset (nausea/diarrhea), and circulating BCAAs remain observational risk markers for insulin resistance whose causal role is unsettled in Mendelian randomization analyses. {ref:elango-2012-leucine-ul} {ref:aamann-2026-cochrane-bcaa-he} {ref:ramzan-2022-bcaa-t2d-meta} {ref:mosley-2024-bcaa-t2d-mr} {ref:zhou-2026-bcaa-catabolism-mr}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Amino-acid imbalance and nutrient context",
+      "text": "Unbalanced leucine fortification within an EAA mixture suppresses isoleucine and valine transamination and lowers circulating isoleucine, underscoring why arbitrary single-amino-acid mega-dosing inside EAA blends can alter amino-acid availability. {ref:knezek-2026-leucine-eaa-older} Large neutral amino acids can also compete for transport across gut and blood-brain barriers (notably with levodopa in Parkinson therapy, warranting timing coordination with prescribers).",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence limitations and patent/industry conflicts",
+      "text": "The foundational ISSN EAA Position Stand and pooled tracer studies rely heavily on acute 3–5 hour stable-isotope MPS kinetics and short-term energy-deficit cohorts, and several key authors (including R.R. Wolfe and A.A. Ferrando) hold U.S. patents on free EAA formulations and equity in commercial amino-acid companies (Essential Blends LLC, The Amino Company). {ref:ferrando-2023-issn-eaa} {ref:church-2020-eaa-mps-compendium} {ref:gwin-2021-high-vs-standard-eaa} Long-term RCTs comparing free-form EAAs against protein-matched whole foods in resistance-trained adults remain scarce. {ref:ferrando-2023-issn-eaa} {ref:morton-2020-protein-correction}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Legal and sporting rules",
+      "text": "Free-form essential amino acids are not listed on the WADA 2026 Prohibited List or Monitoring Program and are permitted under GNBF 2026 rules, subject to strict liability for commercial supplement contamination. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the European Union, specific muscle/recovery Article 13(1) claims submitted for the BCAA subset were non-authorised following EFSA's 2010 review, while general protein claims under Regulation (EU) No 432/2012 apply only where statutory protein-content conditions are met under Regulation (EC) No 1924/2006. {ref:efsa-2010-bcaa-claims} {ref:eu-432-2012-food-claims} {ref:eu-1924-2006-health-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

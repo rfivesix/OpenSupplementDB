@@ -1,0 +1,25 @@
+{
+  "id": "aamann-2026-cochrane-bcaa-he",
+  "type": "meta_analysis",
+  "title": "Branched-chain amino acids for people with cirrhosis and hepatic encephalopathy",
+  "authors": [
+    "Luise Aamann",
+    "Neha Deshpande",
+    "Gitte Dam",
+    "Iñigo Les",
+    "Giulio Marchesini",
+    "Mette Borre",
+    "Niels Kristian Aagaard",
+    "Hendrik Vilstrup",
+    "Lise Lotte Gluud"
+  ],
+  "year": 2026,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12809873/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1002/14651858.CD001939.pub5",
+  "journal": "Cochrane Database of Systematic Reviews",
+  "pmid": "41542879",
+  "conflicts_of_interest": "8/9 authors report no COI; one co-author was an investigator on an included trial."
+}

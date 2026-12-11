@@ -1,0 +1,20 @@
+{
+  "id": "taylor-2015-coq10-confirmed-myalgia",
+  "type": "randomized_trial",
+  "title": "A randomized trial of coenzyme Q10 in patients with confirmed Statin Myopathy",
+  "authors": [
+    "Beth A. Taylor",
+    "Lindsay Lorson",
+    "C. Michael White",
+    "Paul D. Thompson"
+  ],
+  "year": 2015,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4298455/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1016/j.atherosclerosis.2014.12.016",
+  "journal": "Atherosclerosis",
+  "pmid": "25545331",
+  "funding": "NIH NCCIH."
+}

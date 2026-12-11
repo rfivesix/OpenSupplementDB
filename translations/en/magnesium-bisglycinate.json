@@ -1,0 +1,62 @@
+{
+  "substance_id": "magnesium-bisglycinate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Magnesium Bisglycinate",
+  "short_description": "An amino-acid chelate of magnesium with two glycine molecules (~10–14% elemental magnesium), often marketed for gastrointestinal tolerability, sometimes buffered with magnesium oxide.",
+  "aliases": [
+    "Magnesium glycinate",
+    "Magnesium diglycinate",
+    "Magnesium amino acid chelate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Chelate structure and buffered-blend caveat",
+      "text": "Anhydrous magnesium bisglycinate (C4H8MgN2O4; MW 172.42) theoretically provides 14.10% elemental magnesium (commonly ~10–14% in commercial hydrates/complexes), meaning 1,000 mg of pure chelate supplies roughly 100–141 mg elemental magnesium. {ref:pubchem-magnesium-bisglycinate} Consumers must inspect labels carefully because some 'buffered' commercial magnesium bisglycinate powders add magnesium oxide to boost elemental magnesium concentration per capsule, reintroducing poorly soluble MgO. See parent Magnesium entry for systemic outcomes. {ref:blancquaert-2019-magnesium-bioavailability} {ref:nih-ods-magnesium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Bioavailability and GI tolerability",
+      "text": "Organic amino-acid chelates such as magnesium bisglycinate and citrate demonstrate superior solubility and 60-day 24-hour urinary recovery compared with magnesium oxide (p = 0.033 vs MgO in healthy adults at 300 mg/day elemental Mg), though citrate produced the highest serum/salivary rise in that single trial. {ref:walker-2003-magnesium-bioavailability} Systematic review data indicate organic/chelated magnesium forms tend to be better absorbed and cause fewer osmotic laxative symptoms at moderate doses, though product-by-product dissolution varies substantially. {ref:pardo-2021-magnesium-systematic} {ref:blancquaert-2019-magnesium-bioavailability}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Sleep and performance claims vs. evidence",
+      "text": "Although magnesium bisglycinate is widely promoted for sleep or relaxation due to its glycine ligand, a 2026 systematic review of 15 RCTs and earlier older-adult meta-analyses found inconsistent sleep outcomes with low-to-very-low GRADE certainty—insufficient to establish superior sleep efficacy over other magnesium forms. {ref:lopresti-2026-magnesium-sleep} {ref:mah-pitre-2021-magnesium-sleep} Systemic magnesium supplementation also did not reduce nocturnal muscle cramps in Cochrane pooling. {ref:garrison-2020-cochrane-cramps}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Upper limits, renal caution and interactions",
+      "text": "All supplemental elemental magnesium from bisglycinate counts toward the EU supplemental UL (250 mg/day) and US IOM supplemental UL (350 mg/day), especially if a commercial product is buffered with magnesium oxide. {ref:scf-2001-magnesium-ul} {ref:iom-1997-mg-dri} Renal impairment contraindications and absorption-spacing interactions with tetracyclines, fluoroquinolones, and oral bisphosphonates still apply. {ref:nih-ods-magnesium}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules",
+      "text": "Oral magnesium bisglycinate is not listed on the WADA 2026 Prohibited List or prohibited by GNBF 2026 rules; athletes remain responsible for batch purity. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

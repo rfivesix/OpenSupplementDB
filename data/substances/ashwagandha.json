@@ -1,0 +1,102 @@
+{
+  "id": "ashwagandha",
+  "status": "published",
+  "types": [
+    "dietary_supplement"
+  ],
+  "classification_tags": [
+    "botanical"
+  ],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "external_ids": {
+    "pubchem_withaferin_a_cid": "265237",
+    "pubchem_withanolide_a_cid": "11294368",
+    "pubchem_withanone_cid": "21679027",
+    "pubchem_withanolide_d_cid": "161671"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg",
+      "g"
+    ],
+    "basis": {
+      "kind": "product_mass",
+      "target": "Total ashwagandha root powder or extract product mass",
+      "note": "Important: raw root powder mass is NOT equivalent to standardized extract mass, and extracts differ by plant part and assay. Root-only extracts (for example, KSM-66 standardized to >=5% withanolides) and root+leaf extracts (for example, Sensoril >=10% or Shoden >=35% withanolide glycosides) deliver markedly different withanolide and withaferin A exposures per mg; also record the product plant part and standardization."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Ashwagandha (Withania somnifera) and its withanolides are not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, botanical supplements can contain prohibited contaminants or adulterants, and athletes remain strictly liable under anti-doping rules.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Ashwagandha is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes remain strictly responsible for using uncontaminated products.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "dk-ashwagandha-ban",
+      "domain": "law",
+      "authority": "Danish Veterinary and Food Administration (Fødevarestyrelsen)",
+      "jurisdiction": "Denmark",
+      "status": "prohibited",
+      "conditions": "Following a 2020 DTU Food Institute risk assessment (concluding no safe lower limit could be established given thyroid, reproductive, immune, and neurological signals), Denmark prohibited marketing food supplements, teas, beverages, and food products containing Withania somnifera.",
+      "effective_date": "2023-04-01",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "dk-fvst-ashwagandha-ban",
+        "dtu-2020-withania-risk-assessment"
+      ]
+    },
+    {
+      "id": "de-bfr-ashwagandha-advisory",
+      "domain": "law",
+      "authority": "German Federal Institute for Risk Assessment (BfR)",
+      "jurisdiction": "Germany",
+      "status": "conditional",
+      "conditions": "Available in food supplements, but BfR (Communication No 039/2024) concludes safety thresholds cannot be derived, advertised claims remain unproven, advises against intake by children, pregnant/breastfeeding individuals, and people with current or past liver disease, and recommends general adult restraint.",
+      "effective_date": "2024-09-10",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "de-bfr-2024-ashwagandha"
+      ]
+    },
+    {
+      "id": "fr-anses-ashwagandha-advisory",
+      "domain": "law",
+      "authority": "ANSES",
+      "jurisdiction": "France",
+      "status": "conditional",
+      "conditions": "Not totally prohibited, but ANSES (Opinion 2021-SA-0077) concludes safe intake levels cannot be established and advises against use by pregnant or breastfeeding women, minors (<18 years), and people with thyroid, hepatic, or cardiac disorders, hyperandrogenism, or concurrent CNS depressants.",
+      "effective_date": "2024-04-01",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "fr-anses-2024-ashwagandha"
+      ]
+    }
+  ]
+}

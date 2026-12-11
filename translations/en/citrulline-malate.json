@@ -1,0 +1,63 @@
+{
+  "substance_id": "citrulline-malate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Citrulline Malate",
+  "short_description": "A salt or physical mixture of L-citrulline and malic acid (often labeled 2:1 or 1:1) whose true L-citrulline content depends on stoichiometry and manufacturing quality.",
+  "aliases": [
+    "L-Citrulline malate",
+    "Citrulline DL-malate",
+    "CM 2:1",
+    "CM 1:1"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Formulation, stoichiometry and assay discrepancies",
+      "text": "Citrulline malate combines L-citrulline (MW 175.19) with malic acid (usually racemic DL-malic acid, MW 134.09; 1:1 salt complex C10H19N3O8, MW 309.27). {ref:pubchem-citrulline-malate} {ref:pubchem-l-citrulline} {ref:pubchem-malic-acid} Because of malate mass, product weight is never pure L-citrulline: an exact 1:1 molar salt is 56.6% L-citrulline, a 1:1 weight blend is 50.0%, and a 2:1 weight blend is 66.7% L-citrulline. {ref:pubchem-l-citrulline} {ref:pubchem-malic-acid} Critically, a 400 MHz NMR assay of five UK commercial supplements labeled '2:1' found molar ratios ranging from 1.11:1 to 1.92:1—four of five fell below a 2:1 molar ratio, with one matching ~1:1 rather than 2:1. {ref:chappell-2018-cm-gvt-nmr} See the parent L-Citrulline entry for the broader physiological synthesis. {ref:gough-2021-cm-critical-review}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Does malate add independent ergogenic benefit?",
+      "text": "Whether co-ingested malate provides independent TCA-cycle ATP generation during human exercise remains unproven because controlled studies directly comparing equimolar pure L-citrulline against citrulline malate are scarce. {ref:gough-2021-cm-critical-review} {ref:wang-2026-cm-three-level} Most sports trials have administered commercial CM powders (predominantly 8 g, roughly equivalent to ~4.2–5.3 g L-citrulline depending on true ratio), leaving it unresolved whether any acute effect stems from citrulline alone, malate, or both. {ref:chappell-2018-cm-gvt-nmr} {ref:wang-2026-cm-three-level}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Studied exercise and vascular effects",
+      "text": "Acute 6–8 g CM 40–60 minutes pre-exercise yielded small average increases in repetitions to failure (+3 ± 5 reps across 8 RCTs) and an overall effect size of Hedges' g = 0.16 (95% CI 0.05 to 0.27; low GRADE certainty) across 30 RCTs, while pooled maximal strength/power, RPE, chronic training protocols, and German Volume Training reps (using assayed 1.11:1 CM) were statistically non-significant. {ref:varvik-2021-cm-reps} {ref:wang-2026-cm-three-level} {ref:aguiar-2022-cm-strength} {ref:chappell-2018-cm-gvt-nmr} Likewise, 6 g and 12 g CM raised plasma citrulline/arginine dose-dependently in healthy young males without improving brachial artery flow-mediated dilation. {ref:grannes-2026-cm-fmd-pd}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Tolerability, acidity and blood pressure cautions",
+      "text": "Acute 6–12 g CM is typically well tolerated gastrointestinal-wise compared with oral L-arginine, though the tart malic acid taste creates sourness and potential dental-enamel acidity in frequent unbuffered solutions. {ref:gough-2021-cm-critical-review} As a citrulline donor, CM augments post-exercise hypotension in hypertensive cohorts (6 acute RCTs: -9.02 mmHg SBP at 0–60 min), creating additive hypotension risks with antihypertensives, nitrates, or PDE5 inhibitors; extreme exertion stacked with 10 g CM and multiple other supplements appeared in a 2026 rhabdomyolysis case report. {ref:xiao-2026-citrulline-peh} {ref:chowaniec-2026-rhabdomyolysis-case}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU claim refusals and sporting rules",
+      "text": "EFSA NDA rejected Biocodex Article 13(5) applications claiming citrulline malate accelerated recovery from muscle fatigue in 2012 and 2014, and Commission Regulation (EU) 2015/1041 formally refused those food health claims. {ref:efsa-2012-citrulline-malate-claim} {ref:efsa-2014-citrulline-malate-claim} {ref:eu-2015-1041-citrulline-malate-refusal} Citrulline malate is not listed on WADA 2026 or prohibited by GNBF 2026, subject to athlete strict liability for supplement contamination. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

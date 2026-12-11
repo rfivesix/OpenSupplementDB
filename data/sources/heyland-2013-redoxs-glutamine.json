@@ -1,0 +1,25 @@
+{
+  "id": "heyland-2013-redoxs-glutamine",
+  "type": "randomized_trial",
+  "title": "A Randomized Trial of Glutamine and Antioxidants in Critically Ill Patients",
+  "authors": [
+    "Daren Heyland",
+    "John Muscedere",
+    "Paul E. Wischmeyer",
+    "Deborah Cook",
+    "Gwynne Jones",
+    "Martin Albert",
+    "Gunnar Elke",
+    "Mette M. Berger",
+    "Andrew G. Day"
+  ],
+  "year": 2013,
+  "url": "https://doi.org/10.1056/NEJMoa1212722",
+  "access_status": "open",
+  "publication_status": "corrected",
+  "last_checked": "2026-12-11",
+  "doi": "10.1056/NEJMoa1212722",
+  "journal": "New England Journal of Medicine",
+  "pmid": "23594003",
+  "funding": "CIHR."
+}

@@ -1,0 +1,61 @@
+{
+  "substance_id": "vitamin-d2",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin D2 (Ergocalciferol)",
+  "short_description": "The plant/fungal-derived form of vitamin D (1 mcg = 40 IU), compatible with vegan diets, producing smaller average total serum 25(OH)D increases than Vitamin D3.",
+  "aliases": [
+    "Ergocalciferol",
+    "D2"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is and unit equivalence",
+      "text": "Ergocalciferol (Vitamin D2; C28H44O; MW 396.6; 1 mcg = 40 IU) is synthesized by UV irradiation of fungal/yeast ergosterol and provides a non-animal vitamin D source alongside lichen-derived D3. {ref:pubchem-ergocalciferol} {ref:nih-ods-vitamin-d} Notice that due to a slightly higher molecular weight (+3.1%), equal mcg/IU doses of D2 supply ~3% fewer molecules than D3, and D2 supplements can appear as ergocalciferol capsules or UV-treated mushroom powders. See parent Vitamin D entry for full clinical outcomes. {ref:vandenheuvel-2024-d2-vs-d3} {ref:nih-ods-vitamin-d}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "25(OH)D2 kinetics and lower total 25(OH)D rise vs. D3",
+      "text": "Ergocalciferol raises circulating 25(OH)D2 but tends to produce smaller total 25(OH)D increments than equal IU doses of D3—particularly in intermittent bolus regimens and in lean adults on daily dosing (-10.39 nmol/L total 25(OH)D difference vs D3 in 12 LC-MS/MS comparisons, partly reflecting reciprocal 25(OH)D3 decline; first author disclosed employment by a D2-mushroom supplier). {ref:tripkovic-2012-d2-vs-d3} {ref:balachandar-2021-d2-vs-d3} {ref:vandenheuvel-2024-d2-vs-d3} Note that some older immunoassays under-detect 25(OH)D2 relative to LC-MS/MS. {ref:vandenheuvel-2024-d2-vs-d3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Studied effects in trials",
+      "text": "Because D2 is a precursor to active 1,25(OH)2D2, it treats overt nutritional rickets/deficiency, though in a qualitative systematic review of athlete trials, both studies administering D2 failed to improve strength (whereas two D3 trials showed improvements). {ref:chiang-2017-vitd-athletes} {ref:nih-ods-vitamin-d}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Upper limits and interactions",
+      "text": "Ergocalciferol contributes equally on an IU/mcg basis toward the 100 mcg (4,000 IU)/day adult Tolerable Upper Intake Level for total vitamin D intake, carrying the same hypercalcemia, granulomatous-disease, thiazide, steroid, and fat-malabsorption interaction considerations as Vitamin D3. {ref:efsa-2023-vitd-ul} {ref:nih-ods-vitamin-d}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and EU status",
+      "text": "Vitamin D2 is not listed on the WADA 2026 Prohibited List or prohibited by GNBF 2026 rules, and shares the EU nutrient claim framework under Regulation (EU) 432/2012. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} {ref:eu-432-2012-food-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

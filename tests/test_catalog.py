@@ -133,6 +133,30 @@ class CatalogTest(unittest.TestCase):
         recommendation["jurisdictions"] = ["DE"]
         write_json(path, substance)
         load_catalog(self.root)
+        recommendation["schedule"] = {"kind": "interval", "interval_days": 1}
+        write_json(path, substance)
+        with self.assertRaisesRegex(CatalogError, "interval_days >= 2"):
+            load_catalog(self.root)
+        recommendation["schedule"] = {"kind": "interval", "interval_days": 2}
+        recommendation["applicability"] = {"min_weight_kg": 90, "max_weight_kg": 80}
+        write_json(path, substance)
+        with self.assertRaisesRegex(CatalogError, "min_weight_kg exceeds max_weight_kg"):
+            load_catalog(self.root)
+        recommendation["applicability"] = {
+            "adult_only": True,
+            "requires_body_weight": True,
+            "min_weight_kg": 30,
+            "max_weight_kg": 250,
+            "requires_individual_assessment": False,
+        }
+        recommendation["basis"] = "substance"
+        substance["tracking"]["basis"] = {
+            "kind": "substance",
+            "target": "Example",
+            "note": "Track pure example mass.",
+        }
+        write_json(path, substance)
+        load_catalog(self.root)
 
     def test_source_unknown_year_is_preserved_and_invalid_year_rejected(self):
         self.populate()
@@ -589,6 +613,207 @@ class RepositoryCatalogTest(unittest.TestCase):
             self.assertIn(("vigen-2013-va-cohort", "vigen-2014-correction-exclusions"), src_rels)
             self.assertIn(("borst-2014-route-cv", "borst-2014-peer-review"), src_rels)
             self.assertIn(("glaser-2026-pellets-retracted", "glaser-2026-pellets-retraction"), src_rels)
+
+    def test_live_catalog_expansion_entries_forms_and_fail_closed_recommendations(self):
+        expected_new = [
+            "beta-alanine",
+            "l-citrulline",
+            "citrulline-malate",
+            "omega-3-fatty-acids",
+            "fish-oil",
+            "magnesium",
+            "magnesium-citrate",
+            "magnesium-bisglycinate",
+            "magnesium-oxide",
+            "vitamin-d",
+            "vitamin-d3",
+            "vitamin-d2",
+        ]
+        catalog = load_catalog(ROOT)
+        substances = {item["id"]: item for item in catalog["substance"]}
+        self.assertGreaterEqual(len(substances), 19)
+        for sid in expected_new:
+            self.assertIn(sid, substances)
+            rec = substances[sid]
+            self.assertEqual(rec["status"], "published")
+            self.assertTrue(rec["tracking"]["enabled"])
+            self.assertIn("basis", rec["tracking"])
+            for tmpl in rec.get("recommendations", []):
+                self.assertEqual(tmpl["clinical_review"]["status"], "unreviewed")
+                self.assertEqual(tmpl["legal_review"]["status"], "unreviewed")
+                self.assertEqual(tmpl["jurisdictions"], [])
+
+        # Form relationships and tracking distinctions
+        self.assertEqual(substances["citrulline-malate"]["parent_id"], "l-citrulline")
+        self.assertEqual(substances["citrulline-malate"]["tracking"]["basis"]["kind"], "compound_with_ratio")
+        self.assertEqual(substances["omega-3-fatty-acids"]["tracking"]["basis"]["kind"], "active_ingredient")
+        self.assertEqual(substances["fish-oil"]["parent_id"], "omega-3-fatty-acids")
+        self.assertEqual(substances["fish-oil"]["tracking"]["basis"]["kind"], "product_mass")
+        for form in ("magnesium-citrate", "magnesium-bisglycinate", "magnesium-oxide"):
+            self.assertEqual(substances[form]["parent_id"], "magnesium")
+            self.assertEqual(substances[form]["tracking"]["basis"]["kind"], "elemental")
+        for form in ("vitamin-d3", "vitamin-d2"):
+            self.assertEqual(substances[form]["parent_id"], "vitamin-d")
+            self.assertEqual(substances[form]["tracking"]["units"], ["mcg", "iu"])
+
+        output = self.temp_build_dir()
+        manifest = build_catalog(
+            ROOT, output, "test-expansion", "https://example.org/releases/test-expansion"
+        )
+        self.assertEqual(manifest["substance_count"], len(substances))
+        with sqlite3.connect(output / "opensupplementdb.sqlite") as db:
+            self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+            for sid in expected_new:
+                tr_row = db.execute(
+                    "SELECT status, record_json FROM translations WHERE substance_id = ? AND language = 'en'",
+                    (sid,),
+                ).fetchone()
+                self.assertIsNotNone(tr_row, sid)
+                self.assertEqual(tr_row[0], "ai_generated_source")
+                tr_record = json.loads(tr_row[1])
+                self.assertIsNone(tr_record["reviewed_by"])
+                self.assertIsNone(tr_record["reviewed_at"])
+                for sec in tr_record["sections"]:
+                    self.assertIsNone(sec["last_reviewed"])
+                unresolved = db.execute(
+                    """
+                    SELECT ss.section_id, ss.source_id
+                    FROM section_sources ss
+                    LEFT JOIN sources s ON s.id = ss.source_id
+                    WHERE ss.substance_id = ? AND s.id IS NULL
+                    """,
+                    (sid,),
+                ).fetchall()
+                self.assertEqual(unresolved, [])
+
+    def test_live_catalog_batch2_entries_and_basis(self):
+        expected_batch2 = {
+            "ashwagandha": ("product_mass", ["mg", "g"]),
+            "bcaa": ("compound_with_ratio", ["g", "mg"]),
+            "eaa": ("compound_with_ratio", ["g", "mg"]),
+            "dietary-nitrate": ("active_ingredient", ["mg"]),
+            "sodium-bicarbonate": ("substance", ["g", "mg"]),
+            "zinc": ("elemental", ["mg"]),
+            "taurine": ("substance", ["mg", "g"]),
+        }
+        catalog = load_catalog(ROOT)
+        substances = {item["id"]: item for item in catalog["substance"]}
+        self.assertGreaterEqual(len(substances), 26)
+        for sid, (basis_kind, units) in expected_batch2.items():
+            self.assertIn(sid, substances)
+            rec = substances[sid]
+            self.assertEqual(rec["status"], "published")
+            self.assertTrue(rec["tracking"]["enabled"])
+            self.assertEqual(rec["tracking"]["units"], units)
+            self.assertEqual(rec["tracking"]["basis"]["kind"], basis_kind)
+            self.assertEqual(rec.get("recommendations", []), [])
+
+        # Excluded protein powder classes must not be present.
+        for forbidden in ("whey-protein", "vegan-protein", "protein-powder", "protein-blend"):
+            self.assertNotIn(forbidden, substances)
+
+        self.assertEqual(substances["bcaa"]["related_ids"], ["eaa"])
+        self.assertEqual(substances["eaa"]["related_ids"], ["bcaa"])
+
+        output = self.temp_build_dir()
+        manifest = build_catalog(
+            ROOT, output, "test-batch2", "https://example.org/releases/test-batch2"
+        )
+        self.assertEqual(manifest["substance_count"], len(substances))
+        with sqlite3.connect(output / "opensupplementdb.sqlite") as db:
+            self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+            for sid in expected_batch2:
+                tr_row = db.execute(
+                    "SELECT status, record_json FROM translations WHERE substance_id = ? AND language = 'en'",
+                    (sid,),
+                ).fetchone()
+                self.assertIsNotNone(tr_row, sid)
+                self.assertEqual(tr_row[0], "ai_generated_source")
+                tr_record = json.loads(tr_row[1])
+                self.assertIsNone(tr_record["reviewed_by"])
+                self.assertIsNone(tr_record["reviewed_at"])
+                for sec in tr_record["sections"]:
+                    self.assertIsNone(sec["last_reviewed"])
+                unresolved = db.execute(
+                    """
+                    SELECT ss.section_id, ss.source_id
+                    FROM section_sources ss
+                    LEFT JOIN sources s ON s.id = ss.source_id
+                    WHERE ss.substance_id = ? AND s.id IS NULL
+                    """,
+                    (sid,),
+                ).fetchall()
+                self.assertEqual(unresolved, [])
+
+    def test_live_catalog_batch3_entries_and_basis(self):
+        expected_batch3 = {
+            "vitamin-b12": ("substance", ["mcg"]),
+            "vitamin-c": ("substance", ["mg"]),
+            "vitamin-k": ("substance", ["mcg"]),
+            "vitamin-k1": ("active_ingredient", ["mcg"]),
+            "vitamin-k2": ("active_ingredient", ["mcg"]),
+            "iron": ("elemental", ["mg"]),
+            "calcium": ("elemental", ["mg"]),
+            "l-glutamine": ("substance", ["g", "mg"]),
+            "l-carnitine": ("compound_with_ratio", ["mg", "g"]),
+            "l-arginine": ("substance", ["g", "mg"]),
+            "collagen": ("product_mass", ["g", "mg"]),
+            "coenzyme-q10": ("substance", ["mg"]),
+            "melatonin": ("substance", ["mg", "mcg"]),
+            "probiotics": ("product_mass", ["unit"]),
+        }
+        catalog = load_catalog(ROOT)
+        substances = {item["id"]: item for item in catalog["substance"]}
+        self.assertEqual(len(substances), 40)
+        for sid, (basis_kind, units) in expected_batch3.items():
+            self.assertIn(sid, substances)
+            rec = substances[sid]
+            self.assertEqual(rec["status"], "published")
+            self.assertTrue(rec["tracking"]["enabled"])
+            self.assertEqual(rec["tracking"]["units"], units)
+            self.assertEqual(rec["tracking"]["basis"]["kind"], basis_kind)
+            self.assertEqual(rec.get("recommendations", []), [])
+
+        for forbidden in ("whey-protein", "vegan-protein", "protein-powder", "protein-blend"):
+            self.assertNotIn(forbidden, substances)
+
+        self.assertEqual(substances["vitamin-k1"]["parent_id"], "vitamin-k")
+        self.assertEqual(substances["vitamin-k2"]["parent_id"], "vitamin-k")
+        self.assertIn("l-arginine", substances["l-citrulline"]["related_ids"])
+        self.assertIn("l-citrulline", substances["l-arginine"]["related_ids"])
+
+        output = self.temp_build_dir()
+        manifest = build_catalog(
+            ROOT, output, "test-batch3", "https://example.org/releases/test-batch3"
+        )
+        self.assertEqual(manifest["substance_count"], 40)
+        with sqlite3.connect(output / "opensupplementdb.sqlite") as db:
+            self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+            for sid in expected_batch3:
+                tr_row = db.execute(
+                    "SELECT status, record_json FROM translations WHERE substance_id = ? AND language = 'en'",
+                    (sid,),
+                ).fetchone()
+                self.assertIsNotNone(tr_row, sid)
+                self.assertEqual(tr_row[0], "ai_generated_source")
+                tr_record = json.loads(tr_row[1])
+                self.assertIsNone(tr_record["reviewed_by"])
+                self.assertIsNone(tr_record["reviewed_at"])
+                for sec in tr_record["sections"]:
+                    self.assertIsNone(sec["last_reviewed"])
+                unresolved = db.execute(
+                    """
+                    SELECT ss.section_id, ss.source_id
+                    FROM section_sources ss
+                    LEFT JOIN sources s ON s.id = ss.source_id
+                    WHERE ss.substance_id = ? AND s.id IS NULL
+                    """,
+                    (sid,),
+                ).fetchall()
+                self.assertEqual(unresolved, [])
 
     def temp_build_dir(self):
         temp = tempfile.TemporaryDirectory()

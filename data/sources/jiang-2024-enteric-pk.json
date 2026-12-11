@@ -1,0 +1,28 @@
+{
+  "id": "jiang-2024-enteric-pk",
+  "type": "randomized_trial",
+  "title": "Effects of Enteric-Coated Formulation of Sodium Bicarbonate on Bicarbonate Absorption and Gastrointestinal Discomfort",
+  "authors": [
+    "Fang-Lin Jiang",
+    "Dong-Ho Jeong",
+    "Seon-Ho Eom",
+    "Hae-Moon Lee",
+    "Bong-Jin Cha",
+    "Ju-Seong Park",
+    "RyoonKyoung Kwon",
+    "Jeong-Yeon Nam",
+    "Hyun-Seon Yu",
+    "Su-Hak Heo",
+    "Chul-Hyun Kim",
+    "Keon-Hyoung Song"
+  ],
+  "year": 2024,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10933797/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.3390/nu16050744",
+  "journal": "Nutrients",
+  "pmid": "38474872",
+  "conflicts_of_interest": "Two authors employed by Jinyang Pharm. Co., Ltd."
+}

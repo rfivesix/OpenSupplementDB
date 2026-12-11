@@ -1,0 +1,77 @@
+{
+  "id": "citrulline-malate",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "parent_id": "l-citrulline",
+  "related_ids": [
+    "l-citrulline"
+  ],
+  "external_ids": {
+    "pubchem_cid": "162762"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "g",
+      "mg"
+    ],
+    "basis": {
+      "kind": "compound_with_ratio",
+      "target": "Citrulline malate compound/blend",
+      "note": "Log total citrulline malate powder weight separately from pure L-citrulline. A 1:1 molar salt is 56.6% L-citrulline and a 2:1 w/w blend is 66.7% L-citrulline, and laboratory NMR assays showed some commercial '2:1' powders contain less citrulline than labeled."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Citrulline malate is not named on the 2026 WADA Prohibited List or Monitoring Program; nonetheless, commercial supplements can contain prohibited contaminants, and athletes remain strictly liable under anti-doping rules.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Citrulline malate is not prohibited under the GNBF 2026 rules, which incorporate the current WADA/NADA Prohibited List; athletes are responsible for using products free of prohibited contaminants and declaring compliant status.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claim-refusal-2015-1041",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Following EFSA NDA opinions in 2012 and 2014, health claims for citrulline-malate and faster recovery from muscle fatigue after exercise were formally refused authorization under Regulation (EU) 2015/1041. This addresses authorized food claims rather than general supplement availability.",
+      "effective_date": "2015-07-21",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2012-citrulline-malate-claim",
+        "efsa-2014-citrulline-malate-claim",
+        "eu-2015-1041-citrulline-malate-refusal"
+      ]
+    }
+  ]
+}

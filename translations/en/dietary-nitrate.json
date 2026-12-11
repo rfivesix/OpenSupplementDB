@@ -1,0 +1,89 @@
+{
+  "substance_id": "dietary-nitrate",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Dietary Nitrate",
+  "short_description": "Inorganic nitrate ion (NO3-) reduced via oral commensal bacteria to nitrite and nitric oxide; requires tracking standardized NO3- mass (mg or mmol) rather than raw beetroot product weight.",
+  "aliases": [
+    "Inorganic nitrate",
+    "NO3-",
+    "Beetroot nitrate"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Active nitrate ion vs. highly variable beetroot products",
+      "text": "Dietary inorganic nitrate (NO3-, PubChem CID 943; molecular weight 62.005 g/mol, so 1 mmol NO3- equals ~62 mg) is consumed mainly via leafy greens, concentrated beetroot juice shots, or standardized nitrate salts such as sodium nitrate (~72.95% NO3-) and potassium nitrate (~61.33% NO3-). {ref:pubchem-nitrate} {ref:pubchem-sodium-nitrate} {ref:pubchem-potassium-nitrate} {ref:efsa-2008-nitrate-adi} Raw beetroot powder or unstandardized juice weight CANNOT serve as a proxy for active NO3-: HPLC testing of 45 commercial beetroot lots across 24 products revealed a ~50-fold range in nitrate per serving and a 30 +/- 26% lot-to-lot coefficient of variation (only 5 of 24 reliably delivered >=5 mmol [~310 mg] NO3-), while another 50-supplement survey found a maximum daily dose of just 169 mg NO3- and non-concentrated juice lost nitrate rapidly when stored at 20 C. {ref:gallardo-2019-beetroot-variability} {ref:brzezinska-rojek-2023-beetroot-supplements} {ref:bescos-2023-beetroot-storage}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "The enterosalivary nitrate-nitrite-nitric oxide pathway",
+      "text": "After ingestion, absorbed dietary nitrate enters the circulation, is actively concentrated by salivary glands, and is reduced by anaerobic oral commensal bacteria on the dorsal tongue to nitrite (NO2-), which is then swallowed and further reduced to bioactive nitric oxide (NO) in acidic gastric juice and hypoxic/contracting tissues. {ref:shannon-2022-nitrate-consensus} {ref:blot-2021-mouthwash-review} Unlike L-citrulline (which fuels oxygen-dependent NOS enzymes), the NO3- -> NO2- -> NO pathway operates oxygen-independently during intense exercise, modestly lowering submaximal oxygen cost, improving mitochondrial/contractile efficiency, and enhancing vasodilation. {ref:senefeld-2020-nitrate-meta} {ref:coggan-2021-nitrate-power}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Exercise performance by task, sex, and training status",
+      "text": "Across an 80-trial meta-analysis of crossover RCTs, dietary nitrate produced a small overall ergogenic effect (d = 0.174, 95% CI 0.120–0.229), which vanished in well-trained endurance athletes (VO2max >=65 mL/kg/min, d = 0.021, p = 0.745) and was statistically non-significant in small female-only studies (n = 6, d = 0.116, p = 0.347). {ref:senefeld-2020-nitrate-meta} A 2025 umbrella review of 20 meta-analyses (180 primary studies, 2,672 participants) confirmed small-to-moderate benefits for time-to-exhaustion (SMD 0.33), total distance (SMD 0.42), muscular endurance (SMD 0.48), and peak power output (SMD 0.25), while time-trial and several intermittent endpoints were non-significant and most included reviews scored low or critically low on AMSTAR-2. {ref:poon-2025-nitrate-umbrella} In strength and power, an IPD meta-analysis (19 crossover trials, n = 268) reported a ~5% improvement in non-fatigued muscle power (g = 0.45), and a 2026 three-level resistance-exercise meta-analysis (21 crossover trials, n = 271) found improved repetition capacity (g = 0.642) but NO improvement in maximal strength (g = 0.069) or movement velocity, alongside mixed explosive-sprint results (6/10 null). {ref:coggan-2021-nitrate-power} {ref:lin-2026-nitrate-resistance} {ref:tan-2022-nitrate-explosive} {ref:anderson-2022-nitrate-strength}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts, timing, and ADI gap",
+      "text": "The 2022 modified-Delphi expert consensus noted that acute sports trials most commonly test ~8–16 mmol (~496–992 mg NO3-) or ~4–16 mmol/day (~248–992 mg/day) multi-day protocols, timed ~2–4 hours prior to exercise so plasma nitrite peaks during effort, preferably using nitrate-rich vegetables/concentrated beetroot juice rather than unverified supplements. {ref:shannon-2022-nitrate-consensus} {ref:poon-2025-nitrate-umbrella} Notably, acute ergogenic intakes (~372–992 mg) exceed EFSA's Acceptable Daily Intake of 3.7 mg/kg body weight/day (~259 mg/day for a 70 kg adult), and because chronic safety above the ADI, female dosing, and elite-athlete null effects remain unresolved without human clinical/legal review, automatic dosing is inactive. {ref:efsa-2008-nitrate-adi} {ref:efsa-2017-nitrate-reeval} {ref:shannon-2022-nitrate-consensus}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Gastrointestinal tolerance, beeturia, hypotension, and methemoglobin/nitrosamine cautions",
+      "text": "Beetroot preparations commonly cause harmless pink-to-red urine or stool discoloration (beeturia, caused by betalain pigments rather than nitrate) in ~10–14% of people, alongside occasional mild GI discomfort from high-volume juice shots. {ref:shannon-2022-nitrate-consensus} Concentrated nitrate acutely reduces blood pressure, posing lightheadedness or hypotensive risk in individuals with low baseline blood pressure or blood-pressure therapy. {ref:kapil-2013-mouthwash-bp} Because nitrite oxidizes hemoglobin to methemoglobin and can form N-nitroso compounds in vivo under certain conditions—and because acute sports doses surpass EFSA's 3.7 mg/kg/day ADI—chronic high-dose nitrate-salt supplementation lacks long-term safety confirmation, particularly using concentrated sodium/potassium nitrate salts (excessive unintentional overdose carries severe methemoglobinemia risk). {ref:efsa-2008-nitrate-adi} {ref:efsa-2017-nitrate-reeval} {ref:shannon-2022-nitrate-consensus}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Antiseptic mouthwash blunting and vasodilator drug cautions",
+      "text": "Clinical crossover trials prove that antibacterial mouthwashes (especially chlorhexidine or cetylpyridinium chloride) eliminate oral nitrate-reducing bacteria, severely blunting or abolishing salivary and plasma nitrite increases and removing nitric-oxide-mediated blood-pressure reductions; avoid antiseptic mouthwash or tongue scraping immediately before/after nitrate ingestion. {ref:govoni-2008-mouthwash-nitrite} {ref:kapil-2013-mouthwash-bp} {ref:woessner-2016-mouthwash-strength} {ref:blot-2021-mouthwash-review} Pharmacologically, combining potent vasodilatory nitric-oxide donors with phosphodiesterase-5 (PDE5) inhibitors (e.g., sildenafil, tadalafil) or antihypertensive medications risks additive hypotension (medical organic nitrates + PDE5 inhibitors are strictly contraindicated).",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence certainty, expert conflicts, and publication caveats",
+      "text": "Most systematic reviews in the 2025 umbrella synthesis scored low or critically low on AMSTAR-2; women represent <15% of participants across power and endurance syntheses; and several 2022 Delphi consensus panelists disclosed commercial beetroot-juice donations or food-industry funding. {ref:poon-2025-nitrate-umbrella} {ref:senefeld-2020-nitrate-meta} {ref:shannon-2022-nitrate-consensus} In the strength literature, a 2022 systematic review was followed by a published manuscript clarification letter in 2023. {ref:anderson-2022-nitrate-strength} {ref:martin-olmedo-2023-nitrate-clarification} Paywalled publisher articles (Anderson 2022, Martin-Olmedo 2023, Govoni 2008, Woessner 2016) were verified via PubMed abstracts and CrossRef metadata.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Legal status, ADI, and sporting rules",
+      "text": "Oral dietary nitrate and beetroot products are not listed on the WADA 2026 Prohibited List or Monitoring Program and are permitted under GNBF 2026 rules, subject to strict athlete liability for multi-ingredient supplement contamination. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In EU food safety law, EFSA established a nitrate ADI of 3.7 mg/kg body weight/day (0–3.7 mg/kg bw/day, reaffirmed 2017 for food additives E 251 sodium nitrate and E 252 potassium nitrate), meaning acute ~6–16 mmol ergogenic regimens exceed chronic ADI guidance. {ref:efsa-2008-nitrate-adi} {ref:efsa-2017-nitrate-reeval}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "substance_id": "l-citrulline",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "L-Citrulline",
+  "short_description": "A non-protein alpha-amino acid intermediate in the urea cycle that raises plasma L-arginine and is studied for blood pressure and modest high-intensity exercise outcomes.",
+  "aliases": [
+    "Citrulline",
+    "L-citrulline (free form)"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is and relation to citrulline malate",
+      "text": "L-Citrulline ((2S)-2-amino-5-(carbamoylamino)pentanoic acid; C6H13N3O3; MW 175.19) is a non-essential, non-proteogenic amino acid naturally enriched in watermelon (Citrullus lanatus) and formed endogenously in enterocytes and the urea cycle. {ref:pubchem-l-citrulline} {ref:gonzalez-2020-citrulline-review} Pure free-form L-citrulline must be tracked separately from citrulline malate mixtures or salts (commonly sold as '2:1' or '1:1' ratios with malic acid), because malic acid accounts for roughly 28% to 50% of powder mass and commercial '2:1' products often fail to match labeled stoichiometry. {ref:pubchem-citrulline-malate} {ref:chappell-2018-cm-gvt-nmr} {ref:gough-2021-cm-critical-review}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Pharmacokinetics and nitric oxide pathway",
+      "text": "Unlike oral L-arginine—which undergoes extensive presystemic gut and hepatic arginase catabolism—oral L-citrulline largely bypasses hepatic extraction and is converted in the kidneys via argininosuccinate synthase and lyase back into L-arginine, the substrate for endothelial nitric oxide synthase (eNOS). {ref:gonzalez-2020-citrulline-review} In a 2026 pharmacokinetic/pharmacodynamic crossover trial (n = 12 healthy young males), 6 g and 12 g citrulline malate dose-dependently increased serum citrulline (504.7 vs 881.9 µM), L-arginine (70.2 vs 101.8 µM), and arginine/ADMA ratios (p < 0.001), yet failed to enhance brachial artery flow-mediated dilation at 60 or 120 minutes (p = 0.315), pointing to a vascular ceiling effect in healthy young adults. {ref:grannes-2026-cm-fmd-pd}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-exercise",
+      "kind": "effects",
+      "heading": "Strength, repetitions and exercise performance",
+      "text": "Evidence for acute ergogenic effects is modest and mixed. A 2019 meta-analysis (12 studies, n = 198, >=3 g citrulline >=30 min pre-exercise) found a small overall effect on high-intensity strength and power (Hedges' g = 0.20, 95% CI 0.01 to 0.39, p = 0.036), though every individual study confidence interval crossed zero. {ref:trexler-2019-citrulline-strength} A 2021 meta-analysis of 8 RCTs (n = 137) using 6–8 g acute citrulline malate reported increased repetitions to failure (+3 ± 5 reps, SMD 0.196, p = 0.022), bordering on significant in lower-body exercise (p = 0.051) and null in upper-body exercise (p = 0.131). {ref:varvik-2021-cm-reps} A 2026 three-level meta-analysis (30 RCTs, n = 644, 138 effect sizes, largely acute 8 g CM) estimated a small pooled effect (g = 0.16, 95% CI 0.05 to 0.27; low GRADE certainty; wide prediction interval -0.37 to 0.69), while pooled strength/power (g = 0.10, p = 0.28), muscular endurance (g = 0.15, p = 0.09), RPE (p = 0.34), and chronic supplementation (g = 0.13, p = 0.08) were not statistically significant. {ref:wang-2026-cm-three-level}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "contrary-and-null",
+      "kind": "evidence_summary",
+      "heading": "Null aerobic findings and trained strength trials",
+      "text": "Multiple targeted syntheses report null findings: 4 RCTs in resistance-trained adults found no strength gain from citrulline malate (SMD 0.13, 95% CI -0.21 to 0.46), 10 studies found no aerobic performance improvement (SMD 0.15, p = 0.08) or changes in RPE, VO2 kinetics, or lactate, and 9 acute RCTs (n = 158 young healthy adults) found null effects on endurance time to exhaustion (SMD 0.03) and time to completion (SMD -0.07). {ref:aguiar-2022-cm-strength} {ref:viribay-2022-citrulline-aerobic} {ref:harnden-2023-citrulline-endurance} A 2018 crossover RCT (n = 15) using 8 g assay-verified commercial CM (1.11:1 ratio) also found no German Volume Training repetition benefit (p = 0.33) and higher 72-hour soreness than placebo (p = 0.01). {ref:chappell-2018-cm-gvt-nmr}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects-blood-pressure",
+      "kind": "effects",
+      "heading": "Cardiometabolic and blood pressure outcomes",
+      "text": "Beyond sport performance, nitric-oxide-mediated reductions in blood pressure are more consistently observed in middle-aged, older, and hypertensive adults than in young normotensive athletes. Across 15 RCTs (n = 415 middle-aged/older adults), L-citrulline and watermelon interventions lowered systolic BP by -4.02 mmHg and diastolic BP by -2.54 mmHg, while a 2026 meta-analysis of 6 acute RCTs (primarily hypertensive cohorts) reported moderate-certainty augmentation of post-exercise hypotension (-9.02 mmHg SBP at 0–60 min; -8.80/-7.08 mmHg over 24 h). {ref:luo-2025-citrulline-bp-older} {ref:xiao-2026-citrulline-peh} A small 6-day RCT in untreated hypertensive men (6 g/day L-citrulline, n = 12) likewise lowered resting SBP, though this trial required a 2026 publisher correction. {ref:boroujeny-2026-citrulline-htn} {ref:boroujeny-2026-correction}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied amounts (pure L-citrulline vs. malate)",
+      "text": "Performance studies typically examine 3 to 6 g of pure L-citrulline or 6 to 8 g (occasionally 12 g) of citrulline malate taken 40 to 60 minutes before exercise, while blood-pressure trials commonly study 3 to 6 g/day L-citrulline over days to weeks. {ref:gonzalez-2020-citrulline-review} {ref:wang-2026-cm-three-level} {ref:luo-2025-citrulline-bp-older} Because citrulline malate is only partly citrulline by weight and commercial ratios vary widely, head-to-head citrulline-matched comparisons between pure L-citrulline and citrulline malate remain lacking. {ref:gough-2021-cm-critical-review} {ref:wang-2026-cm-three-level} These amounts describe experimental study designs rather than individualized recommendations. {ref:wang-2026-cm-three-level}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "safety-and-interactions",
+      "kind": "risks",
+      "heading": "Safety profile and hypotensive drug interactions",
+      "text": "Short-term oral doses of 3 to 12 g are generally well tolerated, causing markedly less osmotic gastrointestinal distress than high-dose oral L-arginine or ornithine because L-citrulline uses distinct neutral amino-acid intestinal transport. {ref:gough-2021-cm-critical-review} Long-term safety (>3–6 months), pregnancy/lactation safety, and pediatric safety remain unestablished. Because citrulline can meaningfully lower resting and post-exercise blood pressure in older or hypertensive users, additive or symptomatic hypotension is a plausible concern when combined with antihypertensive drugs, organic nitrates, or PDE5 inhibitors. {ref:luo-2025-citrulline-bp-older} {ref:xiao-2026-citrulline-peh} One 2026 case report described severe rhabdomyolysis after >4 h training while stacking 10 g CM with creatine, beta-alanine, and beta-ecdysterone, without establishing causality. {ref:chowaniec-2026-rhabdomyolysis-case}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Methodological limitations, product assays and transparency",
+      "text": "Major limitations include predominantly young male samples, underpowered single-trial statistical power (estimated ~8% in the 2026 three-level synthesis), inconsistent test-retest reliability of failure protocols, unclear blinding against sour malic acid flavor, and widespread use of unassayed commercial citrulline malate blends. {ref:wang-2026-cm-three-level} {ref:gough-2021-cm-critical-review} {ref:chappell-2018-cm-gvt-nmr} Full texts for four paywalled articles (Trexler 2019, Gonzalez 2020, Aguiar 2022, Luo 2025) and Boroujeny 2026 original text were restricted to verified abstracts, while Viribay 2022 and Grannes 2026 provided open peer-review transparency (note one author on Grannes 2026 serves as Chief Scientific Officer of a supplement company). {ref:viribay-2022-peer-review} {ref:grannes-2026-cm-fmd-pd}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and EU health claims",
+      "text": "As checked on 11 December 2026, L-citrulline is not on the WADA 2026 Prohibited List or Monitoring Program and is not prohibited under GNBF 2026 rules; strict liability for product contamination still applies. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the European Union, no health claims are authorized for L-citrulline, and Article 13(5) applications for citrulline malate recovery claims were explicitly rejected by EFSA (2012, 2014) and refused in Regulation (EU) 2015/1041. {ref:efsa-2012-citrulline-malate-claim} {ref:eu-2015-1041-citrulline-malate-refusal}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

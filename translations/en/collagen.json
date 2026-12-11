@@ -1,0 +1,82 @@
+{
+  "substance_id": "collagen",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Collagen",
+  "short_description": "Distinguishes multi-gram hydrolyzed collagen peptides (Types I/III) from 40 mg undenatured Type II collagen (UC-II); incomplete protein lacking tryptophan (PDCAAS = 0) with major sponsorship bias.",
+  "aliases": [
+    "Hydrolyzed collagen",
+    "Collagen peptides",
+    "Collagen hydrolysate",
+    "Undenatured type II collagen",
+    "UC-II"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Hydrolyzed peptides vs. undenatured Type II collagen (UC-II) and protein-quality limits",
+      "text": "Commercial collagen supplements split into two non-interchangeable categories: (1) hydrolyzed collagen peptides (enzymatically fragmented bovine, porcine, or marine Type I/III collagen, rich in glycine, proline, and hydroxyproline, typically dosed at 2.5–15 g/day); and (2) undenatured Type II collagen (UC-II / native chicken sternum type II collagen, dosed at 40 mg/day to engage gut Peyer's-patch oral immune tolerance rather than supply amino-acid bulk). {ref:shaw-2017-gelatin-collagen-synthesis} {ref:lugo-2016-ucii-oa} Crucially, collagen is an INCOMPLETE protein devoid of L-tryptophan (PDCAAS = 0) and low in leucine (~3%), and is distinct from excluded complete protein powders. {ref:oikawa-2020-whey-vs-collagen-mps} {ref:mckendry-2024-whey-pea-collagen-mps}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Skin aging, osteoarthritis, tendon/muscle synthesis, and industry stratification",
+      "text": "For skin elasticity and hydration (2.5–10 g/day peptides), earlier meta-analyses reported benefits, yet a 2026 review flagged majority high risk of bias and a 2025 funding-stratified meta-analysis (23 RCTs, n = 1,474) proved that NON-industry-funded and high-quality RCTs showed NO statistically significant improvement in skin hydration, elasticity, or wrinkles. {ref:pu-2023-collagen-skin-meta} {ref:bassila-2026-collagen-skin-slr} {ref:myung-2025-collagen-skin-meta} For osteoarthritis, a 2024 trial-sequential meta-analysis (35 RCTs) found modest pain (SMD -0.35) and function gains, while earlier pooling had null WOMAC pain/function subscores; separately, 40 mg/day UC-II/native type II RCTs reported knee symptom improvements, though nearly all primary trials were manufacturer-sponsored or employee-authored. {ref:liang-2024-collagen-oa-tsa} {ref:garcia-coronado-2019-collagen-oa} {ref:lugo-2016-ucii-oa} {ref:moller-2026-native-collagen} For resistance training, 15 g/day trials linked to Gelita/Rousselot (and a 2024 meta-analysis co-authored by König) reported fat-free mass and tendon signals, yet Phillips et al. challenged Zdzieblik 2015's +4.2 kg FFM gain as implausible—and head-to-head stable-isotope/D2O human RCTs prove 30–60 g collagen fails to stimulate acute or integrated myofibrillar MPS (unlike complete whey or pea protein) AND fails alone to raise muscle connective-tissue protein synthesis post-exercise. {ref:zdzieblik-2015-collagen-sarcopenia} {ref:phillips-2016-zdzieblik-critique} {ref:bischof-2024-collagen-rt-meta} {ref:khatri-2021-collagen-exercise} {ref:oikawa-2020-whey-vs-collagen-mps} {ref:mckendry-2024-whey-pea-collagen-mps} {ref:aussieker-2023-collagen-connective-mps} {ref:aussieker-2025-collagen-vs-aa-mps} {ref:shaw-2017-gelatin-collagen-synthesis}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Why peptide grams vs. UC-II milligrams cannot share an automatic dose",
+      "text": "Hydrolyzed peptide trials span 2.5–15 g/day vs. 40 mg/day for undenatured Type II collagen—a 100- to 375-fold mass difference with distinct mechanisms. {ref:liang-2024-collagen-oa-tsa} {ref:lugo-2016-ucii-oa} Because collagen cannot substitute for complete dietary protein, evidence diverges sharply by funding and product type, and no clinical/legal review has occurred, automatic recommendations remain inactive.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Allergenicity and general GI tolerability",
+      "text": "Oral collagen peptides and UC-II are well tolerated in short-term trials, with occasional mild GI fullness or dyspepsia. {ref:liang-2024-collagen-oa-tsa} Users with fish, crustacean/shellfish, avian/egg, or bovine/porcine allergies must verify animal source species carefully; relying on collagen in place of complete protein risks tryptophan/EAA inadequacy in low-protein diets. {ref:oikawa-2020-whey-vs-collagen-mps}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Vitamin C co-factor and drug considerations",
+      "text": "No established pharmacokinetic drug interactions are documented; vitamin C is required for endogenous collagen prolyl hydroxylation and was co-administered in Shaw et al.'s gelatin biomarker trial without establishing superior clinical tendon repair. {ref:shaw-2017-gelatin-collagen-synthesis}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "COI corrigenda, sponsorship bias, and paywalled papers",
+      "text": "Industry bias is prominent: a September 2025 Br J Nutr corrigendum to Zdzieblik 2015 added previously omitted Gelita AG sample/compensation funding and Steffen Oesser's patent disclosure, Oikawa 2020 carried minor corrigenda, UC-II/native trials (Lugo 2016, Möller 2026) had direct manufacturer sponsorship/authorship (verified with open peer review), and non-industry skin trials proved null. {ref:zdzieblik-2025-corrigendum} {ref:oikawa-2020-corrigendum} {ref:myung-2025-collagen-skin-meta} Paywalled articles (Myung 2025, Bassila 2026, Liang 2024, Phillips 2016) were verified via PubMed abstracts and CrossRef.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim refusals and sporting rules",
+      "text": "Oral collagen supplements are not prohibited on the WADA 2026 Prohibited List or Monitoring Program and are permitted under GNBF 2026 rules. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} In the EU, EFSA rejected specific collagen hydrolysate claims for maintenance of joints (refused via Commission Regulation (EU) No 379/2012) and skin elasticity (VeriSol P, refused via Commission Regulation (EU) No 1154/2014). {ref:efsa-2011-collagen-joints} {ref:eu-379-2012-collagen-refusal} {ref:efsa-2013-verisol-skin} {ref:eu-1154-2014-verisol-refusal}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

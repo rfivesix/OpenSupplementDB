@@ -1,0 +1,78 @@
+{
+  "substance_id": "melatonin",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Melatonin",
+  "short_description": "An endogenous circadian neurohormone with sharp cross-jurisdiction legal differences (Rx POM in UK, EU >=2 mg Rx vs food claims, US OTC with widespread gummy mislabeling, Canada <18 y Rx) and CYP1A2/fluvoxamine interactions.",
+  "aliases": [
+    "N-acetyl-5-methoxytryptamine"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Neurohormone identity, formulations, and OTC label inaccuracy",
+      "text": "Melatonin (N-acetyl-5-methoxytryptamine, PubChem CID 896; C13H16N2O2, MW 232.28 g/mol) is an endogenous pineal indoleamine signaling biological night via MT1/MT2 receptors. {ref:pubchem-melatonin} {ref:de-bfr-2024-melatonin} Oral immediate-release (IR) melatonin has ~15% bioavailability (range 9–33%, Tmax ~50 min, t1/2 ~45 min via hepatic CYP1A2), producing sharp supraphysiological daytime peaks even at small doses, whereas prolonged-release (PR) tablets (such as Circadin 2 mg) sustain nocturnal release over hours and must not be crushed. {ref:harpsoe-2015-melatonin-pk} {ref:eu-ema-circadin-epar} Analytic U.S. surveys show severe OTC quality defects: North American supplements spanned -83% to +478% of labeled melatonin (26% containing undeclared serotonin), 88% of 25 US gummies were mislabeled (74%–347%; one held 0% melatonin + CBD), and a 2025 survey of 110 pediatric products found 0%–667% of declared content. {ref:erland-2017-melatonin-label-variability} {ref:cohen-2023-jama-melatonin-gummies} {ref:pawar-2025-us-melatonin-survey}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Circadian phase-shifting vs. modest/uncertain chronic insomnia efficacy",
+      "text": "Strongest evidence supports chronobiotic circadian shifting: Cochrane pooling (10 RCTs) demonstrated marked jet-lag reduction across >=5 time zones (NNT = 2, taken at target bedtime; mistimed daytime dosing impairs adaptation), and meta-analysis in delayed sleep phase disorder (9 RCTs) advanced dim-light melatonin onset by 1.18 hours and cut sleep-onset latency (SOL) by 23.3 min without extending total sleep time. {ref:herxheimer-2002-cochrane-jet-lag} {ref:van-geijlswijk-2010-dspd-meta} For primary/chronic insomnia, benefits are small: a 19-RCT meta-analysis (n = 1,683) showed only -7.1 min SOL and +8.3 min total sleep time; the ACP evidence report rated chronic insomnia strength insufficient/low; the AASM guideline recommends WEAKLY AGAINST melatonin for chronic adult insomnia; a 2022 meta-analysis (24 RCTs) found NO significant benefit in adults with non-comorbid chronic insomnia; and a 2024 dose-response meta-analysis found sleep-promoting peaks near 4 mg taken ~3 hours pre-bedtime rather than immediately at lights-out. {ref:ferracioli-oda-2013-melatonin-sleep} {ref:wilt-2016-acp-insomnia-report} {ref:sateia-2017-aasm-insomnia-guideline} {ref:choi-2022-melatonin-chronic-insomnia} {ref:cruz-sanabria-2024-dose-response-melatonin} In typically developing children aged 0–6 years, a 2026 JAMA Network Open systematic review found ZERO efficacy trials despite rising off-label use. {ref:kracht-2026-melatonin-young-children}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied regimens and why automatic dosing is omitted",
+      "text": "Studied doses range from 0.5 mg IR for circadian shifting / EU jet-lag claims to 1–2 mg PR in EMA-licensed insomnia (adults >=55 y) and 3–5 mg in jet lag. {ref:efsa-2010-melatonin-jet-lag} {ref:eu-ema-circadin-epar} Because melatonin is a prescription medicine across multiple jurisdictions, German BfR 042/2024 concludes no safe ADI/UL can be derived, OTC gummies vary wildly in actual dose, and serious drug/glycemic interactions exist, OpenSupplementDB classifies melatonin as requiring medical oversight and keeps automatic dosage suggestions disabled. {ref:de-bfr-2024-melatonin} {ref:us-nccih-melatonin}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Next-day impairment, pediatric poisonings, hypothermia, and glycemic impairment",
+      "text": "Next-day somnolence, morning grogginess, headache, prolonged reaction time, and moderate impairment of driving or machinery operation are documented even at <=1–2 mg. {ref:de-bfr-2024-melatonin} {ref:eu-ema-circadin-epar} Daytime 5 mg dosing reduces core temperature and alertness unreversed by 2,000-lux light, and severe pediatric hypothermia (34 C) has been reported. {ref:lok-2019-melatonin-temperature-alertness} {ref:erden-2019-melatonin-hypothermia} U.S. poison-center ingestions in youth surged +530% from 2012–2021 (260,435 calls; 4,097 hospitalizations, 287 ICU stays, 2 infant deaths). {ref:lelak-2022-mmwr-pediatric-melatonin} In adults with type 2 diabetes or carrying common MTNR1B risk variants, melatonin acutely impaired glucose tolerance (+11.7%) and suppressed beta-cell insulin secretion (-40%) or lowered insulin sensitivity; autoimmune disease exacerbation and reduced seizure threshold are also flagged in SmPC/BfR warnings, and BfR 042/2024 excludes children, pregnancy, and lactation. {ref:qian-2026-melatonin-glucose-mtnr1b} {ref:lauritzen-2022-melatonin-t2dm-insulin} {ref:colitta-2026-melatonin-safety}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "CYP1A2/fluvoxamine (17x AUC), nifedipine, warfarin, sedatives, and immunosuppressants",
+      "text": "Fluvoxamine (potent CYP1A2/CYP2C19 inhibitor) increased oral melatonin AUC 17-fold and Cmax 12-fold and MUST be avoided; cimetidine, methoxypsoralen, quinolones, and oral estrogens also inhibit CYP1A2 clearance while smoking induces it. {ref:hartter-2000-fluvoxamine-melatonin} {ref:eu-ema-circadin-epar} In hypertensive patients controlled on nifedipine GITS, 5 mg melatonin significantly worsened 24-hour blood pressure (+6.5/+4.9 mmHg), while with other antihypertensives additive hypotension can occur. {ref:lusardi-2000-melatonin-nifedipine} {ref:de-bfr-2024-melatonin} Co-administration with warfarin has altered INR in pharmacovigilance cases, zolpidem/benzodiazepines/alcohol cause additive cognitive/psychomotor sedation, and BfR/EMA warn against autoimmune/immunosuppressive co-exposure (including myasthenia gravis exacerbations). {ref:herxheimer-2002-cochrane-jet-lag} {ref:de-bfr-2024-melatonin}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Evidence limitations and inaccessible full texts",
+      "text": "Most chronic insomnia studies are short-term (<=4 weeks) and confounded by mislabeled commercial supplements, while pediatric long-term endocrine/pubertal data are lacking. {ref:wilt-2016-acp-insomnia-report} {ref:kracht-2026-melatonin-young-children} Paywalled articles and letters (Herxheimer 2002, van Geijlswijk 2010, Sateia 2017, Choi 2022, Cruz-Sanabria 2024, Erland 2017, Cohen 2023 JAMA letter, Härtter 2000, Lusardi 2000, Qian 2026) and blocked agency endpoints (FDA, Health Canada, TGA, EUR-Lex) were verified via PubMed abstracts, CrossRef metadata, and search grounding.",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Jurisdiction-by-jurisdiction legal rules vs. sporting status",
+      "text": "Melatonin is NOT listed on the WADA 2026 Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules, though athletes face strict-liability contamination risks from unregulated OTC bottles. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} Legal status diverges globally: (1) United States — OTC dietary supplement under DSHEA without premarket accuracy checks; {ref:us-nccih-melatonin} (2) United Kingdom — Prescription-Only Medicine (POM) since 1995; {ref:uk-nhs-melatonin} (3) European Union — centralized prescription approval for 2 mg PR Circadin (>=55 y insomnia), alongside Regulation 432/2012 food claims at >=0.5 mg (jet lag) and 1 mg (SOL); {ref:eu-ema-circadin-epar} {ref:efsa-2010-melatonin-jet-lag} {ref:efsa-2011-melatonin-sleep-onset} (4) Germany — contested borderline classification (OVG NRW 2021 did not uphold medicinal proof for a 1 mg product whereas higher doses like 5 mg were ruled functional medicines) paired with BfR Opinion 042/2024 warning against unmonitored supplement use; {ref:de-ovg-nrw-2021-melatonin} {ref:de-bfr-2024-melatonin} (5) Australia — Schedule 4 Rx default with narrow Schedule 3 pharmacist-only access (>=55 y PR <=2 mg or adult jet lag IR <=5 mg); {ref:au-tga-2025-melatonin-gummies} and (6) Canada — adult OTC NHP, with all sleep uses in <18-year-olds moved to the Prescription Drug List effective June 2, 2026. {ref:ca-hc-pdl-2026-melatonin}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

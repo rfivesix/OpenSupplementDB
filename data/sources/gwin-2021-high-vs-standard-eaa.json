@@ -1,0 +1,29 @@
+{
+  "id": "gwin-2021-high-vs-standard-eaa",
+  "type": "randomized_trial",
+  "title": "Effects of high versus standard essential amino acid intakes on whole-body protein turnover and mixed muscle protein synthesis during energy deficit: A randomized, crossover study",
+  "authors": [
+    "Jess A. Gwin",
+    "David D. Church",
+    "Adrienne Hatch-McChesney",
+    "Emily E. Howard",
+    "Christopher T. Carrigan",
+    "Nancy E. Murphy",
+    "Marques A. Wilson",
+    "Lee M. Margolis",
+    "John W. Carbone",
+    "Robert R. Wolfe",
+    "Arny A. Ferrando",
+    "Stefan M. Pasiakos"
+  ],
+  "year": 2021,
+  "url": "https://doi.org/10.1016/j.clnu.2020.07.019",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1016/j.clnu.2020.07.019",
+  "journal": "Clinical Nutrition",
+  "pmid": "32768315",
+  "funding": "U.S. Army Medical Research and Development Command.",
+  "conflicts_of_interest": "Ferrando and Wolfe hold EAA patents."
+}

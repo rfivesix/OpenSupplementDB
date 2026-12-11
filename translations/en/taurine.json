@@ -1,0 +1,88 @@
+{
+  "substance_id": "taurine",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Taurine",
+  "short_description": "A non-protein sulfur aminosulfonic acid with low-certainty acute ergogenic effects and modest blood-pressure reductions, heavily confounded in the marketplace by caffeinated energy drinks.",
+  "aliases": [
+    "2-Aminoethanesulfonic acid",
+    "L-Taurine"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "Chemical identity and isolating taurine from energy drinks",
+      "text": "Taurine (2-aminoethanesulfonic acid, PubChem CID 1123; C2H7NO3S, MW 125.15 g/mol) is an endogenous sulfur-containing aminosulfonic acid concentrated in skeletal muscle, myocardium, retina, and brain that is NOT incorporated into body proteins. {ref:pubchem-taurine} {ref:kurtz-2021-taurine-sports} Commercial energy drinks typically pair 1–2 g taurine with 80–300 mg caffeine, sugars, and B-vitamins; because the ISSN Position Stand and 2026 co-supplementation meta-analysis show caffeine and carbohydrate dominate energy-drink ergogenic and adverse effects, isolated taurine must be tracked separately from multi-ingredient energy-drink volume. {ref:jagim-2023-issn-energy-drinks} {ref:he-2026-caffeine-taurine-meta} {ref:dobrek-2025-energy-drink-ae}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Cellular osmoregulation, calcium handling, and vascular roles",
+      "text": "Taurine supports sarcoplasmic reticulum Ca2+ release and muscle membrane stabilization, bile-salt conjugation, intracellular osmoregulation, and antioxidant/endothelial signaling. {ref:kurtz-2021-taurine-sports} {ref:santulli-2023-taurine-aging} Proposed ergogenic mechanisms include modulated excitation-contraction coupling and substrate oxidation, though direct human intramuscular taurine elevation via acute oral boluses is slow and incompletely characterized relative to beta-alanine/carnosine. {ref:kurtz-2021-taurine-sports} {ref:chen-2021-taurine-dose}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Exercise performance and cardiometabolic evidence",
+      "text": "Sports outcomes remain modest and low certainty. An earlier 10-study meta-analysis (1–6 g/day, acute to 2 weeks) reported improved overall endurance (g = 0.40) and time-to-exhaustion (g = 0.43) without dose or duration moderation, while a 2021 systematic review (19 isolated-taurine studies) judged evidence too mixed and varied for firm efficacy conclusions. {ref:waldron-2018-taurine-endurance} {ref:kurtz-2021-taurine-sports} A 2025 three-level meta-analysis of 23 acute single-dose RCTs (k = 69, N = 308) found a small pooled effect (g = 0.25, 95% CI 0.10–0.39; I^2 = 61%) across aerobic/power/agility tasks—while anaerobic capacity and muscular endurance were inconsistent, prediction intervals crossed zero, no dose-response (1–6 g) emerged, and GRADE certainty was rated LOW to VERY LOW. {ref:deng-2025-taurine-acute-meta} While single-sport RCTs in male speed skaters (6 g Wingate peak power +13.4%, no CMJ gain) and boxers (3 g Wingate gains) reported large acute power effects, evidence for resistance/strength training remains sparse (10 heterogeneous studies in Chen 2021). {ref:buzdagli-2023-taurine-anaerobic} {ref:ozan-2022-taurine-boxers} {ref:chen-2021-taurine-dose} For caffeine+taurine combinations (11 RCTs, n = 234), TTE and peak power improved vs. placebo, but trials rarely isolated taurine's marginal contribution over caffeine alone. {ref:he-2026-caffeine-taurine-meta} Beyond sport, meta-analyses of 7 blood-pressure trials and 34 cardiometabolic RCTs (mostly 1.5–3 g/day) reported modest blood-pressure (-2.5 to -4.4 mmHg) and fasting glucose/HbA1c/triglyceride reductions. {ref:waldron-2018-taurine-bp} {ref:nie-2026-taurine-cardiometabolic} {ref:santulli-2023-taurine-aging}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "studied-amounts",
+      "kind": "studied_amounts",
+      "heading": "Studied intakes and why automatic dosing is disabled",
+      "text": "Sports trials have spanned 1–6 g acutely (usually ~60–120 minutes pre-exercise) or 1.5–3 g/day chronically for cardiometabolic endpoints, yet neither Waldron 2018 nor Deng 2025 detected a clear dose-response between 1 g and 6 g, and EFSA rejected all fatigue/performance claims. {ref:waldron-2018-taurine-endurance} {ref:deng-2025-taurine-acute-meta} {ref:nie-2026-taurine-cardiometabolic} {ref:efsa-2011-taurine-claims} Given low-to-very-low GRADE certainty and lack of clinical/legal review, automatic dosage suggestions are omitted. {ref:deng-2025-taurine-acute-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Safety profile, NOAEL context, and energy-drink confounding",
+      "text": "EFSA's 2009 safety evaluation set a subchronic animal NOAEL of 1,000 mg/kg body weight/day (~70 g/day scaled, without safety factor) and concluded typical energy-drink taurine exposures do not raise safety concerns; short-term isolated human RCTs up to 3–6 g report good tolerability with occasional mild GI discomfort. {ref:efsa-2009-taurine-safety} {ref:kurtz-2021-taurine-sports} By contrast, palpitations, arrhythmias, blood-pressure spikes, and sleep disruption associated with energy drinks correlate primarily with high caffeine loads and co-ingested stimulants rather than isolated taurine. {ref:jagim-2023-issn-energy-drinks} {ref:dobrek-2025-energy-drink-ae} Long-term high-dose (>3 g/day) isolated human safety data in pregnancy, youth, and chronic renal disease remain limited. {ref:kurtz-2021-taurine-sports}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "interactions",
+      "kind": "interactions",
+      "heading": "Caffeine co-ingestion, antihypertensives, and lithium caution",
+      "text": "Combining taurine with caffeine alters acute ergogenic responses in some trials, though isolating taurine vs. caffeine remains difficult outside multi-arm factorial studies. {ref:ozan-2022-taurine-boxers} {ref:he-2026-caffeine-taurine-meta} Because taurine has mild blood-pressure-lowering effects in meta-analyses, additive hypotension is theoretically possible alongside antihypertensive drugs. {ref:nie-2026-taurine-cardiometabolic} Standard clinical drug-interaction references also advise medical caution against pairing taurine supplements with lithium (which has a narrow therapeutic index and purely renal excretion) without prescriber monitoring, given taurine's mild renal/diuretic osmolyte actions; bipolar/psychiatric patients on lithium should avoid unmonitored high-dose taurine or taurine-containing energy drinks. {ref:dobrek-2025-energy-drink-ae}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "limitations",
+      "kind": "limitations",
+      "heading": "Low GRADE certainty, small trials, and open peer review",
+      "text": "Although pooled point estimates appear positive, the 2025 acute meta-analysis found high heterogeneity (I^2 = 61%), null-crossing prediction intervals, sensitivity to individual studies (such as unusually large Wingate effect sizes in single-sport cohorts), and low-to-very-low GRADE certainty; chronic athletic outcome trials remain sparse and dominated by male cohorts. {ref:deng-2025-taurine-acute-meta} {ref:buzdagli-2023-taurine-anaerobic} {ref:chen-2021-taurine-dose} Open peer-review reports were directly accessible on MDPI for He 2026, Ozan 2022, and Santulli 2023, while paywalled publisher articles (Waldron 2018a/b, Deng 2025, Nie 2026) were verified via PubMed abstracts and CrossRef metadata. {ref:he-2026-caffeine-taurine-meta} {ref:ozan-2022-taurine-boxers} {ref:santulli-2023-taurine-aging}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "EU health-claim refusals and sporting rules",
+      "text": "Taurine is not listed on the 2026 WADA Prohibited List or Monitoring Program and is permitted under GNBF 2026 rules, subject to strict liability for commercial supplement or energy-drink contamination. {ref:wada-2026-prohibited-list} {ref:wada-2026-monitoring-program} {ref:gnbf-2026-anti-doping-rules} In the European Union, EFSA NDA opinions in 2009 and 2011 rejected every submitted Article 13(1) health claim—including delaying physical fatigue, supporting energy metabolism, cognition, immune defense, and cardiac/muscle function—leaving taurine with zero authorized EU health claims under Regulation (EC) No 1924/2006, even though its use as a food/energy-drink ingredient remains legal under EFSA's 2009 safety opinion. {ref:efsa-2009-taurine-claims} {ref:efsa-2011-taurine-claims} {ref:efsa-2009-taurine-safety} {ref:eu-1924-2006-health-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

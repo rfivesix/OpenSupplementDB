@@ -1,0 +1,24 @@
+{
+  "id": "garrison-2020-cochrane-cramps",
+  "type": "systematic_review",
+  "title": "Magnesium for skeletal muscle cramps",
+  "authors": [
+    "Scott R Garrison",
+    "Christina S Korownyk",
+    "Michael R Kolber",
+    "G Michael Allan",
+    "Vijaya M Musini",
+    "Ravneet K Sekhon",
+    "Nicolas Dugré"
+  ],
+  "year": 2020,
+  "journal": "Cochrane Database of Systematic Reviews",
+  "doi": "10.1002/14651858.cd009402.pub3",
+  "url": "https://doi.org/10.1002/14651858.CD009402.pub3",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "32956536",
+  "funding": "CIHR.",
+  "conflicts_of_interest": "S.R. Garrison authored one included trial; remaining authors declared no conflicts."
+}

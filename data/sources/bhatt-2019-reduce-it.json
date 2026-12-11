@@ -1,0 +1,29 @@
+{
+  "id": "bhatt-2019-reduce-it",
+  "type": "randomized_trial",
+  "title": "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia",
+  "authors": [
+    "Deepak L. Bhatt",
+    "P. Gabriel Steg",
+    "Michael Miller",
+    "Eliot A. Brinton",
+    "Terry A. Jacobson",
+    "Steven B. Ketchum",
+    "Ralph T. Doyle",
+    "Rebecca A. Juliano",
+    "Lixia Jiao",
+    "Craig Granowitz",
+    "Jean-Claude Tardif",
+    "Christie M. Ballantyne"
+  ],
+  "year": 2019,
+  "journal": "New England Journal of Medicine",
+  "doi": "10.1056/nejmoa1812792",
+  "url": "https://doi.org/10.1056/NEJMoa1812792",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "pmid": "30415628",
+  "funding": "Funded by Amarin Pharma.",
+  "conflicts_of_interest": "Amarin employees co-authored the report; Bhatt and steering committee disclosed extensive pharma ties."
+}

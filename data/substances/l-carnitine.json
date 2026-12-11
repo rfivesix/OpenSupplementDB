@@ -1,0 +1,76 @@
+{
+  "id": "l-carnitine",
+  "status": "published",
+  "types": [
+    "amino_acid",
+    "dietary_supplement"
+  ],
+  "classification_tags": [],
+  "content_revision": 1,
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "external_ids": {
+    "pubchem_cid": "10917",
+    "pubchem_lclt_cid": "57349413",
+    "pubchem_alcar_cid": "7045767"
+  },
+  "tracking": {
+    "enabled": true,
+    "units": [
+      "mg",
+      "g"
+    ],
+    "basis": {
+      "kind": "compound_with_ratio",
+      "target": "Active L-carnitine base equivalent (check salt ratio)",
+      "note": "Commercial L-carnitine forms differ in active L-carnitine fraction: free-base L-carnitine is 100% (~MW 161.2), L-carnitine L-tartrate (LCLT, 2:1 salt) is ~68.2% L-carnitine, and acetyl-L-carnitine (ALCAR) is ~79.3% L-carnitine molar equivalent (~67.3% as HCl salt). Always check whether labels declare total salt or L-carnitine base."
+    }
+  },
+  "regulatory": [
+    {
+      "id": "wada-2026",
+      "domain": "sport",
+      "authority": "World Anti-Doping Agency",
+      "jurisdiction": "World Anti-Doping Code signatories",
+      "status": "not_listed",
+      "conditions": "Oral L-carnitine is not named on the 2026 WADA Prohibited List or Monitoring Program. CRITICAL METHOD RULE: Intravenous infusions/injections exceeding 100 mL per 12 hours (historically enforced in L-carnitine IV infusion anti-doping cases) are prohibited at all times under WADA Section M2.2 without a valid TUE.",
+      "effective_date": "2026-01-01",
+      "expires_at": "2026-12-31",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "wada-2026-prohibited-list",
+        "wada-2026-monitoring-program"
+      ]
+    },
+    {
+      "id": "gnbf-2026",
+      "domain": "sport",
+      "authority": "German Natural Bodybuilding & Fitness Federation e.V. (GNBF)",
+      "jurisdiction": "GNBF competitions (Germany)",
+      "status": "not_listed",
+      "conditions": "Oral L-carnitine is not prohibited under GNBF 2026 rules incorporating the WADA/NADA Prohibited List and Method M2 infusion limits; athletes remain strictly liable for uncontaminated sourcing.",
+      "effective_date": "2026-07-18",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "gnbf-2026-anti-doping-rules",
+        "wada-2026-prohibited-list"
+      ]
+    },
+    {
+      "id": "eu-health-claims-2021-77-carnitine",
+      "domain": "law",
+      "authority": "European Commission",
+      "jurisdiction": "European Union",
+      "status": "restricted",
+      "conditions": "Following EFSA NDA opinions (2011 and 2018), EU Article 13(1) muscle-recovery/endurance claims and Article 13(5) normal-lipid-metabolism claims for L-carnitine were formally rejected/refused under Regulation (EC) No 1924/2006 and Commission Regulation (EU) 2021/77.",
+      "effective_date": "2021-02-16",
+      "last_checked": "2026-12-11",
+      "source_ids": [
+        "efsa-2011-carnitine-claims",
+        "efsa-2018-carnitine-lipid-claim",
+        "eu-2021-77-carnitine-refusal",
+        "eu-1924-2006-health-claims"
+      ]
+    }
+  ]
+}

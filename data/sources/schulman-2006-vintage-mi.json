@@ -1,0 +1,28 @@
+{
+  "id": "schulman-2006-vintage-mi",
+  "type": "randomized_trial",
+  "title": "L-Arginine Therapy in Acute Myocardial Infarction",
+  "authors": [
+    "Steven P. Schulman",
+    "Lewis C. Becker",
+    "David A. Kass",
+    "Hunter C. Champion",
+    "Michael L. Terrin",
+    "Sandra Forman",
+    "Kavita V. Ernst",
+    "Mark D. Kelemen",
+    "Susan N. Townsend",
+    "Anne Capriotti",
+    "Joshua M. Hare",
+    "Gary Gerstenblith"
+  ],
+  "year": 2006,
+  "url": "https://doi.org/10.1001/jama.295.1.58",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1001/jama.295.1.58",
+  "journal": "JAMA",
+  "pmid": "16391217",
+  "funding": "NIH NHLBI."
+}

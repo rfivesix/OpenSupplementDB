@@ -1,0 +1,22 @@
+{
+  "id": "knapen-2015-mk7-stiffness",
+  "type": "randomized_trial",
+  "title": "Menaquinone-7 supplementation improves arterial stiffness in healthy postmenopausal women",
+  "authors": [
+    "Marjo H. J. Knapen",
+    "Lavienja A. J. L. M. Braam",
+    "Nadja E. Drummen",
+    "Otto Bekers",
+    "Arnold P. G. Hoeks",
+    "Cees Vermeer"
+  ],
+  "year": 2015,
+  "url": "https://doi.org/10.1160/TH14-08-0675",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1160/TH14-08-0675",
+  "journal": "Thrombosis and Haemostasis",
+  "pmid": "25694037",
+  "conflicts_of_interest": "VitaK / NattoPharma MenaQ7 3-year trial."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "schurgers-2007-k1-vs-mk7",
+  "type": "randomized_trial",
+  "title": "Vitamin K–containing dietary supplements: comparison of synthetic vitamin K1 and natto-derived menaquinone-7",
+  "authors": [
+    "Leon J. Schurgers",
+    "Kirsten J. F. Teunissen",
+    "Karly Hamulyák",
+    "Marjo H. J. Knapen",
+    "Hogne Vik",
+    "Cees Vermeer"
+  ],
+  "year": 2007,
+  "url": "https://doi.org/10.1182/blood-2006-08-040709",
+  "access_status": "restricted",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1182/blood-2006-08-040709",
+  "journal": "Blood",
+  "pmid": "17158229",
+  "conflicts_of_interest": "Co-author H. Vik affiliated with NattoPharma."
+}

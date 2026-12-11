@@ -1,0 +1,20 @@
+{
+  "id": "miles-2019-cochrane-iv-iron",
+  "type": "meta_analysis",
+  "title": "Intravenous iron therapy for non-anaemic, iron-deficient adults",
+  "authors": [
+    "Lachlan F Miles",
+    "Edward Litton",
+    "Georgina Imberger",
+    "David Story"
+  ],
+  "year": 2019,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6924972/",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.1002/14651858.CD013084.pub2",
+  "journal": "Cochrane Database of Systematic Reviews",
+  "pmid": "31860749",
+  "conflicts_of_interest": "Authors disclose institutional support from Vifor Pharma."
+}

@@ -1,0 +1,62 @@
+{
+  "substance_id": "vitamin-d3",
+  "language": "en",
+  "based_on_content_revision": 1,
+  "translation_status": "ai_generated_source",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "name": "Vitamin D3 (Cholecalciferol)",
+  "short_description": "The endogenous and animal- or lichen-derived form of vitamin D (1 mcg = 40 IU) that raises total serum 25(OH)D more efficiently than Vitamin D2 in comparative meta-analyses.",
+  "aliases": [
+    "Cholecalciferol",
+    "Colecalciferol",
+    "D3"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "heading": "What it is and unit equivalence",
+      "text": "Cholecalciferol (Vitamin D3; C27H44O; MW 384.6; 1 mcg = 40 IU) is the form produced endogenously in human epidermis via UVB exposure and supplied in animal foods, lanolin-derived supplements, and lichen-based vegan supplements. {ref:pubchem-cholecalciferol} {ref:nih-ods-vitamin-d} Track active Vitamin D3 quantity in mcg or IU rather than capsule oil volume. See the parent Vitamin D entry for reference intakes, upper limits, and clinical outcomes across populations. {ref:efsa-2016-vitd-drv} {ref:efsa-2023-vitd-ul}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "mechanism",
+      "kind": "mechanism",
+      "heading": "Comparative 25(OH)D potency vs. Vitamin D2",
+      "text": "Across three sequential meta-analyses, equal IU/mcg doses of cholecalciferol raised total serum 25(OH)D concentrations significantly more than ergocalciferol (Vitamin D2): by +15.69 nmol/L overall across 24 studies (Balachandar 2021) and by ~10.39 nmol/L more in daily LC-MS/MS comparisons (van den Heuvel 2024), possibly reflecting longer circulating binding-protein affinity or avoiding reciprocal suppression of 25(OH)D3 seen with D2, though BMI >25 kg/m2 diminished this potency gap. {ref:tripkovic-2012-d2-vs-d3} {ref:balachandar-2021-d2-vs-d3} {ref:vandenheuvel-2024-d2-vs-d3}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "effects",
+      "kind": "effects",
+      "heading": "Clinical trial evidence for D3",
+      "text": "In the VITAL fracture RCT (n = 25,871 mostly replete US adults), 2,000 IU/day Vitamin D3 for 5.3 years did not reduce fracture incidence vs placebo (HR 0.98). {ref:leboff-2022-vital-fractures} Similarly, meta-analyses of Vitamin D3 in sufficient athletes showed no significant gain in 1-RM bench press, quadriceps force, or overall strength, whereas muscle benefits in non-athletes were concentrated in severely deficient (<30 nmol/L) and older populations. {ref:han-2019-vitd3-athletes-meta} {ref:beaudart-2014-vitd-muscle} {ref:sist-2023-vitd-athletes-meta}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "risks",
+      "kind": "risks",
+      "heading": "Upper limits, bolus risk and drug interactions",
+      "text": "Total Vitamin D3 intake counts toward the 100 mcg (4,000 IU)/day adult Tolerable Upper Intake Level to avoid hypercalciuria and hypercalcemia, and massive annual 500,000 IU D3 boluses increased falls and fractures in older women. {ref:efsa-2023-vitd-ul} {ref:sanders-2010-vitd-bolus} Contraindications in sarcoidosis/hypercalcemia and interactions with thiazide diuretics, glucocorticoids, orlistat, and cholestyramine match the parent Vitamin D profile. {ref:nih-ods-vitamin-d}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    },
+    {
+      "id": "regulatory-status",
+      "kind": "regulatory_status",
+      "heading": "Sporting rules and food-claim status",
+      "text": "Vitamin D3 is not on the WADA 2026 Prohibited List or prohibited by GNBF 2026 rules; EU authorized nutrient claims and the 4,000 IU/day UL govern food labeling and safe upper limits. {ref:wada-2026-prohibited-list} {ref:gnbf-2026-anti-doping-rules} {ref:eu-432-2012-food-claims}",
+      "evidence_certainty": "not_assessed",
+      "population": null,
+      "last_reviewed": null
+    }
+  ]
+}

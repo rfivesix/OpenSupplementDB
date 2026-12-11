@@ -1,0 +1,23 @@
+{
+  "id": "pravst-2020-coq10-elderly",
+  "type": "randomized_trial",
+  "title": "Comparative Bioavailability of Different Coenzyme Q10 Formulations in Healthy Elderly Individuals",
+  "authors": [
+    "Igor Pravst",
+    "Juan Carlos Rodríguez Aguilera",
+    "Ana Belen Cortes Rodriguez",
+    "Janja Jazbar",
+    "Igor Locatelli",
+    "Hristo Hristov",
+    "Katja Žmitek"
+  ],
+  "year": 2020,
+  "url": "https://doi.org/10.3390/nu12030784",
+  "access_status": "open",
+  "publication_status": "published",
+  "last_checked": "2026-12-11",
+  "doi": "10.3390/nu12030784",
+  "journal": "Nutrients",
+  "pmid": "32188111",
+  "conflicts_of_interest": "Funded by Valens Int."
+}
