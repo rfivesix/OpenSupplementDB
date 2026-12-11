@@ -134,6 +134,14 @@ def validate_links(items):
                 raise CatalogError(
                     f"{identifier}/{status['id']}: expiry precedes effective date"
                 )
+        _unique(substance.get("recommendations", []), lambda x: x["id"],
+                f"recommendation in {identifier}")
+        for recommendation in substance.get("recommendations", []):
+            check_sources(recommendation["source_ids"], f"{identifier}/{recommendation['id']}")
+            if (recommendation["clinical_review"]["status"] == "approved"
+                    and recommendation["legal_review"]["status"] == "approved"
+                    and not recommendation["jurisdictions"]):
+                raise CatalogError(f"{identifier}/{recommendation['id']}: approved recommendation requires jurisdictions")
         for mapping in substance.get("nutrient_mappings", []):
             check_sources(mapping["source_ids"], f"{identifier}/nutrient mapping")
         english = translations.get((identifier, "en"))

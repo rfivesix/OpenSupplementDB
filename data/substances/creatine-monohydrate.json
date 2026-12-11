@@ -48,5 +48,32 @@
         "eu-432-2012-creatine-claims"
       ]
     }
+  ],
+  "recommendations": [
+    {
+      "id": "athlete-maintenance-body-weight",
+      "version": 1,
+      "population": "Healthy adults engaged in exercise or sport",
+      "purpose": "Creatine monohydrate supplementation for exercise performance",
+      "method": "per_kg_body_weight",
+      "amount": 0.1,
+      "unit": "g",
+      "frequency": "daily",
+      "jurisdictions": [],
+      "conditions": "Draft only. Clinical and legal review are required before a client may use this recommendation. Do not infer product legality from health claims or sport status.",
+      "source_ids": [
+        "creatine-misconceptions-2021"
+      ],
+      "clinical_review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "legal_review": {
+        "status": "unreviewed",
+        "reviewer": null,
+        "reviewed_at": null
+      }
+    }
   ]
 }

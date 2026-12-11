@@ -39,3 +39,7 @@ The build generates normalized tables for substances, types, tags, relationships
 ## Migration from version 1
 
 Version 2 adds the `ai_generated_source` English content status and allows an unknown source publication year and section review date to be null. SQLite table shapes are unchanged, but clients must recognize the new status, preserve null dates and years in record JSON, and display unreviewed content honestly. The manifest advertises minimum app schema version 2; clients supporting only version 1 should retain their previous catalog rather than import it.
+
+## Recommendation templates
+
+Optional `recommendations` are structured templates, carried unchanged in substance `record_json`. An application must never automatically use a template unless both clinical and legal reviews are approved, the user jurisdiction is explicitly known and present in `jurisdictions`, and the conditions apply. An empty jurisdiction list is not global approval. Review status must name a reviewer and date when approved. A sports status or authorized health claim is not proof of product legality. Templates with missing, unknown or unreviewed fields must fail closed. Sources and template versions must be retained for provenance. A template is never a personal prescription and must not overwrite an existing personal plan.

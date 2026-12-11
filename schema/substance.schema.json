@@ -1,21 +1,377 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Substance", "type": "object", "additionalProperties": false,
-  "required": ["id", "status", "types", "classification_tags", "content_revision", "created_at", "updated_at", "tracking", "regulatory"],
+  "title": "Substance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "status",
+    "types",
+    "classification_tags",
+    "content_revision",
+    "created_at",
+    "updated_at",
+    "tracking",
+    "regulatory"
+  ],
   "properties": {
-    "id": {"$ref": "common.schema.json#/$defs/id"},
-    "status": {"enum": ["draft", "published", "retired"]},
-    "types": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["dietary_supplement", "nutrient", "amino_acid", "drug", "peptide", "hormone", "other"]}},
-    "classification_tags": {"type": "array", "uniqueItems": true, "items": {"enum": ["performance_enhancing_drug", "anabolic_agent", "stimulant", "peptide", "prescription_drug", "investigational", "botanical", "vitamin", "mineral"]}},
-    "content_revision": {"type": "integer", "minimum": 1},
-    "legacy_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/id"}},
-    "created_at": {"$ref": "common.schema.json#/$defs/date"},
-    "updated_at": {"$ref": "common.schema.json#/$defs/date"},
-    "parent_id": {"oneOf": [{"$ref": "common.schema.json#/$defs/id"}, {"type": "null"}]},
-    "related_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "common.schema.json#/$defs/id"}},
-    "external_ids": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
-    "tracking": {"type": "object", "additionalProperties": false, "required": ["enabled", "units"], "properties": {"enabled": {"type": "boolean"}, "units": {"type": "array", "uniqueItems": true, "items": {"enum": ["mg", "g", "mcg", "iu", "ml", "unit"]}}}},
-    "nutrient_mappings": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["system", "code", "unit", "basis", "source_ids"], "properties": {"system": {"type": "string", "minLength": 1}, "code": {"type": "string", "minLength": 1}, "unit": {"type": "string", "minLength": 1}, "basis": {"type": "string", "minLength": 1}, "source_ids": {"$ref": "common.schema.json#/$defs/source_ids"}}}},
-    "regulatory": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["id", "domain", "authority", "jurisdiction", "status", "conditions", "effective_date", "last_checked", "source_ids"], "properties": {"id": {"$ref": "common.schema.json#/$defs/id"}, "domain": {"enum": ["sport", "law", "medical_approval"]}, "authority": {"type": "string", "minLength": 1}, "jurisdiction": {"type": "string", "minLength": 1}, "status": {"enum": ["prohibited", "permitted", "restricted", "conditional", "not_listed", "unknown"]}, "conditions": {"type": "string", "minLength": 1}, "effective_date": {"$ref": "common.schema.json#/$defs/date"}, "expires_at": {"oneOf": [{"$ref": "common.schema.json#/$defs/date"}, {"type": "null"}]}, "last_checked": {"$ref": "common.schema.json#/$defs/date"}, "source_ids": {"$ref": "common.schema.json#/$defs/source_ids"}}}}
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "published",
+        "retired"
+      ]
+    },
+    "types": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "dietary_supplement",
+          "nutrient",
+          "amino_acid",
+          "drug",
+          "peptide",
+          "hormone",
+          "other"
+        ]
+      }
+    },
+    "classification_tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "performance_enhancing_drug",
+          "anabolic_agent",
+          "stimulant",
+          "peptide",
+          "prescription_drug",
+          "investigational",
+          "botanical",
+          "vitamin",
+          "mineral"
+        ]
+      }
+    },
+    "content_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "legacy_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      }
+    },
+    "created_at": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "updated_at": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "parent_id": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "related_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      }
+    },
+    "external_ids": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "tracking": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "units"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "units": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "mg",
+              "g",
+              "mcg",
+              "iu",
+              "ml",
+              "unit"
+            ]
+          }
+        }
+      }
+    },
+    "nutrient_mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "system",
+          "code",
+          "unit",
+          "basis",
+          "source_ids"
+        ],
+        "properties": {
+          "system": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ids": {
+            "$ref": "common.schema.json#/$defs/source_ids"
+          }
+        }
+      }
+    },
+    "regulatory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "domain",
+          "authority",
+          "jurisdiction",
+          "status",
+          "conditions",
+          "effective_date",
+          "last_checked",
+          "source_ids"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "domain": {
+            "enum": [
+              "sport",
+              "law",
+              "medical_approval"
+            ]
+          },
+          "authority": {
+            "type": "string",
+            "minLength": 1
+          },
+          "jurisdiction": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "prohibited",
+              "permitted",
+              "restricted",
+              "conditional",
+              "not_listed",
+              "unknown"
+            ]
+          },
+          "conditions": {
+            "type": "string",
+            "minLength": 1
+          },
+          "effective_date": {
+            "$ref": "common.schema.json#/$defs/date"
+          },
+          "expires_at": {
+            "oneOf": [
+              {
+                "$ref": "common.schema.json#/$defs/date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "last_checked": {
+            "$ref": "common.schema.json#/$defs/date"
+          },
+          "source_ids": {
+            "$ref": "common.schema.json#/$defs/source_ids"
+          }
+        }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "version",
+          "population",
+          "purpose",
+          "method",
+          "amount",
+          "unit",
+          "frequency",
+          "jurisdictions",
+          "conditions",
+          "source_ids",
+          "clinical_review",
+          "legal_review"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "population": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "enum": [
+              "fixed",
+              "per_kg_body_weight"
+            ]
+          },
+          "amount": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "unit": {
+            "enum": [
+              "mg",
+              "g",
+              "mcg",
+              "iu"
+            ]
+          },
+          "frequency": {
+            "enum": [
+              "daily"
+            ]
+          },
+          "jurisdictions": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            }
+          },
+          "conditions": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ids": {
+            "$ref": "common.schema.json#/$defs/source_ids"
+          },
+          "clinical_review": {
+            "$ref": "#/$defs/review"
+          },
+          "legal_review": {
+            "$ref": "#/$defs/review"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reviewer",
+        "reviewed_at"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "unreviewed",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "oneOf": [
+            {
+              "$ref": "common.schema.json#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "approved"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reviewer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewed_at": {
+                "$ref": "common.schema.json#/$defs/date"
+              }
+            }
+          }
+        }
+      ]
+    }
   }
 }

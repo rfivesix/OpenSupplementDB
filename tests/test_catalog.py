@@ -99,6 +99,41 @@ class CatalogTest(unittest.TestCase):
             self.root / "translations/en/example-substance.json", self.translation()
         )
 
+    def test_recommendation_requires_valid_sources_and_review_metadata(self):
+        self.populate()
+        substance = self.substance()
+        review = {"status": "unreviewed", "reviewer": None, "reviewed_at": None}
+        recommendation = {
+            "id": "example", "version": 1, "population": "Adults",
+            "purpose": "Example", "method": "per_kg_body_weight",
+            "amount": 0.1, "unit": "g", "frequency": "daily",
+            "jurisdictions": [], "conditions": "Draft only",
+            "source_ids": ["example-study"], "clinical_review": dict(review),
+            "legal_review": dict(review),
+        }
+        substance["recommendations"] = [recommendation]
+        path = self.root / "data/substances/example-substance.json"
+        write_json(path, substance)
+        self.assertEqual(load_catalog(self.root)["substance"][0]["recommendations"][0]["amount"], 0.1)
+        recommendation["source_ids"] = ["missing"]
+        write_json(path, substance)
+        with self.assertRaises(CatalogError):
+            load_catalog(self.root)
+        recommendation["source_ids"] = ["example-study"]
+        recommendation["clinical_review"]["status"] = "approved"
+        write_json(path, substance)
+        with self.assertRaises(CatalogError):
+            load_catalog(self.root)
+        approved = {"status": "approved", "reviewer": "Reviewer", "reviewed_at": "2026-01-02"}
+        recommendation["clinical_review"] = approved
+        recommendation["legal_review"] = approved
+        write_json(path, substance)
+        with self.assertRaises(CatalogError):
+            load_catalog(self.root)
+        recommendation["jurisdictions"] = ["DE"]
+        write_json(path, substance)
+        load_catalog(self.root)
+
     def test_source_unknown_year_is_preserved_and_invalid_year_rejected(self):
         self.populate()
         source = self.source()
